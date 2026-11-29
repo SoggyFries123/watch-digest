@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-11-29T10:00:38.388130+00:00",
+ "generated_at": "2026-11-29T12:00:44.509807+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-11-29T10:00:38.388130+00:00",
+   "last_success": "2026-11-29T12:00:44.509807+00:00",
    "error": null
   },
   "Deployant": {
@@ -13,59 +13,87 @@
    "fetched": 0,
    "total": 40,
    "last_success": "2026-11-29T06:00:38.068276+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "error": "TimeoutError: The read operation timed out"
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-11-29T10:00:38.388130+00:00",
+   "last_success": "2026-11-29T12:00:44.509807+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-11-29T10:00:38.388130+00:00",
+   "last_success": "2026-11-29T12:00:44.509807+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-11-29T10:00:38.388130+00:00",
+   "last_success": "2026-11-29T12:00:44.509807+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 16,
-   "last_success": "2026-11-29T10:00:38.388130+00:00",
+   "last_success": "2026-11-29T12:00:44.509807+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 6,
    "total": 40,
-   "last_success": "2026-11-29T06:00:38.068276+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-11-29T12:00:44.509807+00:00",
+   "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-11-29T10:00:38.388130+00:00",
+   "last_success": "2026-11-29T12:00:44.509807+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 30,
    "total": 40,
-   "last_success": "2026-11-29T06:00:38.068276+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-11-29T12:00:44.509807+00:00",
+   "error": null
   }
  },
  "items": [
+  {
+   "title": "Bremont introduces the Supernova Perpetual Calendar GMT Monopusher",
+   "link": "http://www.timeandwatches.com/2026/11/bremont-supernova-perpetual-calendar-gmt-monopusher.html",
+   "date": "2026-11-29T11:25:12.085000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJ34-_b4xEB00ozcZxETJ-MPkV9OkBivbEhgvWv6FwwXMjupvqLudo1-jpE8fjE0vsEKxS78vWwNq09H2Yft_aw1tP9lfdc5h7Tp_aj2hTBjTOq5Qi-AccrSbIfn47xUzEjjq6pvGhFUSErcQnBkw6SKrECDxILqE4yMF8SlLbL0UQBZ9AV4hNpDWKCcA/s72-w640-h426-c/Bremont%20Supernova%20Perpetual%20Calendar%20GMT%20Monopusher_001.jpg",
+   "source": "Time and Watches"
+  },
+  {
+   "title": "Buying Guide – Five Dive Watches Taking Things to the Extreme",
+   "link": "https://monochrome-watches.com/buying-guide-ultra-deep-dive-watches-oris-montblanc-delma-omega-rolex-specs-review-price/",
+   "date": "2026-11-29T10:35:03+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2023/08/Oris-AquisPro-4000m-Calibre-400-Deep-Diver-watch-hands-on-7-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "The Watch And The Wearer: Rosemary Arnold And Her Breitling Navitimer Cosmonaute",
+   "link": "https://www.fratellowatches.com/rosemary-arnold-and-her-breitling-navitimer-cosmonaute/",
+   "date": "2026-11-29T10:00:42+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Resemary-Arnold-Cosmonaute-cover.jpg",
+   "source": "Fratello Watches"
+  },
+  {
+   "title": "Blancpain’s new Carrousel Incliné brings exceptional chronometry and craftsmanship encased entirely within sapphire",
+   "link": "https://timeandtidewatches.com/blancpains-carrousel-incline-introducing/",
+   "date": "2026-11-29T07:00:11+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/Blancpain-Carrousel-Incline-Hero.jpg",
+   "source": "Time+Tide Watches"
+  },
   {
    "title": "Sunday Morning Showdown: Casio CMK-100 Vs. Citizen NJ0180",
    "link": "https://www.fratellowatches.com/sunday-morning-showdown-casio-cmk-100-vs-citizen-nj0180/",
@@ -1236,20 +1264,6 @@
    "source": "Monochrome Watches"
   },
   {
-   "title": "Shadow Icons: The Underappreciated References — Vacheron Constantin Overseas",
-   "link": "https://www.fratellowatches.com/shadow-icons-the-underappreciated-references-vacheron-constantin-overseas/",
-   "date": "2026-11-18T08:00:47+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Vacheron_Constantin_Overseas_Self-Winding_Ultra-Thin_2550AVacheron_Constantin_Overseas_Self-Winding_Ultra-Thin_2550TOP5Jorg-7.jpg",
-   "source": "Fratello Watches"
-  },
-  {
-   "title": "Interview – Beyond Revival, Alex Rosenfield’s Vision for the Future of Urban Jürgensen",
-   "link": "https://monochrome-watches.com/beyond-revival-alex-rosenfields-vision-for-the-future-of-urban-jurgensen/",
-   "date": "2026-11-18T08:00:16+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/11/interview-alex-rosenfield-urban-jurgensen-revival-and-future-of-brand-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "The Sartory-Billard SB04-E Shanga puts Tanzanian glassmaking at the heart of its dial",
    "link": "https://timeandtidewatches.com/sartory-billard-shanga-sb04-e-hands-on/",
    "date": "2026-11-18T07:00:54+00:00",
@@ -1465,13 +1479,6 @@
    "date": "2026-11-14T00:55:26+00:00",
    "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Revolution-Banner-50.png",
    "source": "Revolution"
-  },
-  {
-   "title": "14 of the best titanium watches to solve your lightweight needs",
-   "link": "https://timeandtidewatches.com/best-titanium-watches/",
-   "date": "2026-11-14T00:00:00+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-best-titanium-watches-2026-2-update.webp",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "The Highly Anticipated Studio Underd0g 04Series is Here with the Brand’s First Calendar Complication",
@@ -2116,13 +2123,6 @@
    "date": "2026-10-24T10:01:39+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/ALS_410_136_F_DATOGRAPH_PERPETUAL_2026-592x1024.jpg",
    "source": "A Timely Perspective"
-  },
-  {
-   "title": "A. Lange & Söhne Datograph Perpetual, a platinum edition with baguette-cut diamonds",
-   "link": "http://www.timeandwatches.com/2026/10/a-lange-soehne-datograph-perpetual-platinum-410136e.html",
-   "date": "2026-10-24T10:01:00+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvxyVfXehU7t7OZ77NR0w0MSeWoAFZ7mILd8GpjBtcvnyaS4q7f5De3xGnFOtUuHiKPVharUvDB-7PSBGPPmUCB3w895BfBuamIuok9AAdRTh8wM3waf_DNdHrScBlw1d2ZR6aioUOeSY2tnvDe_F5H4i_4y6sjL-fTy3hZaJ2ZMAUTF2GALu_cta-kT4/s72-w640-h480-c/ALS%20Datograph%20Perpetual%20410.136E_timeandwatches_001.jpg",
-   "source": "Time and Watches"
   },
   {
    "title": "A. Lange & Söhne DATOGRAPH PERPETUAL Ref. 410.136E: Baguette Diamonds On A Full Platinum Bracelet",
