@@ -1,77 +1,112 @@
 {
- "generated_at": "2026-11-30T14:00:44.017768+00:00",
+ "generated_at": "2026-11-30T15:20:11.442027+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-11-30T14:00:44.017768+00:00",
+   "last_success": "2026-11-30T15:20:11.442027+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-11-30T14:00:44.017768+00:00",
+   "last_success": "2026-11-30T15:20:11.442027+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-11-30T14:00:44.017768+00:00",
+   "last_success": "2026-11-30T15:20:11.442027+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-11-30T14:00:44.017768+00:00",
+   "last_success": "2026-11-30T15:20:11.442027+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-11-30T14:00:44.017768+00:00",
+   "last_success": "2026-11-30T15:20:11.442027+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 16,
-   "last_success": "2026-11-30T14:00:44.017768+00:00",
+   "last_success": "2026-11-30T15:20:11.442027+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-11-30T14:00:44.017768+00:00",
+   "last_success": "2026-11-30T15:20:11.442027+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-11-30T14:00:44.017768+00:00",
+   "last_success": "2026-11-30T15:20:11.442027+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-11-30T14:00:44.017768+00:00",
+   "last_success": "2026-11-30T15:20:11.442027+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Last Week in Watches: Blancpain Tilts Its Carrousel, Bremont Adds a Perpetual Calendar",
+   "link": "https://revolutionwatch.com/last-week-in-watches-blancpain-tilts-its-carrousel-bremont-adds-a-perpetual-calendar/",
+   "date": "2026-11-30T15:03:17+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Revolution-Banner-56.png",
+   "source": "Revolution"
+  },
+  {
+   "title": "Hands-On: the Frederique Constant Highlife Moonphase Date Manufacture",
+   "link": "http://wornandwound.com/review/hands-on-the-frederique-constant-highlife-moonphase-date-manufacture/",
+   "date": "2026-11-30T15:00:45+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/11/2026_10_FC_Moonphase_001_WR-scaled.jpg",
+   "source": "Worn & Wound"
+  },
+  {
+   "title": "Seiko teams up with Honda to celebrate one of Japan’s coolest little motorcycles",
+   "link": "https://timeandtidewatches.com/seiko-motocompo-seiko-5-video/",
+   "date": "2026-11-30T14:30:47+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-seiko-motocompo-seiko-5-sports.jpg",
+   "source": "Time+Tide Watches"
+  },
+  {
+   "title": "Introducing – The New Mido Commander 1959 with a Textured Salmon-Pink Dial",
+   "link": "https://monochrome-watches.com/mido-commander-1959-textured-salmon-pink-dial-mesh-steel-bracelet-2026-introducing-price/",
+   "date": "2026-11-30T14:00:49+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/11/Mido-Commander-1959-pink-guilloche-style-dial-milanese-steel-bracelet-M8429.4.77.11-1-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
   {
    "title": "Renaud Tixier Monday Skeleton: Hands-on Review",
    "link": "https://deployant.com/renaud-tixier-monday-skeleton-hands-on-review/?utm_source=rss&utm_medium=rss&utm_campaign=renaud-tixier-monday-skeleton-hands-on-review",
    "date": "2026-11-30T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/renaud-tixier-wrist.jpg",
    "source": "Deployant"
+  },
+  {
+   "title": "Mido Commander 1959 with salmon guilloché-style dial",
+   "link": "http://www.timeandwatches.com/2026/11/mido-commander-1959-salmon-dial.html",
+   "date": "2026-11-30T12:54:02.830000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0z7f5cRMbgT3qHDdMB0CC8VvFugQ_LATW2oXKCr1PPlSW0sbvOTIwLAoZIovA_KemWAGFZ6GqQUYHvWI8vLxmQlhjESWeALWxqk8i2AFefBeZnSv8drVc_L-tqHe94WkAIh5JSVGlbA25KsxqV0KLwxc15t4FVh02SfmYDnUcrDeD5MTH4_oe4XDu10k/s72-w640-h426-c/Mido%20Commander%201959,%20reference%20M8429.4.77.11_001.jpg",
+   "source": "Time and Watches"
   },
   {
    "title": "Introducing The Louis Vuitton Tambour Convergence Mirror Steel: U Can’t Touch This",
@@ -1250,13 +1285,6 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "Introducing – A Seconds Hand That Slows, Stops, Runs Backwards, Races Fast, but is Never Late… by Algorithme du Temps",
-   "link": "https://monochrome-watches.com/algorithme-du-temps-reveries-des-secondes-watch-indie-watchmaking-seconds-hand-non-linear-motion-introducing-price/",
-   "date": "2026-11-18T17:30:53+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/11/Algorithme-du-Temps-Reveries-des-Secondes-Watch-non-linear-seconds-hand-that-slows-stops-runs-backwards-7-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "Vive la France! 11 French watch brands are coming to London for one very special Weekender",
    "link": "https://timeandtidewatches.com/vive-lhorlogerie-time-tide-london-events/",
    "date": "2026-11-18T17:30:22+00:00",
@@ -1451,13 +1479,6 @@
    "date": "2026-11-15T10:58:13.305000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlm0AgCqYEI19pFA-5iilmBjhZEmaAXuU4e0qHpbnNE00PTEMHExIa6Ck0MW-xx7JkYRte_rxa1ceqm9_XBV1m1vKi0vBPQnu3y39M0kbID7VNpjdpw8Bhs74IDN3Qkps8mKBNBHGcEf0hVA8byQyjOczdz3zyE1T1rY06PJM0NUeBzTK8rVorCH76h2o/s72-w640-h480-c/TAG%20Heuer%20Formula%201%20Solargraph%20x%20Oracle%20Red%20Bull%20Racing_002.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "Wren returns to familiar waters with the Diver One Titanium Glacier",
-   "link": "https://timeandtidewatches.com/wren-diver-one-titanium-glacier-introducing/",
-   "date": "2026-11-15T07:00:48+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-wren-titanium-glacier.jpg",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "IAMWATCH 2026: The Future Looks Bright",
@@ -1740,13 +1761,6 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "Awake Presents More Stunning Dial Colors and New Compact Cases in Its Son Mai Silver Leaf Collection",
-   "link": "http://wornandwound.com/awake-presents-more-stunning-dial-colors-and-new-compact-cases-in-its-son-mai-silver-leaf-collection/",
-   "date": "2026-11-09T14:00:43+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/Awake-Silver-Leaf-1.jpg",
-   "source": "Worn & Wound"
-  },
-  {
    "title": "Bell & Ross Reimagines BR=03 Radar Ceramic Watch With Bold Green",
    "link": "https://www.atimelyperspective.com/bell-ross-reimagines-br03-radar-ceramic-watch-with-bold-green-prices/",
    "date": "2026-11-09T12:23:15+00:00",
@@ -1957,13 +1971,6 @@
    "source": "Revolution"
   },
   {
-   "title": "Inside Audemars Piguet Perspectives on Time Exhibition",
-   "link": "https://revolutionwatch.com/inside-audemars-piguet-perspectives-on-time-exhibition/",
-   "date": "2026-11-03T10:01:10+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Youtube-Thumbnail-Official-27.png",
-   "source": "Revolution"
-  },
-  {
    "title": "Hands-on Review: LOTH Watch 1 by Independent Watchmaker Tristan Ho",
    "link": "https://deployant.com/hands-on-review-loth-watch-1-by-independent-watchmaker-tristan-ho/?utm_source=rss&utm_medium=rss&utm_campaign=hands-on-review-loth-watch-1-by-independent-watchmaker-tristan-ho",
    "date": "2026-11-02T13:30:00+00:00",
@@ -2123,13 +2130,6 @@
    "date": "2026-10-25T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/10/billecart-salmon-flight-bottles.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "Jaeger-LeCoultre Master Ultra Thin Moon, now in a 36 mm pink gold case",
-   "link": "http://www.timeandwatches.com/2026/10/jaeger-lecoultre-master-ultra-thin-moon-pink-gold-36mm.html",
-   "date": "2026-10-25T07:06:04.624000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYf0nX8_Yo2Q8uNQHJfdxBdhbc_Fxu6UO_rqohwHuDbJjcEhMhQ5q85ThZOCkB40jJahSu9BbPYArXpJZ0uWCmSI5FSkNNI7QUC88qim59yKxLAgJOZuck4p0Yioz3yWQu-aZaASG4fKYdlRETn2MyTm714xn4DGqwdblHNaz_kskLUmZT5TeVhB4uw20/s72-w640-h426-c/Jaeger-LeCoultre%20Master%20Ultra%20Thin%20Moon%2036mm%20Q1242521_005.jpg",
-   "source": "Time and Watches"
   },
   {
    "title": "A. Lange & Söhne Unveils Datograph Perpetual With Platinum Bracelet",
