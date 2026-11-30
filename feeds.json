@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-11-29T22:00:37.668179+00:00",
+ "generated_at": "2026-11-30T00:00:41.615383+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-11-29T22:00:37.668179+00:00",
+   "last_success": "2026-11-30T00:00:41.615383+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "total": 40,
-   "last_success": "2026-11-29T21:43:43.644333+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-11-30T00:00:41.615383+00:00",
+   "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-11-29T22:00:37.668179+00:00",
+   "last_success": "2026-11-30T00:00:41.615383+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-11-29T22:00:37.668179+00:00",
+   "last_success": "2026-11-30T00:00:41.615383+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-11-29T22:00:37.668179+00:00",
+   "last_success": "2026-11-30T00:00:41.615383+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 16,
-   "last_success": "2026-11-29T22:00:37.668179+00:00",
+   "last_success": "2026-11-30T00:00:41.615383+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 6,
    "total": 40,
-   "last_success": "2026-11-29T21:43:43.644333+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-11-30T00:00:41.615383+00:00",
+   "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-11-29T22:00:37.668179+00:00",
+   "last_success": "2026-11-30T00:00:41.615383+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 30,
    "total": 40,
-   "last_success": "2026-11-29T21:43:43.644333+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-11-30T00:00:41.615383+00:00",
+   "error": null
   }
  },
  "items": [
+  {
+   "title": "CIGA Design Unveils The Zodiac Year Of The Goat Regulator Tourbillon",
+   "link": "https://www.fratellowatches.com/ciga-design-unveils-the-zodiac-year-of-the-goat-regulator-tourbillon/",
+   "date": "2026-11-29T23:01:14+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/资源-2-拷贝.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "KNIS Kyoto introduces new KOKU model that takes marking the time literally",
    "link": "https://timeandtidewatches.com/knis-kyoto-introduces-new-koku-model-that-takes-marking-the-time-literally/",
@@ -1262,13 +1269,6 @@
    "date": "2026-11-18T13:00:06.610000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpQXqjvyGvfxGCkdq244rMGM3r8v-0cQWWgSkLPEMrx73Z4u4vEk-TkwdZyeL-jqhP8qxCawA_6L7M6hZx4WN10pcVwIx3OpZt9xl0ygB98XfbSVmhHLMYCGKaqzNaEACfWTibxYmZDAjcOHmM5rTPPbxZH4OEoIYZtHFjVZuYyBxsqii2CH9AuEMd3vE/s72-w640-h426-c/Omega%20Seamaster%20Diver%20300M%2043.5%20mm%20ceramic%20210.62.44.20.13.001_001.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "Hands-On With The Peren One — The Brand’s First Chronograph And Integrated-Bracelet Watch",
-   "link": "https://www.fratellowatches.com/hands-on-peren-one/",
-   "date": "2026-11-18T12:00:31+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Peren-Chronograph-1.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "IAMWATCH, We Are Awed",
