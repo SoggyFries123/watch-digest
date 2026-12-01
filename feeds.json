@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-01T20:00:38.638264+00:00",
+ "generated_at": "2026-12-01T22:00:44.139784+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-01T20:00:38.638264+00:00",
+   "last_success": "2026-12-01T22:00:44.139784+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-01T20:00:38.638264+00:00",
+   "last_success": "2026-12-01T22:00:44.139784+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-01T20:00:38.638264+00:00",
+   "last_success": "2026-12-01T22:00:44.139784+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-01T20:00:38.638264+00:00",
+   "last_success": "2026-12-01T22:00:44.139784+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-01T20:00:38.638264+00:00",
+   "last_success": "2026-12-01T22:00:44.139784+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 16,
-   "last_success": "2026-12-01T20:00:38.638264+00:00",
+   "last_success": "2026-12-01T22:00:44.139784+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-01T20:00:38.638264+00:00",
+   "last_success": "2026-12-01T22:00:44.139784+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-01T20:00:38.638264+00:00",
+   "last_success": "2026-12-01T22:00:44.139784+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-01T20:00:38.638264+00:00",
+   "last_success": "2026-12-01T22:00:44.139784+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Pantone’s Aqua Splash 2027 Color Of The Year Makes Waves In Watch World",
+   "link": "https://www.atimelyperspective.com/pantones-aqua-splash-2027-color-of-the-year-makes-waves-in-watch-world/",
+   "date": "2026-12-01T21:17:30+00:00",
+   "image": "https://www.atimelyperspective.com/wp-content/uploads/RIGHT_aurora_image3.jpg-1024x1024.jpeg",
+   "source": "A Timely Perspective"
+  },
+  {
+   "title": "Recap: A Sneak Peek Showroom Event with Baltic and their New Stepgraph Pebble",
+   "link": "http://wornandwound.com/recap-a-sneak-peek-showroom-event-with-baltic-and-their-new-stepgraph-pebble/",
+   "date": "2026-12-01T21:00:42+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/11/2026_11_WUWS_Baltic_Showroom_Event_024_WR.jpg",
+   "source": "Worn & Wound"
+  },
   {
    "title": "Furlan Marri Introduces the Community Design Lab, a Launch Designed by the Enthusiast Community",
    "link": "http://wornandwound.com/furlan-marri-introduces-the-community-design-lab-a-launch-designed-by-the-enthusiast-community/",
@@ -1747,13 +1761,6 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "Nomos Introduces a New All Silver Version of the Club Sport Neomatik 34",
-   "link": "http://wornandwound.com/nomos-introduces-a-new-all-silver-version-of-the-club-sport-neomatik-34/",
-   "date": "2026-11-10T17:00:37+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/Nomos-Club-Sport-Silver-4.jpg",
-   "source": "Worn & Wound"
-  },
-  {
    "title": "How Spacewalks Shaped Konstantin Chaykin’s SC02C",
    "link": "https://revolutionwatch.com/how-spacewalks-shaped-konstantin-chaykins-sc02c/",
    "date": "2026-11-10T16:00:54+00:00",
@@ -2374,13 +2381,6 @@
    "link": "https://www.atimelyperspective.com/vacheron-constantin-pushes-dial-art-further-with-animal-kingdom-tribute/",
    "date": "2026-08-28T07:33:09+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/octo--724x1024.jpeg",
-   "source": "A Timely Perspective"
-  },
-  {
-   "title": "IWC Goes Purple For Singapore With New Mercedes-AMG Petronas F1 Watch",
-   "link": "https://www.atimelyperspective.com/iwc-goes-purple-for-singapore-with-new-mercedes-amg-petronas-f1-watch/",
-   "date": "2026-08-27T19:58:38+00:00",
-   "image": "https://www.atimelyperspective.com/wp-content/uploads/IW388131_Mood_Front-1.jpeg",
    "source": "A Timely Perspective"
   },
   {
