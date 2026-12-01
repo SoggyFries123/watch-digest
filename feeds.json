@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-01T12:00:42.191055+00:00",
+ "generated_at": "2026-12-01T14:00:42.792549+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-01T12:00:42.191055+00:00",
+   "last_success": "2026-12-01T14:00:42.792549+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-01T12:00:42.191055+00:00",
+   "last_success": "2026-12-01T14:00:42.792549+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-01T12:00:42.191055+00:00",
+   "last_success": "2026-12-01T14:00:42.792549+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-01T12:00:42.191055+00:00",
+   "last_success": "2026-12-01T14:00:42.792549+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-01T12:00:42.191055+00:00",
+   "last_success": "2026-12-01T14:00:42.792549+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 16,
-   "last_success": "2026-12-01T12:00:42.191055+00:00",
+   "last_success": "2026-12-01T14:00:42.792549+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-01T12:00:42.191055+00:00",
+   "last_success": "2026-12-01T14:00:42.792549+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-01T12:00:42.191055+00:00",
+   "last_success": "2026-12-01T14:00:42.792549+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-01T12:00:42.191055+00:00",
+   "last_success": "2026-12-01T14:00:42.792549+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Hublot and Jeff Koons take the MP-14 Origin into wild high jewellery territory",
+   "link": "https://timeandtidewatches.com/hublot-mp-14-origin-jeff-koons-introducing/",
+   "date": "2026-12-01T14:00:12+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-hublot-mp-14-jeff-koons.webp",
+   "source": "Time+Tide Watches"
+  },
+  {
+   "title": "Heuer’s Rare 1970s Chronographs",
+   "link": "https://revolutionwatch.com/heuers-rare-1970s-chronographs/",
+   "date": "2026-12-01T12:00:37+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/18-Vintage-Heuer-Chronograph.jpg",
+   "source": "Revolution"
+  },
   {
    "title": "Four Baume & Mercier Watches Worth Gifting This Holiday Season",
    "link": "https://www.fratellowatches.com/four-baume-mercier-watches-worth-gifting-this-holiday-season/",
@@ -1488,13 +1502,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "Through a dealer’s lens: The extraordinary watches of Mann About Time Volume 1",
-   "link": "https://timeandtidewatches.com/mann-about-time-volume-1-recommended-reading/",
-   "date": "2026-11-16T07:00:52+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/01_cover.jpg",
-   "source": "Time+Tide Watches"
-  },
-  {
    "title": "Independence day: Six watches to kickstart your independent watchmaking collection",
    "link": "https://deployant.com/independence-day-six-watches-to-kickstart-your-independent-watchmaking-collection/?utm_source=rss&utm_medium=rss&utm_campaign=independence-day-six-watches-to-kickstart-your-independent-watchmaking-collection",
    "date": "2026-11-15T13:30:00+00:00",
@@ -1981,13 +1988,6 @@
    "title": "Blancpain’s Six Masterpieces: The Watches That Revived High Watchmaking",
    "link": "https://revolutionwatch.com/blancpains-six-masterpieces-the-watches-that-revived-high-watchmaking-2/",
    "date": "2026-11-03T10:06:45+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Youtube-Thumbnail-Official-28.png",
-   "source": "Revolution"
-  },
-  {
-   "title": "Blancpain’s Six Masterpieces: The Watches That Revived High Watchmaking",
-   "link": "https://revolutionwatch.com/blancpains-six-masterpieces-the-watches-that-revived-high-watchmaking/",
-   "date": "2026-11-03T10:05:48+00:00",
    "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Youtube-Thumbnail-Official-28.png",
    "source": "Revolution"
   },
