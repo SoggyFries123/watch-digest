@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-01T08:00:40.185095+00:00",
+ "generated_at": "2026-12-01T10:00:41.245788+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-01T08:00:40.185095+00:00",
+   "last_success": "2026-12-01T10:00:41.245788+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-01T08:00:40.185095+00:00",
+   "last_success": "2026-12-01T10:00:41.245788+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-01T08:00:40.185095+00:00",
+   "last_success": "2026-12-01T10:00:41.245788+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-01T08:00:40.185095+00:00",
+   "last_success": "2026-12-01T10:00:41.245788+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-01T08:00:40.185095+00:00",
+   "last_success": "2026-12-01T10:00:41.245788+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 16,
-   "last_success": "2026-12-01T08:00:40.185095+00:00",
+   "last_success": "2026-12-01T10:00:41.245788+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-01T08:00:40.185095+00:00",
+   "last_success": "2026-12-01T10:00:41.245788+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-01T08:00:40.185095+00:00",
+   "last_success": "2026-12-01T10:00:41.245788+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-01T08:00:40.185095+00:00",
+   "last_success": "2026-12-01T10:00:41.245788+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Longines Conquest Chronograph Ski Edition 2027: Titanium and Carbon",
+   "link": "https://deployant.com/longines-conquest-chrono-ski-edition-2027/?utm_source=rss&utm_medium=rss&utm_campaign=longines-conquest-chrono-ski-edition-2027",
+   "date": "2026-12-01T10:00:00+00:00",
+   "image": "https://deployant.com/wp-content/uploads/2026/12/ConquestChronoSkiEdition2027_L3.837.1.22.9_sRGB_BTL2_4x3-for-deployant.jpeg",
+   "source": "Deployant"
+  },
+  {
+   "title": "Introducing – The Beaubleu Ecce & Figura Vol.2, A New Palette for the Brand’s Signature Designs",
+   "link": "https://monochrome-watches.com/beaubleu-ecce-figura-volume-2-new-dials-for-permanent-collection-moka-mezzo-cherry-emerald-empire-consort-pearl-introducing-price/",
+   "date": "2026-12-01T08:00:17+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/Beaubleu-Ecce-and-Figura-Volume-2-new-colours-for-permanent-collection-1-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
   {
    "title": "Daan’s Best Watches Of 2026: Featuring JLC, Ressence, Anoma, And More",
    "link": "https://www.fratellowatches.com/daans-best-watches-of-2026/",
@@ -1285,13 +1299,6 @@
    "source": "Fratello Watches"
   },
   {
-   "title": "First Look – Oris Welcomes Another Famous Character to Its Collection with the Doraemon Limited Edition (Incl. Video)",
-   "link": "https://monochrome-watches.com/oris-doraemon-limited-edition-big-crown-pointer-date-manga-inspired-video-review-price/",
-   "date": "2026-11-19T08:01:38+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/11/Oris-Doraemon-Limited-Edition-Big-Crown-Pointer-Date-Japanese-Manga-Inspired-video-review-10-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "Jaeger-LeCoultre Debuts their Eighth “Collectibles” Capsule, a Tribute to “LeCoultre” Stamped Watches Assembled in America",
    "link": "http://wornandwound.com/jaeger-lecoultre-debuts-their-eighth-collectibles-capsule-a-tribute-to-lecoultre-stamped-watches-assembled-in-america/",
    "date": "2026-11-18T20:00:58+00:00",
@@ -2150,13 +2157,6 @@
    "link": "https://deployant.com/new-release-a-lange-sohne-datograph-perpetual-ref-410136e-platinum/?utm_source=rss&utm_medium=rss&utm_campaign=new-release-a-lange-sohne-datograph-perpetual-ref-410136e-platinum",
    "date": "2026-10-24T10:00:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/10/als-datograph-perpetual-platinum-hero-front-angle-deployant-1200x1600.jpg",
-   "source": "Deployant"
-  },
-  {
-   "title": "New: Favre Leuba Chief Tourbillon Guilloché",
-   "link": "https://deployant.com/new-favre-leuba-chief-tourbillon-guilloche/?utm_source=rss&utm_medium=rss&utm_campaign=new-favre-leuba-chief-tourbillon-guilloche",
-   "date": "2026-10-23T13:00:00+00:00",
-   "image": "https://deployant.com/wp-content/uploads/2026/10/Chief-Tourbillon-Guilloche1-for-deployant.jpeg",
    "source": "Deployant"
   },
   {
