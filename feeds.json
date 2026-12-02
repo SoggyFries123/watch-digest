@@ -1,71 +1,106 @@
 {
- "generated_at": "2026-12-02T10:00:39.789373+00:00",
+ "generated_at": "2026-12-02T12:00:41.832031+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-02T10:00:39.789373+00:00",
+   "last_success": "2026-12-02T12:00:41.832031+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-02T10:00:39.789373+00:00",
+   "last_success": "2026-12-02T12:00:41.832031+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-02T10:00:39.789373+00:00",
+   "last_success": "2026-12-02T12:00:41.832031+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-02T10:00:39.789373+00:00",
+   "last_success": "2026-12-02T12:00:41.832031+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-02T10:00:39.789373+00:00",
+   "last_success": "2026-12-02T12:00:41.832031+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 16,
-   "last_success": "2026-12-02T10:00:39.789373+00:00",
+   "last_success": "2026-12-02T12:00:41.832031+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-02T10:00:39.789373+00:00",
+   "last_success": "2026-12-02T12:00:41.832031+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-02T10:00:39.789373+00:00",
+   "last_success": "2026-12-02T12:00:41.832031+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-02T10:00:39.789373+00:00",
+   "last_success": "2026-12-02T12:00:41.832031+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Introducing: Two Campanola Small Second Mechanical Limited Editions",
+   "link": "https://www.fratellowatches.com/new-campanola-small-second-mechanical-limited-editions/",
+   "date": "2026-12-02T12:00:54+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/HEADER_Campanola_NZ4000-56N_IMG01_re2.jpg",
+   "source": "Fratello Watches"
+  },
+  {
+   "title": "Accutron: The Art of Doing Things Differently",
+   "link": "https://revolutionwatch.com/accutron-the-art-of-doing-things-differently/",
+   "date": "2026-12-02T12:00:18+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/07-Accutron-Adv.jpg",
+   "source": "Revolution"
+  },
+  {
+   "title": "A Closer Look: MB&F LM101 Gabriel Colliard",
+   "link": "https://revolutionwatch.com/a-closer-look-mbf-lm101-gabriel-colliard/",
+   "date": "2026-12-02T10:01:18+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/MBF-LM101-Gabriel-Colliard-banner.jpg",
+   "source": "Revolution"
+  },
+  {
+   "title": "Event – Results of the CH24 Watch of the Year 2026",
+   "link": "https://monochrome-watches.com/results-of-the-ch24-watch-of-the-year-2026/",
+   "date": "2026-12-02T10:00:20+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/261029CH24-WOTY2026-MK0053-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "My First G-Shock: Bodysurfing At Bondi With The G-5600UE-1",
+   "link": "https://www.fratellowatches.com/my-first-g-shock-the-g-5600ue-1/",
+   "date": "2026-12-02T10:00:18+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Henry-Casio-G-Shock-5600-Solar-2.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Introducing – MeisterSinger’s Pangaea Edition 2026 Goes Burgundy",
    "link": "https://monochrome-watches.com/meistersinger-edition-pangaea-2026-burgundy-dial-automatic-single-hand-watch-introducing-price/",
@@ -1201,13 +1236,6 @@
    "source": "Time+Tide Watches"
   },
   {
-   "title": "Photo Report: Watch Spotting At The Fratello × Gallet Event",
-   "link": "https://www.fratellowatches.com/photo-report-watch-spotting-at-the-fratello-x-gallet-event/",
-   "date": "2026-11-21T06:00:07+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Fratello-x-Gallet-Event-The-Hague-6.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "eBay Finds: A Collector Grade Omega Constellation, and So Many Seikos!",
    "link": "http://wornandwound.com/ebay-finds-a-collector-grade-omega-constellation-and-so-many-seikos/",
    "date": "2026-11-20T20:00:48+00:00",
@@ -1220,13 +1248,6 @@
    "date": "2026-11-20T17:01:51+00:00",
    "image": "https://monochrome-watches.com/app/uploads/2026/11/Nodus-x-Oracle-Time-Sector-Sport-II-Red-Jasper-1-600x237.jpg",
    "source": "Monochrome Watches"
-  },
-  {
-   "title": "Introducing: The Nodus × Oracle Time Sector II Sport Red Jasper",
-   "link": "https://www.fratellowatches.com/introducing-the-nodus-x-oracle-time-sector-ii-sport-red-jasper/",
-   "date": "2026-11-20T17:00:40+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Nodus-Sector-Sport-Oracle-Time-HD-12.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "The Time To Drive Festival Combined a Watch Fair With Car Show While Flipping the Script on Both",
@@ -1262,13 +1283,6 @@
    "date": "2026-11-20T11:26:08.002000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgClK2St3vjuCIHA_srbtVPfac4Qvia-2WQwiA-8tnNplVVbT9MDDyHLXTri6SS6WTOyfWWMgbEhw9q5n23mT84UbeJHY91GlA-bHIPuH3jcVab3TsK85CF_1e9Gm7EfcKTQBARbk5h8pFkiVoS-Hli5MEhp77e1XruGQqoKDxadtM76bnunJ_zuqIay28/s72-w640-h426-c/Hublot%20Big-Bang-Original-Unico-Titanium-Denim-43-mm-001.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "First Look – The Cimier 47° North Purple Dusk, Adding Fun to the Accessible Field Watch",
-   "link": "https://monochrome-watches.com/cimier-47-degree-north-purple-dusk-accessible-automatic-field-watch-review-price/",
-   "date": "2026-11-20T11:00:28+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/11/Cimier-47-degree-North-Purple-Dusk-accessible-automatic-field-watch-review-9-600x237.jpg",
-   "source": "Monochrome Watches"
   },
   {
    "title": "How A. Lange & Söhne Became a Chronograph Powerhouse | Anthony de Haas & Wei Koh",
@@ -1983,20 +1997,6 @@
    "date": "2026-11-03T11:36:42+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/LR_AS_RK_MFR_Zeitgeist_1665_3N_Wristshot01-1024x683.jpg",
    "source": "A Timely Perspective"
-  },
-  {
-   "title": "Inside the New Urban Jürgensen: Alex Rosenfield on the Maison, UJ2 and What Comes Next",
-   "link": "https://revolutionwatch.com/inside-the-new-urban-jurgensen-alex-rosenfield-on-the-maison-uj2-and-what-comes-next/",
-   "date": "2026-11-03T10:12:06+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Youtube-Thumbnail-Official-30.png",
-   "source": "Revolution"
-  },
-  {
-   "title": "Bvlgari Octo Finissimo 37: Jonathan Brinbaum on Life Beyond the Records",
-   "link": "https://revolutionwatch.com/bvlgari-octo-finissimo-37-jonathan-brinbaum-on-life-beyond-the-records/",
-   "date": "2026-11-03T10:08:35+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Youtube-Thumbnail-Official-29.png",
-   "source": "Revolution"
   },
   {
    "title": "Hands-on Review: LOTH Watch 1 by Independent Watchmaker Tristan Ho",
