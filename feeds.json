@@ -1,71 +1,106 @@
 {
- "generated_at": "2026-12-03T16:00:43.136353+00:00",
+ "generated_at": "2026-12-03T18:00:42.621042+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-03T16:00:43.136353+00:00",
+   "last_success": "2026-12-03T18:00:42.621042+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-03T16:00:43.136353+00:00",
+   "last_success": "2026-12-03T18:00:42.621042+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-03T16:00:43.136353+00:00",
+   "last_success": "2026-12-03T18:00:42.621042+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-03T16:00:43.136353+00:00",
+   "last_success": "2026-12-03T18:00:42.621042+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-03T16:00:43.136353+00:00",
+   "last_success": "2026-12-03T18:00:42.621042+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 16,
-   "last_success": "2026-12-03T16:00:43.136353+00:00",
+   "last_success": "2026-12-03T18:00:42.621042+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-03T16:00:43.136353+00:00",
+   "last_success": "2026-12-03T18:00:42.621042+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-03T16:00:43.136353+00:00",
+   "last_success": "2026-12-03T18:00:42.621042+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-03T16:00:43.136353+00:00",
+   "last_success": "2026-12-03T18:00:42.621042+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Oris Saddles Up With Yellowstone Creator Taylor Sheridan’s Bosque Ranch",
+   "link": "https://www.atimelyperspective.com/oris-saddles-up-with-yellowstone-creator-taylor-sheridans-bosque-ranch/",
+   "date": "2026-12-03T17:46:51+00:00",
+   "image": "https://www.atimelyperspective.com/wp-content/uploads/Taylor-Sheridan-1024x683.jpg",
+   "source": "A Timely Perspective"
+  },
+  {
+   "title": "Remembering Alain Silberstein As 40th Anniversary Set Is Unveiled",
+   "link": "https://www.atimelyperspective.com/remembering-alain-silberstein-as-40th-anniversary-set-is-unveiled/",
+   "date": "2026-12-03T17:20:15+00:00",
+   "image": "https://www.atimelyperspective.com/wp-content/uploads/IMG_1929-1024x1024.jpg",
+   "source": "A Timely Perspective"
+  },
+  {
+   "title": "Armin Strom Tribute 2 Palladium with hand-crafted mainplate",
+   "link": "http://www.timeandwatches.com/2026/12/armin-strom-tribute-2-palladium.html",
+   "date": "2026-12-03T16:03:28.217000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4AdUI3h4TnmEsDTv4T_55DLQauq3ogQXCop6BS00-jk5hIvcTKsqJW649W_hcD9eoODAQhqFtSemdq8M70cwQXV5EGTmXG_Ns4xJpprgEQULpn1ClwZHHegx_72IO7grULEOkAdACZaOQXA_IcN7JyVzAhxxblxxPyZEEnc6-aZB6KVq2IgsPMEh_MFM/s72-w640-h426-c/Armin%20Strom_Tribute2_Palladium_004.jpg",
+   "source": "Time and Watches"
+  },
+  {
+   "title": "First Look – Armin Strom Tribute² Palladium, The Best So Far? (Incl. Video)",
+   "link": "https://monochrome-watches.com/hands-on-video-review-armin-strom-tribute-squared-palladium-independent-watchmaking-price-specs/",
+   "date": "2026-12-03T16:01:20+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/Armin-Strom-Tribute2-Palladium-engraved-dial-video-review-7-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "Introducing: The Neode N01 — Successfully Challenging Conventions",
+   "link": "https://www.fratellowatches.com/neode-n01-succesfully-challenging-conventions/",
+   "date": "2026-12-03T16:00:59+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Neode-N01-Slate-Grey-1.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Review: the Mount West Watch Co Summit",
    "link": "http://wornandwound.com/review/review-the-mount-west-watch-co-summit/",
@@ -1215,13 +1250,6 @@
    "source": "Fratello Watches"
   },
   {
-   "title": "Introducing – Chinese Indie Watchmaker Qian GuoBiao Releases the Full Titanium Facing The Sky 2.0",
-   "link": "https://monochrome-watches.com/chinese-indie-watchmaker-qian-guobiao-releases-the-full-titanium-facing-the-sky-2-0-bracelet-blue-lagoon-british-racing-green-introducing-price/",
-   "date": "2026-11-23T08:00:01+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/11/Qian-GuoBiao-Facing-The-Sky-2.0-Full-Titanium-Bracelet-Chinese-Independent-Watchmaking-1-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "17 of the best quartz watches that rub it into quartz snobs’ faces",
    "link": "https://timeandtidewatches.com/best-quartz-watches/",
    "date": "2026-11-23T07:00:00+00:00",
@@ -1269,13 +1297,6 @@
    "date": "2026-11-22T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/rexhep-1.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "Is It An Issue When A Brand’s “Best” Watches Are Limited Editions?",
-   "link": "https://www.fratellowatches.com/when-a-brands-best-watches-are-limited-editions/",
-   "date": "2026-11-22T10:00:02+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/08/Blancpain-Bathyscaphe-70th-Anniversary-6.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "Atelier Wen Ancestra Baishi: a one-of-one creation for TimeForArt 2026",
@@ -2132,13 +2153,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "Audemars Piguet launches The Watch Keepers, its official Certified Pre-Owned service",
-   "link": "http://www.timeandwatches.com/2026/10/audemars-piguet-the-watch-keepers-certified-pre-owned.html",
-   "date": "2026-10-27T18:49:46.560000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2HIAFkl9VLOToG7YEkQDNSSxS30QzpsWKMXH0FcW0cMeABun558z9WSbpBc-gF53jUYflQV3i3ZwwH_SaZUN-orME3EYGZl_2I7rRuDN3RjaMUQUtvhWMuefesJIhjMBOmRjuVS9iQCGT2DvcDDDoPJHJZE6BUi1oRIqx5ULz4s_AYo89f0tr4YqX3xY/s72-w640-h426-c/The%20Watch%20Keepers_Home%20page.jpg",
-   "source": "Time and Watches"
-  },
-  {
    "title": "Philippe Dufour: A Visit to His Workshop and the LeCoultre Compass Camera",
    "link": "https://deployant.com/philippe-dufour-a-visit-to-his-workshop-and-the-lecoultre-compass-camera/?utm_source=rss&utm_medium=rss&utm_campaign=philippe-dufour-a-visit-to-his-workshop-and-the-lecoultre-compass-camera",
    "date": "2026-10-27T13:30:00+00:00",
@@ -2367,20 +2381,6 @@
    "link": "https://www.atimelyperspective.com/ahead-of-geneva-watch-days-inside-watch-week-aspen-turned-town-into/",
    "date": "2026-09-01T09:25:03+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/WWA_RBock_08152026_ClosingParty-88-1024x683.jpeg",
-   "source": "A Timely Perspective"
-  },
-  {
-   "title": "Open-Worked Dials Just Got Way Better Thanks To  Parmigiani Fleurier",
-   "link": "https://www.atimelyperspective.com/open-worked-dials-just-got-way-better-thanks-to-parmigiani-fleurier-tonda-pf-skeleton-milano-blue-price/",
-   "date": "2026-08-31T17:06:28+00:00",
-   "image": "https://www.atimelyperspective.com/wp-content/uploads/TECHNICAL_VISUAL_TONDA_PF_SKELETON_ROSE_GOLD__7-2-1024x820.jpeg",
-   "source": "A Timely Perspective"
-  },
-  {
-   "title": "Vacheron Constantin Pushes Dial Art Further With Animal Kingdom Tribute",
-   "link": "https://www.atimelyperspective.com/vacheron-constantin-pushes-dial-art-further-with-animal-kingdom-tribute/",
-   "date": "2026-08-28T07:33:09+00:00",
-   "image": "https://www.atimelyperspective.com/wp-content/uploads/octo--724x1024.jpeg",
    "source": "A Timely Perspective"
   },
   {
