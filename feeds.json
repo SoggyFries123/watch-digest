@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-04T20:00:42.309978+00:00",
+ "generated_at": "2026-12-04T22:00:39.162382+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-04T20:00:42.309978+00:00",
+   "last_success": "2026-12-04T22:00:39.162382+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-04T20:00:42.309978+00:00",
+   "last_success": "2026-12-04T22:00:39.162382+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-04T20:00:42.309978+00:00",
+   "last_success": "2026-12-04T22:00:39.162382+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-04T20:00:42.309978+00:00",
+   "last_success": "2026-12-04T22:00:39.162382+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-04T20:00:42.309978+00:00",
+   "last_success": "2026-12-04T22:00:39.162382+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-04T20:00:42.309978+00:00",
+   "last_success": "2026-12-04T22:00:39.162382+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-04T20:00:42.309978+00:00",
+   "last_success": "2026-12-04T22:00:39.162382+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-04T20:00:42.309978+00:00",
+   "last_success": "2026-12-04T22:00:39.162382+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-04T20:00:42.309978+00:00",
+   "last_success": "2026-12-04T22:00:39.162382+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Welcome to Worn & Wound’s Best of 2026 Readers’ Poll",
+   "link": "http://wornandwound.com/welcome-to-worn-wounds-best-of-2026-readers-poll/",
+   "date": "2026-12-04T20:00:30+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/12/v2-Blog-feature-image-·-1920×1080@2x.jpg",
+   "source": "Worn & Wound"
+  },
   {
    "title": "Hands-on – A. Lange & Söhne Saxonia Annual Calendar with Its New Reduced Diameter",
    "link": "https://monochrome-watches.com/a-lange-sohne-saxonia-annual-calendar-36mm-review-price/",
@@ -1801,13 +1808,6 @@
    "date": "2026-11-13T00:02:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/Fears-Being-Fearless-Creative-Standing-Image.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "Vacheron Constantin Adds Two New References to the Fiftysix Collection",
-   "link": "http://wornandwound.com/vacheron-constantin-adds-two-new-references-to-the-fiftysix-collection/",
-   "date": "2026-11-12T20:00:54+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/VC-Fiftysix-Gray-47.jpg",
-   "source": "Worn & Wound"
   },
   {
    "title": "Nomos Glashütte introduces the Club Sport neomatik 34 all silver",
