@@ -1,71 +1,106 @@
 {
- "generated_at": "2026-12-04T14:44:42.732678+00:00",
+ "generated_at": "2026-12-04T16:00:50.486180+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-04T14:44:42.732678+00:00",
+   "last_success": "2026-12-04T16:00:50.486180+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-04T14:44:42.732678+00:00",
+   "last_success": "2026-12-04T16:00:50.486180+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-04T14:44:42.732678+00:00",
+   "last_success": "2026-12-04T16:00:50.486180+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-04T14:44:42.732678+00:00",
+   "last_success": "2026-12-04T16:00:50.486180+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-04T14:44:42.732678+00:00",
+   "last_success": "2026-12-04T16:00:50.486180+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
-   "total": 16,
-   "last_success": "2026-12-04T14:44:42.732678+00:00",
+   "total": 17,
+   "last_success": "2026-12-04T16:00:50.486180+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-04T14:44:42.732678+00:00",
+   "last_success": "2026-12-04T16:00:50.486180+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-04T14:44:42.732678+00:00",
+   "last_success": "2026-12-04T16:00:50.486180+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-04T14:44:42.732678+00:00",
+   "last_success": "2026-12-04T16:00:50.486180+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Game, set and time for Frederique Constant",
+   "link": "https://revolutionwatch.com/game-set-and-time-for-frederique-constant/",
+   "date": "2026-12-04T15:55:35+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/11-Frederique-Constant-PEL.jpg",
+   "source": "Revolution"
+  },
+  {
+   "title": "Holthinrichs × Sartory-Billard New Deco for Exquisite Timepieces",
+   "link": "https://quillandpad.com/2026/12/04/holthinrichs-x-sartory-billard-new-deco-for-exquisite-timepieces/",
+   "date": "2026-12-04T15:05:00+00:00",
+   "image": "https://quillandpad.com/wp-content/uploads/2026/12/fm.jpg",
+   "source": "Quill & Pad"
+  },
+  {
+   "title": "Introducing – The Holthinrichs x Sartory-Billard New Deco, Where Art Nouveau Meets Art Deco",
+   "link": "https://monochrome-watches.com/holthinrichs-x-sartory-billard-new-deco-where-art-nouveau-meets-art-deco-introducing-price/",
+   "date": "2026-12-04T15:01:30+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/Holthinrichs-x-Sartory-Billard-New-Deco-Grand-Cru-and-Paauw-1-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "eBay Finds: Great Vintage Watches From Bulova, Zodiac, Movado, and More!",
+   "link": "http://wornandwound.com/ebay-finds-great-vintage-watches-from-bulova-zodiac-movado-and-more/",
+   "date": "2026-12-04T15:00:47+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/12/eBay-Finds-12.4.26-4.jpg",
+   "source": "Worn & Wound"
+  },
+  {
+   "title": "Introducing The Vostra ALT-8080: A Seriously Capable Digital Watch With A Playful Twist",
+   "link": "https://www.fratellowatches.com/introducing-the-vostra-alt-8080/",
+   "date": "2026-12-04T15:00:42+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Vostra-ALT-8080-Purple-01.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "F.P.Journe Opens First Singapore Boutique at Raffles",
    "link": "https://deployant.com/f-p-journe-opens-first-singapore-boutique-at-raffles/?utm_source=rss&utm_medium=rss&utm_campaign=f-p-journe-opens-first-singapore-boutique-at-raffles",
@@ -1215,13 +1250,6 @@
    "source": "Revolution"
   },
   {
-   "title": "In-Depth – The Blancpain Carrousel Incliné, a New Angle on Chronometric Precision (Incl. Video)",
-   "link": "https://monochrome-watches.com/blancpain-carrousel-incline-inclined-carrousel-regulating-organ-sapphire-case-video-review-price/",
-   "date": "2026-11-24T09:01:37+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/11/blancpain-carrousel-incline-inclined-carrousel-regulating-organ-sapphire-case-video-review-11-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "Hands-On With The All-New Blancpain Carrousel Incliné: A New Angle On Precision",
    "link": "https://www.fratellowatches.com/hands-on-with-the-all-new-blancpain-carrousel-incline-a-new-angle-on-precision/",
    "date": "2026-11-24T09:00:26+00:00",
@@ -1290,13 +1318,6 @@
    "date": "2026-11-23T11:41:54.510000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUUJ-0cReTXKBWA_PxuEKWxfZhAhvEcniD8LPppnfp6uKcIx1o1sbndH1y5vDETJ-CjpRIbZPPVufy2JKsLUtlp8sZIvTvr9u7LdPeV0aIyYs8i2_2a9x5kQE3VS4nLLdnq7C0edVLOp-C3taiqrKSzM7QPNE74uMexo8IIW3gvQtY1bvYlGOEL38Ma1w/s72-w640-h426-c/Louis%20Vuitton%20Tambour%20Convergence%20Mirror%20Steel_002.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "Hands-On With The Synchron Ti300M Poseidon Deep Black",
-   "link": "https://www.fratellowatches.com/hands-on-with-the-synchron-ti300m-poseidon-deep-black/",
-   "date": "2026-11-23T10:00:33+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Synchron-Ti300M-Poseidon-Deep-Black-7.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "17 of the best quartz watches that rub it into quartz snobs’ faces",
@@ -1782,13 +1803,6 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "Ulysse Nardin Introduces the Freak S Purple Enamel",
-   "link": "http://wornandwound.com/ulysse-nardin-introduces-the-freak-s-purple-enamel/",
-   "date": "2026-11-12T17:00:15+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/2026_UN_Freak-S_Purple_3.jpg",
-   "source": "Worn & Wound"
-  },
-  {
    "title": "Nomos Glashütte introduces the Club Sport neomatik 34 all silver",
    "link": "http://www.timeandwatches.com/2026/11/nomos-club-sport-neomatik-34-all-silver-758-758-sb.html",
    "date": "2026-11-12T14:05:11.320000+00:00",
@@ -1990,13 +2004,6 @@
    "date": "2026-11-06T07:51:44.714000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj39DCoHVwfLNesNR1T7XcxkWIMVzNZMXIljgDBhPleZY4NpPnKRHjJJM3b0YV95L12dLAqtcRP7I9twyHq6WhD7WZZ-LrnNuaKwWFuGXF_69HfCVCY3-gDyWfYHYIc5PbPLSdBNxFqtFGXSwGIXOj1tNpcaul75qObaybhH_SF4iFnlPCdik4cwYzZzhs/s72-w640-h336-c/GPHG-2026%20Live%20Broadcast.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "Six Lectures to Make Time for at IAMWATCH 2026",
-   "link": "https://revolutionwatch.com/six-lectures-to-make-time-for-at-iamwatch-2026/",
-   "date": "2026-11-06T07:01:29+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Revolution-Banner-47.png",
-   "source": "Revolution"
   },
   {
    "title": "IAMWATCH 2026 Singapore: Come and Celebrate Independent Watchmaking",
