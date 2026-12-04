@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-04T16:00:50.486180+00:00",
+ "generated_at": "2026-12-04T18:00:45.135359+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-04T16:00:50.486180+00:00",
+   "last_success": "2026-12-04T18:00:45.135359+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-04T16:00:50.486180+00:00",
+   "last_success": "2026-12-04T18:00:45.135359+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-04T16:00:50.486180+00:00",
+   "last_success": "2026-12-04T18:00:45.135359+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-04T16:00:50.486180+00:00",
+   "last_success": "2026-12-04T18:00:45.135359+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-04T16:00:50.486180+00:00",
+   "last_success": "2026-12-04T18:00:45.135359+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-04T16:00:50.486180+00:00",
+   "last_success": "2026-12-04T18:00:45.135359+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-04T16:00:50.486180+00:00",
+   "last_success": "2026-12-04T18:00:45.135359+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-04T16:00:50.486180+00:00",
+   "last_success": "2026-12-04T18:00:45.135359+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-04T16:00:50.486180+00:00",
+   "last_success": "2026-12-04T18:00:45.135359+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Part 2: Vacheron Constantin – Behind The Scenes As A Concours Juror",
+   "link": "https://www.atimelyperspective.com/part-2-vacheron-constantin-behind-the-scenes-as-a-concours-juror/",
+   "date": "2026-12-04T17:38:34+00:00",
+   "image": "https://www.atimelyperspective.com/wp-content/uploads/IMG_1712-768x1024.jpeg",
+   "source": "A Timely Perspective"
+  },
   {
    "title": "Game, set and time for Frederique Constant",
    "link": "https://revolutionwatch.com/game-set-and-time-for-frederique-constant/",
@@ -2382,13 +2389,6 @@
    "date": "2026-09-01T19:14:44+00:00",
    "image": "https://quillandpad.com/wp-content/uploads/2026/09/Arnold-Son-HM-Pietersite-3_4-cover-2.jpg",
    "source": "Quill & Pad"
-  },
-  {
-   "title": "Before Geneva Watch Days Go Inside Watch Week Aspen",
-   "link": "https://www.atimelyperspective.com/ahead-of-geneva-watch-days-inside-watch-week-aspen-turned-town-into/",
-   "date": "2026-09-01T09:25:03+00:00",
-   "image": "https://www.atimelyperspective.com/wp-content/uploads/WWA_RBock_08152026_ClosingParty-88-1024x683.jpeg",
-   "source": "A Timely Perspective"
   },
   {
    "title": "A World in Platinum: The Andersen Genève Communication 45 and the Art of the Worldtimer",
