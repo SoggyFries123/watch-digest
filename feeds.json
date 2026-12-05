@@ -1,71 +1,106 @@
 {
- "generated_at": "2026-12-05T08:00:39.439109+00:00",
+ "generated_at": "2026-12-05T10:00:38.958938+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-05T08:00:39.439109+00:00",
+   "last_success": "2026-12-05T10:00:38.958938+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-05T08:00:39.439109+00:00",
+   "last_success": "2026-12-05T10:00:38.958938+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-05T08:00:39.439109+00:00",
+   "last_success": "2026-12-05T10:00:38.958938+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-05T08:00:39.439109+00:00",
+   "last_success": "2026-12-05T10:00:38.958938+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-05T08:00:39.439109+00:00",
+   "last_success": "2026-12-05T10:00:38.958938+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-05T08:00:39.439109+00:00",
+   "last_success": "2026-12-05T10:00:38.958938+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-05T08:00:39.439109+00:00",
+   "last_success": "2026-12-05T10:00:38.958938+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-05T08:00:39.439109+00:00",
+   "last_success": "2026-12-05T10:00:38.958938+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-05T08:00:39.439109+00:00",
+   "last_success": "2026-12-05T10:00:38.958938+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "The Furlan Marri Community Design Lab Watch: How Can 15,000 People Be Wrong?",
+   "link": "https://www.fratellowatches.com/furlan-marri-community-design-lab/",
+   "date": "2026-12-05T10:00:20+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Furlan-Marri-Community-Design-Lab-5.jpg",
+   "source": "Fratello Watches"
+  },
+  {
+   "title": "The Petrolhead Corner – Your One And Only Chance To Own A Mercedes-Benz C111",
+   "link": "https://monochrome-watches.com/the-petrolhead-corner-mercedes-benz-c111-ii-wagen-33-rotary-engine-rm-sothebys-auction/",
+   "date": "2026-12-05T09:35:52+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/1970-Mercedes-Benz-C111-II-Wagen-33-S-Y-6200-RM-Sothebys-8-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "Alain Silberstein 40th Anniversary Set: Four Decades of Design, One Legacy",
+   "link": "https://revolutionwatch.com/alain-silberstein-40th-anniversary-set-four-decades-of-design-one-legacy/",
+   "date": "2026-12-05T08:16:14+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/Youtube-Thumbnail-Official.png",
+   "source": "Revolution"
+  },
+  {
+   "title": "Best in 2026: Chronographs",
+   "link": "http://www.timeandwatches.com/2026/12/best-in-2026-chronographs.html",
+   "date": "2026-12-05T08:04:11.886000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcgy2mL0RBYhzaKdeaMnn1ug-A68sI_tT165FlDyPGx4no1nibj-0MrRRSInjRzBe7ZyNQTkjJqr1ntpm79Tlze2JlwxTKJdaSrwfwvY_AZrcERWMUUnckdvfMpT8kEcJUO6V2xWSehLlT4lg5n-hTW7hcwgkBEFZJYF7n2Rdssl6gdFRoc8U49OaLyl0/s72-w640-h426-c/Best-in-2026-Chronographs.jpg",
+   "source": "Time and Watches"
+  },
+  {
+   "title": "Alain Silberstein Haute Horlogerie launches a trilogy of watches inspired by a life in watchmaking",
+   "link": "https://revolutionwatch.com/alain-silberstein-haute-horlogerie-launches-a-trilogy-of-watches-inspired-by-a-life-in-watchmaking/",
+   "date": "2026-12-05T08:00:57+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/27-Silberstein-Trilogy.jpg",
+   "source": "Revolution"
+  },
   {
    "title": "16 of the best dress watches making sure you won’t be underdressed in any occasion",
    "link": "https://timeandtidewatches.com/best-dress-watches/",
@@ -1215,13 +1250,6 @@
    "source": "Monochrome Watches"
   },
   {
-   "title": "First Look – The Holthinrichs Signature Ornament Heritage Hand Engraved Collection",
-   "link": "https://monochrome-watches.com/holthinrichs-signature-ornament-heritage-hand-engraved-collection-new-hand-applied-dial-textures-review-price/",
-   "date": "2026-11-24T15:01:40+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/11/Holthinrichs-Signature-Ornament-Heritage-Hand-Engraved-Review-1-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "Celebrating 10 Years Of Holthinrichs: The Signature Ornament Heritage Hand Engraved",
    "link": "https://www.fratellowatches.com/holthinrichs-signature-ornament-heritage-hand-engraved/",
    "date": "2026-11-24T15:00:59+00:00",
@@ -1290,13 +1318,6 @@
    "date": "2026-11-24T09:00:21+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-sher-obtuse-numeric-pure.jpg",
    "source": "Time+Tide Watches"
-  },
-  {
-   "title": "Fratello On Air: Our Favorite Watches Of 2026 At Different Price Points",
-   "link": "https://www.fratellowatches.com/fratello-on-air-our-favorite-watches-of-2026-at-different-price-points/",
-   "date": "2026-11-24T08:00:15+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/05/Baltic-x-SpaceOne-Seconde-Majeure-15.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "Tuseno Introduces the Shellback GMT",
@@ -1950,13 +1971,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "The 20 Winners of the 2026 GPHG Awards",
-   "link": "https://revolutionwatch.com/the-20-winners-of-the-2026-gphg-awards/",
-   "date": "2026-11-07T22:17:01+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/GPHG2026-Web-Banner-v2.jpg",
-   "source": "Revolution"
-  },
-  {
    "title": "Grand Prix d'Horlogerie de Genève 2026: the Winners",
    "link": "http://www.timeandwatches.com/2026/11/gphg-2026-winners.html",
    "date": "2026-11-07T20:37:16.797000+00:00",
@@ -1997,13 +2011,6 @@
    "date": "2026-11-06T12:03:19.916000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBV7qddvuWnUMae3RskESwR7I20s_yk7_Adns6xgvXci74v7vHGQLQ3r-tnz_gKytB9bbC6R1WcMHvmQpov9TozVYw5TruJB9dpysLtDwfANZVUiD3Rgjt5H5Vm0-x8BTnSEetu-kphyphenhyphenXuzSqkxu4RKPXvTJLtbLpxWEVod5RnCFSq82d-6bOsk0Jritk/s72-w640-h480-c/Piaget%20Andy%20Warhol%20Camouflage%20Watch%20G0A51242_001.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "Casio’s Power Move",
-   "link": "https://revolutionwatch.com/casios-power-move/",
-   "date": "2026-11-06T11:00:34+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/10/01-Casio-G-Shock-2500.jpg",
-   "source": "Revolution"
   },
   {
    "title": "The GPHG 2026 Awards Ceremony LIVE at Time and Watches on November 7th",
@@ -2130,13 +2137,6 @@
    "date": "2026-10-30T08:00:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/10/22243AA07.BOA05-1.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "Glashütte Original Senator Aventurine Art Nouveau Green and Art Déco Blue",
-   "link": "http://www.timeandwatches.com/2026/10/glashutte-original-senator-aventurine-green-blue.html",
-   "date": "2026-10-29T12:03:07.835000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4TgDUWGivYi9p1ZQLX0knd75gFuVUQhA5Pw0IdiKTTITbacU87mie-RcF_xJc2w66hu9x0RzICRAnDMOn__g75g4njzpa8YyIR25k0dzZZOgPn20aV0eqsJN2lhAwINA7yQ36G9-LHBIN02GqRXV3zOpiTD0_IHk4y37VGGKTihigNrAj5vy2k55CV7g/s72-w640-h426-c/Glashu%CC%88tte%20Original%20Senator%20Aventurine.jpg",
-   "source": "Time and Watches"
   },
   {
    "title": "Glashütte Original Senator Aventurine: Art Nouveau Green and Art Déco Blue",
