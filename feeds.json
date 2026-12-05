@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-05T06:00:36.893091+00:00",
+ "generated_at": "2026-12-05T08:00:39.439109+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-05T06:00:36.893091+00:00",
+   "last_success": "2026-12-05T08:00:39.439109+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-05T06:00:36.893091+00:00",
+   "last_success": "2026-12-05T08:00:39.439109+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-05T06:00:36.893091+00:00",
+   "last_success": "2026-12-05T08:00:39.439109+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-05T06:00:36.893091+00:00",
+   "last_success": "2026-12-05T08:00:39.439109+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-05T06:00:36.893091+00:00",
+   "last_success": "2026-12-05T08:00:39.439109+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-05T06:00:36.893091+00:00",
+   "last_success": "2026-12-05T08:00:39.439109+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-05T06:00:36.893091+00:00",
+   "last_success": "2026-12-05T08:00:39.439109+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-05T06:00:36.893091+00:00",
+   "last_success": "2026-12-05T08:00:39.439109+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-05T06:00:36.893091+00:00",
+   "last_success": "2026-12-05T08:00:39.439109+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "16 of the best dress watches making sure you won’t be underdressed in any occasion",
+   "link": "https://timeandtidewatches.com/best-dress-watches/",
+   "date": "2026-12-05T07:00:00+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-16-best-dress-watches-2026.webp",
+   "source": "Time+Tide Watches"
+  },
+  {
+   "title": "Not For Sale: Inside Paul Altieri’s 134-Watch Vintage Rolex Collection",
+   "link": "https://www.fratellowatches.com/not-for-sale-inside-paul-altieris-134-watch-vintage-rolex-collection/",
+   "date": "2026-12-05T06:00:17+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Interior_WatchSpread.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Welcome to Worn & Wound’s Best of 2026 Readers’ Poll",
    "link": "http://wornandwound.com/welcome-to-worn-wounds-best-of-2026-readers-poll/",
@@ -1285,13 +1299,6 @@
    "source": "Fratello Watches"
   },
   {
-   "title": "The New Nodus Sector II Field Ti FDE: Setting The Standard For Modern Field Watches",
-   "link": "https://www.fratellowatches.com/the-new-nodus-sector-ii-field-ti-fde-setting-the-standard-for-modern-field-watches/",
-   "date": "2026-11-24T06:00:04+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Nodus-Sector-II-Field-Ti-FDE.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Tuseno Introduces the Shellback GMT",
    "link": "http://wornandwound.com/tuseno-introduces-the-shellback-gmt/",
    "date": "2026-11-23T20:00:49+00:00",
@@ -1556,13 +1563,6 @@
    "date": "2026-11-19T11:17:35.494000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_XPmiF1NbQi9IYyNCYJrOzw6uLAEKt8vSwAJnms2sVlNJ2zj4iQxnV6mV4sP2MXfQQ-OYFkcBot9hQg-8v3d_HwcUgXprABKAjf4a3FDTIzdRhO6VqFekUnIBSSMP5UhWq31cWIN_V35DdCXpHllUWBAboz_Dl-hAWkG_PLrcTajuddoK0T1U2DkbRuY/s72-w640-h426-c/Alpina%20Startimer%20Pilot%20Solarmetre%20Galaga_002.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "Chronoswiss Calls the Curtain on the ReSec with the Final Edition",
-   "link": "https://timeandtidewatches.com/chronoswiss-resec-final-edition-introducing/",
-   "date": "2026-11-19T11:00:25+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/Chronoswiss-Resec-Final-Edition-Featured-Image.jpg",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "Jaeger-LeCoultre Debuts their Eighth “Collectibles” Capsule, a Tribute to “LeCoultre” Stamped Watches Assembled in America",
