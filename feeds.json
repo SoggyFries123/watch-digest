@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-06T08:00:37.656591+00:00",
+ "generated_at": "2026-12-06T10:00:46.036203+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-06T08:00:37.656591+00:00",
+   "last_success": "2026-12-06T10:00:46.036203+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-06T08:00:37.656591+00:00",
+   "last_success": "2026-12-06T10:00:46.036203+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-06T08:00:37.656591+00:00",
+   "last_success": "2026-12-06T10:00:46.036203+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-06T08:00:37.656591+00:00",
+   "last_success": "2026-12-06T10:00:46.036203+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-06T08:00:37.656591+00:00",
+   "last_success": "2026-12-06T10:00:46.036203+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-06T08:00:37.656591+00:00",
+   "last_success": "2026-12-06T10:00:46.036203+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-06T08:00:37.656591+00:00",
+   "last_success": "2026-12-06T10:00:46.036203+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-06T08:00:37.656591+00:00",
+   "last_success": "2026-12-06T10:00:46.036203+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-06T08:00:37.656591+00:00",
+   "last_success": "2026-12-06T10:00:46.036203+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "The Watch And The Wearer: Bluey Truscott’s Gold Rolex",
+   "link": "https://www.fratellowatches.com/the-watch-and-the-wearer-bluey-truscotts-gold-rolex/",
+   "date": "2026-12-06T10:00:34+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Bluey-Truscotts-Gold-Rolex-cover.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Split turns on the light for a cause with its In The Skies chrono",
    "link": "https://timeandtidewatches.com/split-in-the-skies-chrono-hands-on/",
@@ -1332,13 +1339,6 @@
    "date": "2026-11-24T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/garrick-s8-wrist.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "After Hours In Glashütte: Nomos Dims The Lights With The Six-Piece Noir Series",
-   "link": "https://www.fratellowatches.com/nomos-noir-series/",
-   "date": "2026-11-24T10:00:31+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/10_NOMOS_106_220_420_Tangente_Gold_33_noir_3543x2362.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "Hanhart 417 C Panna Flyback: cream dial and bronze accents",
