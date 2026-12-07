@@ -1,71 +1,92 @@
 {
- "generated_at": "2026-12-07T14:00:40.729619+00:00",
+ "generated_at": "2026-12-07T16:00:41.173363+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-07T14:00:40.729619+00:00",
+   "last_success": "2026-12-07T16:00:41.173363+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-07T14:00:40.729619+00:00",
+   "last_success": "2026-12-07T16:00:41.173363+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-07T14:00:40.729619+00:00",
+   "last_success": "2026-12-07T16:00:41.173363+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-07T14:00:40.729619+00:00",
+   "last_success": "2026-12-07T16:00:41.173363+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-07T14:00:40.729619+00:00",
+   "last_success": "2026-12-07T16:00:41.173363+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-07T14:00:40.729619+00:00",
+   "last_success": "2026-12-07T16:00:41.173363+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-07T14:00:40.729619+00:00",
+   "last_success": "2026-12-07T16:00:41.173363+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-07T14:00:40.729619+00:00",
+   "last_success": "2026-12-07T16:00:41.173363+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-07T14:00:40.729619+00:00",
+   "last_success": "2026-12-07T16:00:41.173363+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Revolution and Blancpain: A Celebration of Watchmaking in New York",
+   "link": "https://revolutionwatch.com/revolution-and-blancpain-a-celebration-of-watchmaking-in-new-york/",
+   "date": "2026-12-07T15:07:27+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/64-Blancpain-Revolution-2026.jpg",
+   "source": "Revolution"
+  },
+  {
+   "title": "A Guide to American Made EDC",
+   "link": "http://wornandwound.com/a-guide-to-american-made-edc/",
+   "date": "2026-12-07T15:00:39+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/12/American-EDC-guide-3.jpg",
+   "source": "Worn & Wound"
+  },
+  {
+   "title": "Last Week in Watches: Vacheron Constantin’s Engraved Grand Complication, Silberstein’s Anniversary Trio",
+   "link": "https://revolutionwatch.com/last-week-in-watches-vacheron-constantins-engraved-grand-complication-silbersteins-anniversary-trio/",
+   "date": "2026-12-07T14:41:10+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/Revolution-Banner-1.png",
+   "source": "Revolution"
+  },
   {
    "title": "The Forgotten Revolution: Bahne Bonniksen and the Karrusel That Beat the Tourbillon",
    "link": "https://revolutionwatch.com/bahne-bonniksen-karrusel/",
@@ -1817,13 +1838,6 @@
    "source": "Revolution"
   },
   {
-   "title": "The Highly Anticipated Studio Underd0g 04Series is Here with the Brand’s First Calendar Complication",
-   "link": "http://wornandwound.com/the-highly-anticipated-studio-underd0g-04series-is-here-with-the-brands-first-calendar-complication/",
-   "date": "2026-11-13T20:00:49+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/SU_Series04_3_WR.jpg",
-   "source": "Worn & Wound"
-  },
-  {
    "title": "Mickaël Gaspar Souscription: First Hands-On Impressions",
    "link": "https://deployant.com/mickael-gaspar-souscription-first-hands-on-impressions/?utm_source=rss&utm_medium=rss&utm_campaign=mickael-gaspar-souscription-first-hands-on-impressions",
    "date": "2026-11-13T13:30:00+00:00",
@@ -1929,25 +1943,11 @@
    "source": "Revolution"
   },
   {
-   "title": "The Future of Independent Watchmaking",
-   "link": "https://revolutionwatch.com/the-future-of-independent-watchmaking/",
-   "date": "2026-11-11T07:00:36+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/30-New-Independents.jpg",
-   "source": "Revolution"
-  },
-  {
    "title": "Krayon Anywhere Magnolia – A New Métiers d’Art Edition",
    "link": "https://deployant.com/krayon-anywhere-magnolia-a-new-metiers-dart-edition/?utm_source=rss&utm_medium=rss&utm_campaign=krayon-anywhere-magnolia-a-new-metiers-dart-edition",
    "date": "2026-11-11T01:00:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/Krayon_Magnolia_Side_PinkB_LD.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "How Spacewalks Shaped Konstantin Chaykin’s SC02C",
-   "link": "https://revolutionwatch.com/how-spacewalks-shaped-konstantin-chaykins-sc02c/",
-   "date": "2026-11-10T16:00:54+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Revolution-Banner-49.png",
-   "source": "Revolution"
   },
   {
    "title": "MB&F LM101 Gabriel Colliard: three miniature worlds in cloisonné enamel",
