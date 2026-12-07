@@ -1,71 +1,99 @@
 {
- "generated_at": "2026-12-07T08:00:39.835871+00:00",
+ "generated_at": "2026-12-07T10:00:41.412771+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-07T08:00:39.835871+00:00",
+   "last_success": "2026-12-07T10:00:41.412771+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-07T08:00:39.835871+00:00",
+   "last_success": "2026-12-07T10:00:41.412771+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-07T08:00:39.835871+00:00",
+   "last_success": "2026-12-07T10:00:41.412771+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-07T08:00:39.835871+00:00",
+   "last_success": "2026-12-07T10:00:41.412771+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-07T08:00:39.835871+00:00",
+   "last_success": "2026-12-07T10:00:41.412771+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-07T08:00:39.835871+00:00",
+   "last_success": "2026-12-07T10:00:41.412771+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-07T08:00:39.835871+00:00",
+   "last_success": "2026-12-07T10:00:41.412771+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-07T08:00:39.835871+00:00",
+   "last_success": "2026-12-07T10:00:41.412771+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-07T08:00:39.835871+00:00",
+   "last_success": "2026-12-07T10:00:41.412771+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "First Look – The A. Lange & Söhne Odysseus now in Platinum",
+   "link": "https://monochrome-watches.com/2026-a-lange-sohne-odysseus-platinum-limited-edition-new-micro-adjustment-clasp-review-price/",
+   "date": "2026-12-07T09:01:32+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/2026-A-Lange-Sohne-Odysseus-Platinum-Silver-Dial-Rubber-Strap-363.025F-Limited-Review-8-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "Introducing: The New A. Lange & Söhne Odysseus In Platinum",
+   "link": "https://www.fratellowatches.com/introducing-the-new-a-lange-sohne-odysseus-in-platinum/",
+   "date": "2026-12-07T09:00:48+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/A.-Lange-Sohne_363_025_B06_ODYSSEUS_Platinum_2026.jpg",
+   "source": "Fratello Watches"
+  },
+  {
+   "title": "A Closer Look: A. Lange & Söhne Odysseus Platinum Limited Edition",
+   "link": "https://revolutionwatch.com/a-closer-look-a-lange-sohne-odysseus-platinum-limited-edition/",
+   "date": "2026-12-07T09:00:10+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/01-ALS-Odysseus.jpg",
+   "source": "Revolution"
+  },
+  {
+   "title": "A. Lange & Söhne Odysseus in Platinum: Price and Details",
+   "link": "https://deployant.com/a-lange-sohne-odysseus-in-platinum-price-and-details/?utm_source=rss&utm_medium=rss&utm_campaign=a-lange-sohne-odysseus-in-platinum-price-and-details",
+   "date": "2026-12-07T09:00:00+00:00",
+   "image": "https://deployant.com/wp-content/uploads/2026/12/odysseus-plat-wrist.jpg",
+   "source": "Deployant"
+  },
   {
    "title": "Hands-On With The Lucent Steel Chopard Alpine Eagle 41 XP Flying Tourbillon With Diamonds",
    "link": "https://www.fratellowatches.com/hands-on-with-the-chopard-alpine-eagle-41-xp-flying-tourbillon/",
@@ -1271,13 +1299,6 @@
    "source": "Fratello Watches"
   },
   {
-   "title": "Introducing – Akhor Opens its First Geneva Boutique and Celebrates with Two Exclusive Stone Dial Editions",
-   "link": "https://monochrome-watches.com/akhor-opens-its-first-geneva-boutique-and-celebrates-with-two-exclusive-stone-dial-editions/",
-   "date": "2026-11-25T11:00:24+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/11/Akhor-Opens-its-First-Geneva-Boutique-and-Celebrates-with-Two-Exclusive-Stone-Dial-Editions-3-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "A Closer Look: Krayon Anywhere Magnolia",
    "link": "https://revolutionwatch.com/krayon-anywhere-magnolia/",
    "date": "2026-11-25T10:01:43+00:00",
@@ -1304,13 +1325,6 @@
    "date": "2026-11-25T07:00:02+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/gaga-laboratorio-labormatic-arabia-featured-image.jpg",
    "source": "Time+Tide Watches"
-  },
-  {
-   "title": "Spending Time With The Seiko Prospex Marinemaster HBF003 Save The Ocean Limited Edition",
-   "link": "https://www.fratellowatches.com/hands-on-seiko-prospex-marinemaster-hbf003-save-the-ocean/",
-   "date": "2026-11-25T06:00:54+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Seiko-Marinemaster-Green-Dial-Save-The-Ocean-LE-3.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "Reminder: Micro Praha is this Weekend",
@@ -1957,13 +1971,6 @@
    "source": "A Timely Perspective"
   },
   {
-   "title": "Freedom to Create: The Pioneers of Independent Watchmaking",
-   "link": "https://revolutionwatch.com/freedom-to-create-the-pioneers-of-independent-watchmaking/",
-   "date": "2026-11-09T08:00:31+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/64-Freedom-to-Create.jpg",
-   "source": "Revolution"
-  },
-  {
    "title": "Hands-on review: Omega Seamaster Diver 300M James Bond and Spectre editions",
    "link": "http://www.timeandwatches.com/2026/11/omega-seamaster-diver-300m-bond-spectre-review.html",
    "date": "2026-11-09T07:32:48.128000+00:00",
@@ -2150,13 +2157,6 @@
    "link": "https://deployant.com/new-oct-26-louis-erard-x-vianney-halter-futur-anterieur/?utm_source=rss&utm_medium=rss&utm_campaign=new-oct-26-louis-erard-x-vianney-halter-futur-anterieur",
    "date": "2026-10-30T08:00:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/10/22243AA07.BOA05-1.jpg",
-   "source": "Deployant"
-  },
-  {
-   "title": "Glashütte Original Senator Aventurine: Art Nouveau Green and Art Déco Blue",
-   "link": "https://deployant.com/new-for-oct-26-glashutte-original-senator-aventurine/?utm_source=rss&utm_medium=rss&utm_campaign=new-for-oct-26-glashutte-original-senator-aventurine",
-   "date": "2026-10-29T10:00:00+00:00",
-   "image": "https://deployant.com/wp-content/uploads/2026/10/Digital-1-36-16-40-03-01_Sen_Aventurine_PL_DIAL_ArtDecoBlue_LS_blue_Mood-for-deployant.jpeg",
    "source": "Deployant"
   },
   {
