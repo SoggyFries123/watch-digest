@@ -1,71 +1,92 @@
 {
- "generated_at": "2026-12-09T10:00:40.500823+00:00",
+ "generated_at": "2026-12-09T12:00:51.188175+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-09T10:00:40.500823+00:00",
+   "last_success": "2026-12-09T12:00:51.188175+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-09T10:00:40.500823+00:00",
+   "last_success": "2026-12-09T12:00:51.188175+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-09T10:00:40.500823+00:00",
+   "last_success": "2026-12-09T12:00:51.188175+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-09T10:00:40.500823+00:00",
+   "last_success": "2026-12-09T12:00:51.188175+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-09T10:00:40.500823+00:00",
+   "last_success": "2026-12-09T12:00:51.188175+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-09T10:00:40.500823+00:00",
+   "last_success": "2026-12-09T12:00:51.188175+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-09T10:00:40.500823+00:00",
+   "last_success": "2026-12-09T12:00:51.188175+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-09T10:00:40.500823+00:00",
+   "last_success": "2026-12-09T12:00:51.188175+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-09T10:00:40.500823+00:00",
+   "last_success": "2026-12-09T12:00:51.188175+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Longines Conquest Chrono Ski Edition 2027: Lightweight construction, sporting heritage",
+   "link": "http://www.timeandwatches.com/2026/12/longines-conquest-chrono-ski-edition-2027.html",
+   "date": "2026-12-09T10:59:01.636000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwUD8g0LiPu56XzOLqCZ1K4xP3Em6XdeORyxgAL3rKbxzx5W_JPcnNJxhHYgSVqkxMN9PadSQR9E8WLm7akI1CUCt8FakKPKxoMNcZX1g6kIPuwofywPyvospWLIpJrAwmhE22iKIhIQEwNH426vqYI9BOtcdYzUKicvBbKiUMD-MMCxCH7LivrB-sGxw/s72-w640-h426-c/Longines%20Conquest%20Chrono%20Ski%20Edition%202027_L3.837.1.22.9_002.jpg",
+   "source": "Time and Watches"
+  },
+  {
+   "title": "TimeForArt Raises $4 Million for Swiss Institute, More Than Its First Two Editions Combined",
+   "link": "https://timeandtidewatches.com/timeforart-2026-auctions/",
+   "date": "2026-12-09T10:00:50+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Simon-Brette-TFA-1.jpg",
+   "source": "Time+Tide Watches"
+  },
+  {
+   "title": "Hands-On: Two New Special-Dial Lebois & Co Heritage Chronographs",
+   "link": "https://www.fratellowatches.com/two-lebois-co-heritage-chronographs-special-dials/",
+   "date": "2026-12-09T10:00:35+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/LeBois-Co.-aventurine-and-enamel-7.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Introducing – The Breguet Classique 7155 Chinese New Year 2027, Celebrating The Year of the Goat",
    "link": "https://monochrome-watches.com/introducing-breguet-classique-7155-chinese-new-year-2027-year-of-the-goat-limited-edition-specs-price/",
@@ -1299,13 +1320,6 @@
    "source": "A Timely Perspective"
   },
   {
-   "title": "The Top 5 Watches Released In November 2026",
-   "link": "https://www.fratellowatches.com/the-top-5-watches-released-in-november-2026/",
-   "date": "2026-11-27T10:00:17+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/10/Panerai-Submersible-Marina-Militare-PAM01757-and-PAM01757-4.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Living Color: The Life and Legacy of Alain Silberstein",
    "link": "https://revolutionwatch.com/living-color-the-life-and-legacy-of-alain-silberstein/",
    "date": "2026-11-27T07:49:27+00:00",
@@ -1598,13 +1612,6 @@
    "date": "2026-11-22T07:17:53.347000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnzwsaFph_zHh8-jBNtKqyGZZ_uIvBNTbxlC8JRRQkhB824w4dVuAR-5vH1dpz8I6W9uYhZgLZ1QwCf6jOiw8lCmOHgSuAM2EOyU3RdYfe-4FJKRSawcue2zSMK8nv6oPvkbNpNfWSYnreBwnDiNHHGxItXB_8dnY6qWCOTsbGkBWRUV53MaNSYthGWzU/s72-w640-h426-c/Atelier%20Wen%20Ancestra%20Baishi%20piece%20unique_005.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "This year, neo-vintage broke into the main stream",
-   "link": "https://timeandtidewatches.com/neo-vintage-auction-opinion/",
-   "date": "2026-11-22T07:00:59+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/patek-philippe-3970-2-1750x986.jpg",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "Watches, Stories, & Gear: A Mid-Century-Inspired Watch by Fossil, A New Photobook by Nick Stirbis, and A Keychain-Sized Camcorder",
@@ -2144,13 +2151,6 @@
    "date": "2026-11-02T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/tristan-working.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "L.Leroy Vox Temporis: a different way to experience time",
-   "link": "http://www.timeandwatches.com/2026/11/l-leroy-vox-temporis-minute-repeater-flying-tourbillon.html",
-   "date": "2026-11-02T12:12:36.031000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwgNjUNy9Pn84PeyszHtWuDQlqMmM2OIDdt0reR28TFjlqGLxGozrhhKgnnqOjlkAlUEiKpHDcn0TWwZT0ASynTigwcHxyNlIfApXwwiUwVL5hqng52DOHA-08evGW-t5A0vIHxdB7kpdBqsk7BnFPK32ulExtiihYTMwAbd6Xa82rZ5DCHSqbsbzDxOc/s72-w640-h426-c/L.Leroy%20Vox%20Temporis_001.jpg",
-   "source": "Time and Watches"
   },
   {
    "title": "Maserati Grecale Trofeo: 3,000 km Across Europe",
