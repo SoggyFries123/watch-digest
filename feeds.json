@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-09T08:00:40.063788+00:00",
+ "generated_at": "2026-12-09T10:00:40.500823+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-09T08:00:40.063788+00:00",
+   "last_success": "2026-12-09T10:00:40.500823+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-09T08:00:40.063788+00:00",
+   "last_success": "2026-12-09T10:00:40.500823+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-09T08:00:40.063788+00:00",
+   "last_success": "2026-12-09T10:00:40.500823+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-09T08:00:40.063788+00:00",
+   "last_success": "2026-12-09T10:00:40.500823+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-09T08:00:40.063788+00:00",
+   "last_success": "2026-12-09T10:00:40.500823+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-09T08:00:40.063788+00:00",
+   "last_success": "2026-12-09T10:00:40.500823+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-09T08:00:40.063788+00:00",
+   "last_success": "2026-12-09T10:00:40.500823+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-09T08:00:40.063788+00:00",
+   "last_success": "2026-12-09T10:00:40.500823+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-09T08:00:40.063788+00:00",
+   "last_success": "2026-12-09T10:00:40.500823+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Introducing – The Breguet Classique 7155 Chinese New Year 2027, Celebrating The Year of the Goat",
+   "link": "https://monochrome-watches.com/introducing-breguet-classique-7155-chinese-new-year-2027-year-of-the-goat-limited-edition-specs-price/",
+   "date": "2026-12-09T09:00:53+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/Breguet-Classique-7155-Chinese-New-Year-Year-of-the-Goat-Featured-1-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "Hoist The Sails: Introducing The Panerai Luminor Luna Rossa GMT Experience Edition PAM01464",
+   "link": "https://www.fratellowatches.com/panerai-luminor-luna-rossa-gmt-experience-edition-pam01464/",
+   "date": "2026-12-09T08:00:06+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Panerai-Luminor-Luna-Rossa-GMT-Experience-Edition-PAM01464_STILLLIFE_01.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Hands-On With The New Seiko Presage Japanese Garden HBC012 And HBC013",
    "link": "https://www.fratellowatches.com/hands-on-new-seiko-presage-japanese-garden-hbc012-hbc013/",
@@ -1271,13 +1285,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "Introducing – The Lyrical Slim d’Hermès Sous le Charme d’Orphée",
-   "link": "https://monochrome-watches.com/slim-d-hermes-sous-le-charme-d-orphee-introducing-price/",
-   "date": "2026-11-27T11:00:52+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/11/Hermes-Slim-Sous-le-Charme-dOrphee-enamel-miniature-painting-1-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "A Shift in Time",
    "link": "https://revolutionwatch.com/a-shift-in-time/",
    "date": "2026-11-27T11:00:32+00:00",
@@ -1311,13 +1318,6 @@
    "date": "2026-11-27T06:00:55+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-fwd-26nov2026-alain-silberstein.jpg",
    "source": "Time+Tide Watches"
-  },
-  {
-   "title": "Lex’s Best Watches Of 2026: Going To Extremes In Alphabetical Order",
-   "link": "https://www.fratellowatches.com/lexs-best-watches-of-2026/",
-   "date": "2026-11-27T06:00:15+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Best-of-2026-Collage.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "Gamers, Your Wallet Might Lose the Battle to This New Arcade-Inspired Model from Alpina",
