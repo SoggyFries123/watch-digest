@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-10T04:00:38.646230+00:00",
+ "generated_at": "2026-12-10T05:40:47.213081+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-10T04:00:38.646230+00:00",
+   "last_success": "2026-12-10T05:40:47.213081+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-10T04:00:38.646230+00:00",
+   "last_success": "2026-12-10T05:40:47.213081+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-10T04:00:38.646230+00:00",
+   "last_success": "2026-12-10T05:40:47.213081+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-10T04:00:38.646230+00:00",
+   "last_success": "2026-12-10T05:40:47.213081+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-10T04:00:38.646230+00:00",
+   "last_success": "2026-12-10T05:40:47.213081+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-10T04:00:38.646230+00:00",
+   "last_success": "2026-12-10T05:40:47.213081+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-10T04:00:38.646230+00:00",
+   "last_success": "2026-12-10T05:40:47.213081+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-10T04:00:38.646230+00:00",
+   "last_success": "2026-12-10T05:40:47.213081+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-10T04:00:38.646230+00:00",
+   "last_success": "2026-12-10T05:40:47.213081+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Fratello Talks: The Best Watches Of 2026",
+   "link": "https://www.fratellowatches.com/fratello-talks-the-best-watches-of-2026/",
+   "date": "2026-12-10T05:00:01+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Omega-Speedmaster-310.30.42.50.01.004-310.60.42.50.01.002-6.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Introducing the Arken Parabellum",
    "link": "http://wornandwound.com/introducing-the-arken-parabellum/",
@@ -1248,13 +1255,6 @@
    "date": "2026-11-29T07:00:11+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/Blancpain-Carrousel-Incline-Hero.jpg",
    "source": "Time+Tide Watches"
-  },
-  {
-   "title": "Sunday Morning Showdown: Casio CMK-100 Vs. Citizen NJ0180",
-   "link": "https://www.fratellowatches.com/sunday-morning-showdown-casio-cmk-100-vs-citizen-nj0180/",
-   "date": "2026-11-29T06:00:34+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/CMK-100TD-1AER_CASIO_VS_Citizen_Super_Titanium_Small_Seconds.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "How the Blancpain Fifty Fathoms Birthed the Modern Dive Watch",
