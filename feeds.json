@@ -1,71 +1,92 @@
 {
- "generated_at": "2026-12-10T12:00:44.606250+00:00",
+ "generated_at": "2026-12-10T14:00:47.147708+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-10T12:00:44.606250+00:00",
+   "last_success": "2026-12-10T14:00:47.147708+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-10T12:00:44.606250+00:00",
+   "last_success": "2026-12-10T14:00:47.147708+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-10T12:00:44.606250+00:00",
+   "last_success": "2026-12-10T14:00:47.147708+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-10T12:00:44.606250+00:00",
+   "last_success": "2026-12-10T14:00:47.147708+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-10T12:00:44.606250+00:00",
+   "last_success": "2026-12-10T14:00:47.147708+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-10T12:00:44.606250+00:00",
+   "last_success": "2026-12-10T14:00:47.147708+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-10T12:00:44.606250+00:00",
+   "last_success": "2026-12-10T14:00:47.147708+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-10T12:00:44.606250+00:00",
+   "last_success": "2026-12-10T14:00:47.147708+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-10T12:00:44.606250+00:00",
+   "last_success": "2026-12-10T14:00:47.147708+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "First Look – Czapek Bids Farewell to Lamé Dials with the Solid Gold Antarctique Mount Erebus “Aurum”",
+   "link": "https://monochrome-watches.com/first-look-review-czapek-geneve-antarctique-mount-erebus-aurum-lame-dial-specs-price-pics/",
+   "date": "2026-12-10T14:00:01+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/Czapek-Antarctique-Mount-Erebus-Aurum-Featured-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "Czapek Antarctique Mount Erebus Aurum: Rose Gold Edition",
+   "link": "https://deployant.com/czapek-antarctique-mount-erebus-aurum-rose-gold-edition/?utm_source=rss&utm_medium=rss&utm_campaign=czapek-antarctique-mount-erebus-aurum-rose-gold-edition",
+   "date": "2026-12-10T14:00:00+00:00",
+   "image": "https://deployant.com/wp-content/uploads/2026/12/Czapek_Foto7_cadran_packshot_v1.jpg",
+   "source": "Deployant"
+  },
+  {
+   "title": "A. Lange & Söhne presents the Odysseus in 950 platinum",
+   "link": "http://www.timeandwatches.com/2026/12/a-lange-soehne-odysseus-platinum-363-025f.html",
+   "date": "2026-12-10T12:12:18.509000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsyrMsbVldzHyamqH-d03NGlYWcV_s3s9p3ICVTsPudKnimH99iNJg9_1tPvuCxKtk30zi2sc8iwqVEiyIGLtq6FBxcHTwuwl1xdy9endth3bBZq-Xqr-2ivTu3vnDCpVLx8nPfPoNvEETu8M9TXdJcz-yXawFXg6McnDRmo19HKIkf4i2h6KsOP-Kk2I/s72-w640-h480-c/ALS_Odysseus%20Platinum%20363_025F_003.jpg",
+   "source": "Time and Watches"
+  },
   {
    "title": "Into the Blue: G-SHOCK’s Sapphire Revolution",
    "link": "https://revolutionwatch.com/into-the-blue-g-shocks-sapphire-revolution/",
@@ -1285,13 +1306,6 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "The ABCs of Time – The History of French Watchmaking",
-   "link": "https://monochrome-watches.com/history-of-french-watchmaking-abcs-of-time/",
-   "date": "2026-11-28T15:00:33+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2022/06/Collector-Guide-Breguet-Type-XX-3800St-1-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "New releases from Jaeger-LeCoultre, Anoma, Holthinrichs and more",
    "link": "https://timeandtidewatches.com/jaeger-lecoultre-anoma-holthinrichs-last-week-in-watches/",
    "date": "2026-11-28T14:30:24+00:00",
@@ -2139,13 +2153,6 @@
    "source": "Deployant"
   },
   {
-   "title": "Review: Oris Big Crown Pointer Date Oxblood",
-   "link": "http://www.timeandwatches.com/2026/11/oris-big-crown-pointer-date-oxblood-review.html",
-   "date": "2026-11-03T13:00:04.965000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhx-4eOhLqiq5zyJUiOoodcMaXLrn5gKr3USvexJszmm4HAzICVT5NqD6lvhOCZ8FyM-Rv9v2efQ1_wAg4aSBhO8UfYmAerzWnZvFFrN1wPmxM9fjSSEroTvTt_Z8qXMz34B6ap-RZTrFYamYt2x3zRM0Mf0awtGPp2NdoIV_tK13ODTgbdacGdYbq0Rp0/s72-w640-h426-c/Oris%20Big%20Crown%20Pointer%20Date%20Oxblood_001.jpg",
-   "source": "Time and Watches"
-  },
-  {
    "title": "A Closer Look At The Armin Strom Mirrored Force Resonance Zeitgeist 1665",
    "link": "https://www.atimelyperspective.com/a-closer-look-at-the-armin-strom-mirrored-force-resonance-zeitgeist-1665-price/",
    "date": "2026-11-03T11:36:42+00:00",
@@ -2157,13 +2164,6 @@
    "link": "https://deployant.com/hands-on-review-loth-watch-1-by-independent-watchmaker-tristan-ho/?utm_source=rss&utm_medium=rss&utm_campaign=hands-on-review-loth-watch-1-by-independent-watchmaker-tristan-ho",
    "date": "2026-11-02T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/tristan-working.jpg",
-   "source": "Deployant"
-  },
-  {
-   "title": "Maserati Grecale Trofeo: 3,000 km Across Europe",
-   "link": "https://deployant.com/maserati-grecale-trofeo-3000-km-across-europe/?utm_source=rss&utm_medium=rss&utm_campaign=maserati-grecale-trofeo-3000-km-across-europe",
-   "date": "2026-11-01T13:30:00+00:00",
-   "image": "https://deployant.com/wp-content/uploads/2026/10/Maserati-Grecale-Trofeo-front.jpg",
    "source": "Deployant"
   },
   {
