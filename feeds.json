@@ -1,71 +1,92 @@
 {
- "generated_at": "2026-12-11T14:00:42.402442+00:00",
+ "generated_at": "2026-12-11T16:00:40.789601+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-11T14:00:42.402442+00:00",
+   "last_success": "2026-12-11T16:00:40.789601+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-11T14:00:42.402442+00:00",
+   "last_success": "2026-12-11T16:00:40.789601+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-11T14:00:42.402442+00:00",
+   "last_success": "2026-12-11T16:00:40.789601+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-11T14:00:42.402442+00:00",
+   "last_success": "2026-12-11T16:00:40.789601+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-11T14:00:42.402442+00:00",
+   "last_success": "2026-12-11T16:00:40.789601+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-11T14:00:42.402442+00:00",
+   "last_success": "2026-12-11T16:00:40.789601+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-11T14:00:42.402442+00:00",
+   "last_success": "2026-12-11T16:00:40.789601+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-11T14:00:42.402442+00:00",
+   "last_success": "2026-12-11T16:00:40.789601+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-11T14:00:42.402442+00:00",
+   "last_success": "2026-12-11T16:00:40.789601+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Laurent Lecamp",
+   "link": "https://revolutionwatch.com/laurent-lecamp/",
+   "date": "2026-12-11T15:59:36+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/01-Lauren-Lechamp.jpg",
+   "source": "Revolution"
+  },
+  {
+   "title": "Introducing the Autodromo Barchetta",
+   "link": "http://wornandwound.com/introducing-the-autodromo-barchetta/",
+   "date": "2026-12-11T15:00:04+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/12/Autodromo-Barchetta-40.jpg",
+   "source": "Worn & Wound"
+  },
+  {
+   "title": "From red-eye flights to frozen landscapes: Beaucroft expands its Contour GMT collection",
+   "link": "https://timeandtidewatches.com/beaucroft-contour-gmt-introducing-2/",
+   "date": "2026-12-11T14:30:30+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-beaucroft-redeye-arctic-ice.jpg",
+   "source": "Time+Tide Watches"
+  },
   {
    "title": "Three Evenings of Fine Wine: Jacques Selosse, DRC and Bordeaux",
    "link": "https://deployant.com/three-evenings-fine-wine-selosse-drc-bordeaux/?utm_source=rss&utm_medium=rss&utm_campaign=three-evenings-fine-wine-selosse-drc-bordeaux",
@@ -1593,13 +1614,6 @@
    "source": "Revolution"
   },
   {
-   "title": "Gagà Laboratorio looks to the Arabian night sky for its latest Labormatic",
-   "link": "https://timeandtidewatches.com/gaga-laboratorio-labormatic-arabia-introducing/",
-   "date": "2026-11-25T07:00:02+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/gaga-laboratorio-labormatic-arabia-featured-image.jpg",
-   "source": "Time+Tide Watches"
-  },
-  {
    "title": "Reminder: Micro Praha is this Weekend",
    "link": "http://wornandwound.com/reminder-micro-praha-is-coming-soon/",
    "date": "2026-11-24T21:00:07+00:00",
@@ -1824,13 +1838,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "Jaeger-LeCoultre Debuts their Eighth “Collectibles” Capsule, a Tribute to “LeCoultre” Stamped Watches Assembled in America",
-   "link": "http://wornandwound.com/jaeger-lecoultre-debuts-their-eighth-collectibles-capsule-a-tribute-to-lecoultre-stamped-watches-assembled-in-america/",
-   "date": "2026-11-18T20:00:58+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/JLC-Collectibles-8-47.jpg",
-   "source": "Worn & Wound"
-  },
-  {
    "title": "New Panerai Submersible Marina Militare GMT PAM01758: 42mm and 500m",
    "link": "https://deployant.com/new-panerai-submersible-marina-militare-gmt-pam01758-42mm-and-500m/?utm_source=rss&utm_medium=rss&utm_campaign=new-panerai-submersible-marina-militare-gmt-pam01758-42mm-and-500m",
    "date": "2026-11-18T13:30:00+00:00",
@@ -1968,13 +1975,6 @@
    "link": "https://revolutionwatch.com/the-magic-is-in-the-material/",
    "date": "2026-11-13T12:00:55+00:00",
    "image": "https://revolutionwatch.com/wp-content/uploads/2026/10/01-Rado-Captain-Cook-HTC-Ceramic-Skeleton.jpg",
-   "source": "Revolution"
-  },
-  {
-   "title": "Scorpio Rising: The Blancpain Ladybird Colors Zodiaque",
-   "link": "https://revolutionwatch.com/scorpio-rising-the-blancpain-ladybird-colors-zodiaque/",
-   "date": "2026-11-13T08:56:49+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/05-Blancpain-Ladybird-Colors-Zodiaque.jpg",
    "source": "Revolution"
   },
   {
