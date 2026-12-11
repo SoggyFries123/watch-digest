@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-11T06:00:40.078810+00:00",
+ "generated_at": "2026-12-11T08:00:41.681767+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-11T06:00:40.078810+00:00",
+   "last_success": "2026-12-11T08:00:41.681767+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-11T06:00:40.078810+00:00",
+   "last_success": "2026-12-11T08:00:41.681767+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-11T06:00:40.078810+00:00",
+   "last_success": "2026-12-11T08:00:41.681767+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-11T06:00:40.078810+00:00",
+   "last_success": "2026-12-11T08:00:41.681767+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-11T06:00:40.078810+00:00",
+   "last_success": "2026-12-11T08:00:41.681767+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-11T06:00:40.078810+00:00",
+   "last_success": "2026-12-11T08:00:41.681767+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-11T06:00:40.078810+00:00",
+   "last_success": "2026-12-11T08:00:41.681767+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-11T06:00:40.078810+00:00",
+   "last_success": "2026-12-11T08:00:41.681767+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-11T06:00:40.078810+00:00",
+   "last_success": "2026-12-11T08:00:41.681767+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Formex launches new Space Rock versions of its popular Essence and Leggera watches",
+   "link": "https://timeandtidewatches.com/formex-space-essence-and-leggera-introducing/",
+   "date": "2026-12-11T08:00:28+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Formex-Essence-41-Space-Rock-and-Leggera-41-Space-Rock_Hero.jpg",
+   "source": "Time+Tide Watches"
+  },
+  {
+   "title": "George Daniels 100 Exhibition coming to London in February",
+   "link": "https://timeandtidewatches.com/george-daniels-100-exhibition-coming-to-london-in-february-friday-wind-down/",
+   "date": "2026-12-11T06:01:57+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/George-Daniels-The-Unique-Anniversary-1.jpg",
+   "source": "Time+Tide Watches"
+  },
   {
    "title": "Hands-On With The Unimatic × Massena Lab Modello Cinque UT5-G-DS",
    "link": "https://www.fratellowatches.com/hands-on-unimatic-x-massena-lab-ut5-g-ds/",
@@ -1600,13 +1614,6 @@
    "source": "A Timely Perspective"
   },
   {
-   "title": "Bremont adds its Perpetual Calendar GMT Monopusher to its Supernova collection",
-   "link": "https://timeandtidewatches.com/bremont-adds-its-perpetual-calendar-gmt-monopusher-introducing/",
-   "date": "2026-11-24T14:00:26+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-bremont-supernova-qp.jpg",
-   "source": "Time+Tide Watches"
-  },
-  {
    "title": "Garrick S8 Skeletonised Watch: Hands-on Review",
    "link": "https://deployant.com/garrick-s8-skeletonised-watch-hands-on-review/?utm_source=rss&utm_medium=rss&utm_campaign=garrick-s8-skeletonised-watch-hands-on-review",
    "date": "2026-11-24T13:30:00+00:00",
@@ -1626,13 +1633,6 @@
    "date": "2026-11-24T09:01:41+00:00",
    "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Blancpain-Carrousel-Incline-Opener-4.jpg",
    "source": "Revolution"
-  },
-  {
-   "title": "SHER takes a decidedly angular direction with the Obtuse",
-   "link": "https://timeandtidewatches.com/sher-obtuse-numeric-pure-introducing/",
-   "date": "2026-11-24T09:00:21+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-sher-obtuse-numeric-pure.jpg",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "Tuseno Introduces the Shellback GMT",
