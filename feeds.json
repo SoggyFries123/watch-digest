@@ -1,71 +1,99 @@
 {
- "generated_at": "2026-12-11T12:00:41.103963+00:00",
+ "generated_at": "2026-12-11T14:00:42.402442+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-11T12:00:41.103963+00:00",
+   "last_success": "2026-12-11T14:00:42.402442+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-11T12:00:41.103963+00:00",
+   "last_success": "2026-12-11T14:00:42.402442+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-11T12:00:41.103963+00:00",
+   "last_success": "2026-12-11T14:00:42.402442+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-11T12:00:41.103963+00:00",
+   "last_success": "2026-12-11T14:00:42.402442+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-11T12:00:41.103963+00:00",
+   "last_success": "2026-12-11T14:00:42.402442+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-11T12:00:41.103963+00:00",
+   "last_success": "2026-12-11T14:00:42.402442+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-11T12:00:41.103963+00:00",
+   "last_success": "2026-12-11T14:00:42.402442+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-11T12:00:41.103963+00:00",
+   "last_success": "2026-12-11T14:00:42.402442+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-11T12:00:41.103963+00:00",
+   "last_success": "2026-12-11T14:00:42.402442+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Three Evenings of Fine Wine: Jacques Selosse, DRC and Bordeaux",
+   "link": "https://deployant.com/three-evenings-fine-wine-selosse-drc-bordeaux/?utm_source=rss&utm_medium=rss&utm_campaign=three-evenings-fine-wine-selosse-drc-bordeaux",
+   "date": "2026-12-11T13:30:00+00:00",
+   "image": "https://deployant.com/wp-content/uploads/2026/12/evening-3.jpg",
+   "source": "Deployant"
+  },
+  {
+   "title": "Introducing – ‘Tis the Season to Be Jolly with the New Konstantin Chaykin Santa 2027 Wristmon",
+   "link": "https://monochrome-watches.com/introducing-konstantin-chaykin-santa-2027-wristmon-limited-edition-christmas-independent-watchmaking-specs/",
+   "date": "2026-12-11T13:00:06+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/Konstantin-Chaykin-Santa-2027-Wristmon-Collection-Featured-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "Richard Mille RM 63-01 Automatic Dizzy Hands: A different take on time display",
+   "link": "http://www.timeandwatches.com/2026/12/richard-mille-rm-63-01-automatic-dizzy-hands.html",
+   "date": "2026-12-11T12:07:12.904000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjaTaejgyoNNpf6OarwNXB5__4TvAhbsghKSK6JY14ZJyKlU_dTEmZGwxya3QSLj_q3jnQ4WBnLb6iQr55qZUr2xoDA3XrmqPjzbw1rhV1ohJjptOH3TPG5NuWFOmON0eF6-eHZ-AutHkJkCXoTCQrOrmDK-VB8yDbKKrILYZLN-syCj0vw22jPFIeFOk/s72-w640-h480-c/Richard%20Mille%20RM%2063-01%20Automatic%20Dizzy%20Hands_002.jpg",
+   "source": "Time and Watches"
+  },
+  {
+   "title": "Omega Brings Back The Extract From The Archives Service",
+   "link": "https://www.fratellowatches.com/omega-brings-back-the-extract-from-the-archives-service/",
+   "date": "2026-12-11T12:00:50+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Omega-Constellation-CD167005_RJB.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Introducing – The New Space Rock Editions of the Formex Essence 41 & Essence Leggera",
    "link": "https://monochrome-watches.com/introducing-formex-essence-leggera-41-space-rock-muonionalusta-meteorite-sellita-sw-200-power-plus-cosc-chronometer-specs-price/",
@@ -1194,13 +1222,6 @@
    "source": "Revolution"
   },
   {
-   "title": "Four Baume & Mercier Watches Worth Gifting This Holiday Season",
-   "link": "https://www.fratellowatches.com/four-baume-mercier-watches-worth-gifting-this-holiday-season/",
-   "date": "2026-12-01T12:00:36+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/10/Baume-Mercier-Clifton-Ice-Blue-9.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Alain Silberstein Haute Horlogerie 40th Anniversary Set with three new watches",
    "link": "http://www.timeandwatches.com/2026/12/alain-silberstein-40th-anniversary-watch-set.html",
    "date": "2026-12-01T11:25:42.664000+00:00",
@@ -1283,13 +1304,6 @@
    "date": "2026-11-30T14:30:47+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-seiko-motocompo-seiko-5-sports.jpg",
    "source": "Time+Tide Watches"
-  },
-  {
-   "title": "Introducing – The New Mido Commander 1959 with a Textured Salmon-Pink Dial",
-   "link": "https://monochrome-watches.com/mido-commander-1959-textured-salmon-pink-dial-mesh-steel-bracelet-2026-introducing-price/",
-   "date": "2026-11-30T14:00:49+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/11/Mido-Commander-1959-pink-guilloche-style-dial-milanese-steel-bracelet-M8429.4.77.11-1-600x237.jpg",
-   "source": "Monochrome Watches"
   },
   {
    "title": "Renaud Tixier Monday Skeleton: Hands-on Review",
@@ -2139,13 +2153,6 @@
    "source": "Deployant"
   },
   {
-   "title": "H. Moser & Cie. expands Heritage collection with two new fumé dial models",
-   "link": "http://www.timeandwatches.com/2026/11/h-moser-heritage-chronograph-white-fume-centre-seconds-espresso.html",
-   "date": "2026-11-04T12:29:30.690000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9CuGbJDCIIdmBXMyiasbrsbL4nKeC0OUte9MqPz7FQ2tOpj4axKuWNrZAdwTi8NeBppMxZDLgOtro0J2ubbWILdkycu5Z2b1rNeUNZMJf_6Dhs-a0zDzqqWRR1nEFDMH3LFxjlcIe8WndaeBf-iote5GveR1WBKu_IXkTix1JhdOsJhGKG0ey6_PzMQ8/s72-w640-h426-c/HMoser_8200-1207_8220-1200_Duo.jpg",
-   "source": "Time and Watches"
-  },
-  {
    "title": "Hands-on Review: Strehler Säntis Worldtimer",
    "link": "https://deployant.com/hands-on-review-strehler-santis-worldtimer/?utm_source=rss&utm_medium=rss&utm_campaign=hands-on-review-strehler-santis-worldtimer",
    "date": "2026-11-03T13:30:00+00:00",
@@ -2158,13 +2165,6 @@
    "date": "2026-11-03T11:36:42+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/LR_AS_RK_MFR_Zeitgeist_1665_3N_Wristshot01-1024x683.jpg",
    "source": "A Timely Perspective"
-  },
-  {
-   "title": "Hands-on Review: LOTH Watch 1 by Independent Watchmaker Tristan Ho",
-   "link": "https://deployant.com/hands-on-review-loth-watch-1-by-independent-watchmaker-tristan-ho/?utm_source=rss&utm_medium=rss&utm_campaign=hands-on-review-loth-watch-1-by-independent-watchmaker-tristan-ho",
-   "date": "2026-11-02T13:30:00+00:00",
-   "image": "https://deployant.com/wp-content/uploads/2026/11/tristan-working.jpg",
-   "source": "Deployant"
   },
   {
    "title": "Ahead of the Curve: The Greubel Forsey GMT Balancier Convexe in Blue",
