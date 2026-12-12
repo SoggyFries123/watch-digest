@@ -1,71 +1,92 @@
 {
- "generated_at": "2026-12-12T06:00:36.884429+00:00",
+ "generated_at": "2026-12-12T08:00:38.296282+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-12T06:00:36.884429+00:00",
+   "last_success": "2026-12-12T08:00:38.296282+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-12T06:00:36.884429+00:00",
+   "last_success": "2026-12-12T08:00:38.296282+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-12T06:00:36.884429+00:00",
+   "last_success": "2026-12-12T08:00:38.296282+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-12T06:00:36.884429+00:00",
+   "last_success": "2026-12-12T08:00:38.296282+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-12T06:00:36.884429+00:00",
+   "last_success": "2026-12-12T08:00:38.296282+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-12T06:00:36.884429+00:00",
+   "last_success": "2026-12-12T08:00:38.296282+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-12T06:00:36.884429+00:00",
+   "last_success": "2026-12-12T08:00:38.296282+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-12T06:00:36.884429+00:00",
+   "last_success": "2026-12-12T08:00:38.296282+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-12T06:00:36.884429+00:00",
+   "last_success": "2026-12-12T08:00:38.296282+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Is the Grand Seiko SLGH031 White Birch the new king of the catalogue?",
+   "link": "https://timeandtidewatches.com/grand-seiko-slgh031-white-birch-hands-on/",
+   "date": "2026-12-12T07:01:38+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-2.jpg",
+   "source": "Time+Tide Watches"
+  },
+  {
+   "title": "Best in 2026: Sport Watches",
+   "link": "http://www.timeandwatches.com/2026/12/best-in-2026-sport-watches.html",
+   "date": "2026-12-12T06:51:59.954000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgB-iQ9-8hZhDznutcbcZUD-HLTIdbxFJFv3u62cpKzOyAbBsnngAv64nvUBY2EOZ0Z6nHQxau3oSo4fBDSD-NZ52JJE02_hb6WDysTks-hS0nmQ7PdPWMK7HcnV6K8x6VKB9J2TP7RZZeoZ-XWi2iEl-4oOFFEUd8Dbw0W9kTZ-T_gYTDHz-NrWEVInt4/s72-w640-h426-c/Best-in-2026-Sport%20Watches.jpg",
+   "source": "Time and Watches"
+  },
+  {
+   "title": "The Watch Industry Wants You To Be A Collector, But Who Do You Want To Be?",
+   "link": "https://www.fratellowatches.com/the-watch-industry-wants-you-to-be-a-collector/",
+   "date": "2026-12-12T06:00:12+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Collectors-Collage.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "My Year in Watches: Watchmakers are Giving Themselves Permission to Have More Fun",
    "link": "http://wornandwound.com/my-year-in-watches-watchmakers-are-giving-themselves-permission-to-have-more-fun/",
@@ -1215,13 +1236,6 @@
    "source": "Monochrome Watches"
   },
   {
-   "title": "The Retro Baltic Stepgraph Pebble Is A Striking Next Step For The Parisian Brand",
-   "link": "https://www.fratellowatches.com/the-retro-inspired-baltic-stepgraph-pebble-is-a-striking-next-step-for-the-parisian-brand/",
-   "date": "2026-12-01T15:00:37+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Baltic-Stepgraph-Pebble-3.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "The new Baltic Stepgraph Pebbles are not stones to be skipped",
    "link": "https://timeandtidewatches.com/baltic-stepgraph-pebble-in-the-shop/",
    "date": "2026-12-01T15:00:28+00:00",
@@ -1605,13 +1619,6 @@
    "date": "2026-11-25T12:26:39.950000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtMWSqyQ2LdnkbPVEJXWhdcG0B_JdfPuF-2OK-TFtynj62iztdGOiDCk_wukzTbngLbONF5YjI7vDHOBsXy_bEJvIO7xu9o8jUfrs3W6zCdtgcpv3I1Km0JiU9I910cqRdz7QcYdGvaobGrvhCwEXkM16lNPMANthp69_adrb4Oaj_xMU-E9vm8qZhVwY/s72-w640-h426-c/Blancpain%20Villeret%20Carrousel%20Incline_001.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "The Swatch x Omega MoonSwatch Mission to Earthphase – Silver Snowflake puts the weather in charge",
-   "link": "https://timeandtidewatches.com/omega-x-swatch-mission-to-earthphase-silver-snowflake-introducing/",
-   "date": "2026-11-25T12:26:29+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-swatch-omega-moonswatch-silver-snowflake.jpg",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "A Closer Look: Krayon Anywhere Magnolia",
@@ -2130,13 +2137,6 @@
    "date": "2026-11-05T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/PC-DN-2.jpeg",
    "source": "Deployant"
-  },
-  {
-   "title": "Bulova revives the Accutron Alpha 314 and adds a bracelet version of the Spaceview 314",
-   "link": "http://www.timeandwatches.com/2026/11/bulova-accutron-alpha-314-spaceview-314.html",
-   "date": "2026-11-05T12:46:46.091000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiS8GSViyzu86-lZLLatxATno8aHuEhkXJk3-zI-FHsQn_f0aTj87HtXC1xG9FnZB4DFsemFvlKy6aY0EPpOCsljq9_Mtn8uITUt6AE2rx47AcRBvYT4ifubiIVDtaBDSCf_hfhlyCGl1QtxF2Qd-ZMTifmT3sYD-Xx1DONI1TgeFCyKEALV4Ei12BqPfU/s72-w640-h480-c/Bulova%20Accutron%20Alpha%20314%2026A224_001.jpg",
-   "source": "Time and Watches"
   },
   {
    "title": "A  Closer Look At The Luminox Master Carbon SEAL Automatic Chronograph",
