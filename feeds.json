@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-12T10:00:40.806636+00:00",
+ "generated_at": "2026-12-12T12:00:38.193327+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-12T10:00:40.806636+00:00",
+   "last_success": "2026-12-12T12:00:38.193327+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-12T08:00:38.296282+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-12T12:00:38.193327+00:00",
+   "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-12T10:00:40.806636+00:00",
+   "last_success": "2026-12-12T12:00:38.193327+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-12T10:00:40.806636+00:00",
+   "last_success": "2026-12-12T12:00:38.193327+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-12T10:00:40.806636+00:00",
+   "last_success": "2026-12-12T12:00:38.193327+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-12T10:00:40.806636+00:00",
+   "last_success": "2026-12-12T12:00:38.193327+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-12T08:00:38.296282+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-12T12:00:38.193327+00:00",
+   "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-12T10:00:40.806636+00:00",
+   "last_success": "2026-12-12T12:00:38.193327+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-12T08:00:38.296282+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-12T12:00:38.193327+00:00",
+   "error": null
   }
  },
  "items": [
+  {
+   "title": "In Conversation With Van Cleef & Arpels’ Rainer Bernard: The Art Of Hiding Complexity",
+   "link": "https://www.fratellowatches.com/interview-van-cleef-arpels-rainer-bernard/",
+   "date": "2026-12-12T10:00:48+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VCA-cover.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "The Petrolhead Corner – Aston Martin And Fernando Alonso Take To… the Dakar?!?",
    "link": "https://monochrome-watches.com/the-petrolhead-corner-aston-martin-dreadnought-fernando-alonso-dakar-2027-prodrive-loeb-moraes-coma/",
@@ -1199,13 +1206,6 @@
    "date": "2026-12-02T07:00:30+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-dan-henry-1943-calculator-chronograph.jpg",
    "source": "Time+Tide Watches"
-  },
-  {
-   "title": "Who Was Constant Girard, The Founding Male Half Of Girard-Perregaux?",
-   "link": "https://www.fratellowatches.com/who-was-constant-girard-of-girard-perregaux/",
-   "date": "2026-12-02T06:00:54+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/GP-Collage.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "Pantone’s Aqua Splash 2027 Color Of The Year Makes Waves In Watch World",
