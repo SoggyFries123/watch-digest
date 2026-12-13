@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-13T10:00:38.242534+00:00",
+ "generated_at": "2026-12-13T12:00:37.329918+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-13T10:00:38.242534+00:00",
+   "last_success": "2026-12-13T12:00:37.329918+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-13T10:00:38.242534+00:00",
+   "last_success": "2026-12-13T12:00:37.329918+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-13T10:00:38.242534+00:00",
+   "last_success": "2026-12-13T12:00:37.329918+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-13T10:00:38.242534+00:00",
+   "last_success": "2026-12-13T12:00:37.329918+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-13T10:00:38.242534+00:00",
+   "last_success": "2026-12-13T12:00:37.329918+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-13T10:00:38.242534+00:00",
+   "last_success": "2026-12-13T12:00:37.329918+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-13T10:00:38.242534+00:00",
+   "last_success": "2026-12-13T12:00:37.329918+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-13T10:00:38.242534+00:00",
+   "last_success": "2026-12-13T12:00:37.329918+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-13T10:00:38.242534+00:00",
+   "last_success": "2026-12-13T12:00:37.329918+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Buying Guide – Less Is MUCH More with these Seven Skeletonised Watches",
+   "link": "https://monochrome-watches.com/buying-guide-skeleton-watches-minerva-christiaan-van-der-klaauw-bell-and-ross-cartier-hermes-blancpain-frederique-constant-specs-price/",
+   "date": "2026-12-13T10:35:41+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/11/blancpain-carrousel-incline-inclined-carrousel-regulating-organ-sapphire-case-video-review-14-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "Event Report: Whisky & Watches For Movember 2026",
+   "link": "https://www.fratellowatches.com/event-report-whisky-watches-for-movember-2026/",
+   "date": "2026-12-13T10:00:11+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/DrRJKamatovic2.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Journeys through time: The evolution of the IWC Portugieser",
    "link": "http://www.timeandwatches.com/2026/12/journeys-through-time-evolution-iwc-portugieser.html",
@@ -1215,13 +1229,6 @@
    "source": "Monochrome Watches"
   },
   {
-   "title": "My First G-Shock: Bodysurfing At Bondi With The G-5600UE-1",
-   "link": "https://www.fratellowatches.com/my-first-g-shock-the-g-5600ue-1/",
-   "date": "2026-12-02T10:00:18+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Henry-Casio-G-Shock-5600-Solar-2.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Introducing – MeisterSinger’s Pangaea Edition 2026 Goes Burgundy",
    "link": "https://monochrome-watches.com/meistersinger-edition-pangaea-2026-burgundy-dial-automatic-single-hand-watch-introducing-price/",
    "date": "2026-12-02T08:00:59+00:00",
@@ -1332,13 +1339,6 @@
    "date": "2026-12-01T11:00:06+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/longines-conquest-chrono-ski-edition-2027-1.jpg",
    "source": "Time+Tide Watches"
-  },
-  {
-   "title": "Introducing – Alain Silberstein’s Brand Is Back with a Set of Three Anniversary Pieces",
-   "link": "https://monochrome-watches.com/introducing-alain-silberstein-haute-horlogerie-brand-comeback-anniversary-set-souscription-skirkel-arty-kawaii-retro-jumper-pikto-secret-tourbillon-price/",
-   "date": "2026-12-01T10:03:56+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/Alain-Silberstein-return-of-brand-40th-anniversary-set-watches-Skirkel-Arty-Kawaii-Retro-Jumper-Pikto-Secret-Tourbillon-2-600x237.jpg",
-   "source": "Monochrome Watches"
   },
   {
    "title": "Longines Conquest Chronograph Ski Edition 2027: Titanium and Carbon",
