@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-13T12:00:37.329918+00:00",
+ "generated_at": "2026-12-13T14:00:38.824212+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-13T12:00:37.329918+00:00",
+   "last_success": "2026-12-13T14:00:38.824212+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-13T12:00:37.329918+00:00",
+   "last_success": "2026-12-13T14:00:38.824212+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-13T12:00:37.329918+00:00",
+   "last_success": "2026-12-13T14:00:38.824212+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-13T12:00:37.329918+00:00",
+   "last_success": "2026-12-13T14:00:38.824212+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-13T12:00:37.329918+00:00",
+   "last_success": "2026-12-13T14:00:38.824212+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-13T12:00:37.329918+00:00",
+   "last_success": "2026-12-13T14:00:38.824212+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-13T12:00:37.329918+00:00",
+   "last_success": "2026-12-13T14:00:38.824212+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-13T12:00:37.329918+00:00",
+   "last_success": "2026-12-13T14:00:38.824212+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-13T12:00:37.329918+00:00",
+   "last_success": "2026-12-13T14:00:38.824212+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Dear Santa: Robin makes his wishlist for the year",
+   "link": "https://deployant.com/dear-santa-robin-makes-his-wishlist-for-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=dear-santa-robin-makes-his-wishlist-for-the-year",
+   "date": "2026-12-13T13:30:00+00:00",
+   "image": "https://deployant.com/wp-content/uploads/2025/12/beautiful-detail-santa-letter-preparations.jpg",
+   "source": "Deployant"
+  },
+  {
+   "title": "What does “Made in France” really mean in watchmaking?",
+   "link": "https://timeandtidewatches.com/what-does-made-in-france-really-mean-in-watchmaking-video/",
+   "date": "2026-12-13T12:00:43+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/what-made-in-france-really-means-1.jpg",
+   "source": "Time+Tide Watches"
+  },
   {
    "title": "Buying Guide – Less Is MUCH More with these Seven Skeletonised Watches",
    "link": "https://monochrome-watches.com/buying-guide-skeleton-watches-minerva-christiaan-van-der-klaauw-bell-and-ross-cartier-hermes-blancpain-frederique-constant-specs-price/",
@@ -1600,13 +1614,6 @@
    "source": "Revolution"
   },
   {
-   "title": "Keris brings the beating heart of the watch to your bookshelf",
-   "link": "https://timeandtidewatches.com/keris-the-oscillator-introducing/",
-   "date": "2026-11-26T07:00:00+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/10/keris-the-oscillator-1.jpg",
-   "source": "Time+Tide Watches"
-  },
-  {
    "title": "Review: The Longines Ultra-Chron Classic Beats Fast and Plays It Safe",
    "link": "http://wornandwound.com/review/review-the-longines-ultra-chron-classic-beats-fast-and-plays-it-safe/",
    "date": "2026-11-25T20:00:28+00:00",
@@ -2151,13 +2158,6 @@
    "date": "2026-11-05T11:27:03+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/A.XS_.3881.MS1_-572x1024.jpeg",
    "source": "A Timely Perspective"
-  },
-  {
-   "title": "New Release: Laurent Ferrier Grand Sport Tourbillon Iceberg",
-   "link": "https://deployant.com/new-release-laurent-ferrier-grand-sport-tourbillon-iceberg/?utm_source=rss&utm_medium=rss&utm_campaign=new-release-laurent-ferrier-grand-sport-tourbillon-iceberg",
-   "date": "2026-11-04T13:30:00+00:00",
-   "image": "https://deployant.com/wp-content/uploads/2026/11/LF_Grand-Sport-Tourbillon-Horizon_Iceberg-6-for-deployant.jpeg",
-   "source": "Deployant"
   },
   {
    "title": "A Closer Look At The Armin Strom Mirrored Force Resonance Zeitgeist 1665",
