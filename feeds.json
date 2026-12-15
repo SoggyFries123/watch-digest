@@ -1,67 +1,67 @@
 {
- "generated_at": "2026-12-15T10:00:42.655457+00:00",
+ "generated_at": "2026-12-15T12:00:38.999393+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-15T10:00:42.655457+00:00",
+   "last_success": "2026-12-15T12:00:38.999393+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-15T10:00:42.655457+00:00",
+   "last_success": "2026-12-15T12:00:38.999393+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-15T10:00:42.655457+00:00",
+   "last_success": "2026-12-15T12:00:38.999393+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-15T10:00:42.655457+00:00",
+   "last_success": "2026-12-15T12:00:38.999393+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-15T10:00:42.655457+00:00",
+   "last_success": "2026-12-15T12:00:38.999393+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-15T10:00:42.655457+00:00",
+   "last_success": "2026-12-15T12:00:38.999393+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-15T10:00:42.655457+00:00",
+   "last_success": "2026-12-15T12:00:38.999393+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-15T10:00:42.655457+00:00",
+   "last_success": "2026-12-15T12:00:38.999393+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-15T10:00:42.655457+00:00",
+   "last_success": "2026-12-15T12:00:38.999393+00:00",
    "error": null
   }
  },
@@ -72,6 +72,13 @@
    "date": "2026-12-15T10:00:19+00:00",
    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Nano-Foudroyante_5780_Ultra-HD-format-300dpi.jpg",
    "source": "Fratello Watches"
+  },
+  {
+   "title": "Introducing – The Elemantra Harmonisation Instrument No. 1 Nova Lotus Noir, a Flower of Life in Motion",
+   "link": "https://monochrome-watches.com/elemantra-harmonisation-instrument-no-1-nova-lotus-noir-flower-of-life-discs-time-display-introducing-price/",
+   "date": "2026-12-15T10:00:05+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/Elemantra-Instrument-Harmonisation-N1-Featured-600x237.jpg",
+   "source": "Monochrome Watches"
   },
   {
    "title": "Fratello On Air: Great Vintage Watches Under €1,000",
@@ -1325,13 +1332,6 @@
    "date": "2026-12-02T10:01:18+00:00",
    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/MBF-LM101-Gabriel-Colliard-banner.jpg",
    "source": "Revolution"
-  },
-  {
-   "title": "Event – Results of the CH24 Watch of the Year 2026",
-   "link": "https://monochrome-watches.com/results-of-the-ch24-watch-of-the-year-2026/",
-   "date": "2026-12-02T10:00:20+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/261029CH24-WOTY2026-MK0053-600x237.jpg",
-   "source": "Monochrome Watches"
   },
   {
    "title": "A Question of Time at the Horological Society of New York",
