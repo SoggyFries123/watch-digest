@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-15T12:00:38.999393+00:00",
+ "generated_at": "2026-12-15T13:52:52.814665+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-15T12:00:38.999393+00:00",
+   "last_success": "2026-12-15T13:52:52.814665+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": true,
-   "fetched": 20,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-15T12:00:38.999393+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-15T12:00:38.999393+00:00",
+   "last_success": "2026-12-15T13:52:52.814665+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-15T12:00:38.999393+00:00",
+   "last_success": "2026-12-15T13:52:52.814665+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-15T12:00:38.999393+00:00",
+   "last_success": "2026-12-15T13:52:52.814665+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-15T12:00:38.999393+00:00",
+   "last_success": "2026-12-15T13:52:52.814665+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": true,
-   "fetched": 6,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-15T12:00:38.999393+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-15T12:00:38.999393+00:00",
+   "last_success": "2026-12-15T13:52:52.814665+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": true,
-   "fetched": 30,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-15T12:00:38.999393+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  },
  "items": [
+  {
+   "title": "News – Private Watch Collectors Can Now Track Real Sales Prices with Chrono24 Premium",
+   "link": "https://monochrome-watches.com/chrono24-launches-premium-membership-collectors-can-now-see-what-watches-actually-sold-for-industry-news/",
+   "date": "2026-12-15T13:00:36+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/News-Chrono24-Premium-membership-private-Collectors-can-now-see-what-watches-actually-sold-for-1-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "Bell & Ross BR-03 Astro Moon turns timekeeping into a planetary ballet",
+   "link": "http://www.timeandwatches.com/2026/12/bell-ross-br-03-astro-moon.html",
+   "date": "2026-12-15T12:38:02.663000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXZndLHufV4cJUF05BIyjJUxVR7hDITK6Zn5WuhF3R7G9XH_aC4-jSvoJM1CouSsQT3QC3LoW8YxgM97Ark47gVSz25F8dTj-UR7nbwSt1usyZblhKYsLsjrjDuZd2R_DPS-NOBZRdvsn5Lk8PB57x3n7fEUmIYSobKIcjmclI_DKzdwN9FMfw-j21Mkc/s72-w640-h480-c/Bell%20Ross%20BR-03%20Astro%20Moon_005.jpg",
+   "source": "Time and Watches"
+  },
   {
    "title": "The New Titanium Greubel Forsey Nano Foudroyante — Less Mass, More Flash",
    "link": "https://www.fratellowatches.com/the-new-titanium-greubel-forsey-nano-foudroyante-less-mass-more-flash/",
@@ -1306,13 +1320,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "News – Calling All Indie Watchmakers: Applications for the 2027-2028 LV Watch Prize are now Open",
-   "link": "https://monochrome-watches.com/news-applications-for-2027-2028-edition-louis-vuitton-watch-prize-for-independent-creatives-now-open/",
-   "date": "2026-12-02T13:00:49+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/opening-of-applications-for-the-2027-2028-edition-of-the-Louis-Vuitton-Watch-Prize-for-Independent-Creatives-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "Accutron: The Art of Doing Things Differently",
    "link": "https://revolutionwatch.com/accutron-the-art-of-doing-things-differently/",
    "date": "2026-12-02T12:00:18+00:00",
@@ -2122,13 +2129,6 @@
    "link": "http://www.timeandwatches.com/2026/11/breguet-classique-souscription-platinum.html",
    "date": "2026-11-08T07:32:04.648000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-GZZXYnMJoxioL2Kbd7VfLKFtEMfNlQhNy5KHwfVMN_nErMqJnxFJes8vVxFoZbACE76xXSeAMJmrwbLblznmxgUsW-Yn124dy7_PAqmoVZnFTQ8QIVEVxaIQJv48tvTCUF1rqYmXZQQ-RufseaZYOPCNv49yLypZLhBZTQroHOj3-ch30-dLu9lRo-k/s72-w640-h480-c/Breguet%20Classique%20Souscription%202026PT_28_9W6_001.jpg",
-   "source": "Time and Watches"
-  },
-  {
-   "title": "Grand Prix d'Horlogerie de Genève 2026: the Winners",
-   "link": "http://www.timeandwatches.com/2026/11/gphg-2026-winners.html",
-   "date": "2026-11-07T20:37:16.797000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrz3rTm_3yC7rU841diZM7e3NtZHEyUTdBholgeTLqw63g94bk9zG0M_bUrq9a7yG883ev6dR-b5WhBEtVueD1FvwTFl72vcxV6LihKPBlWMsPf28o-kyoPcgKvy7zgvINTYkJFI7ZSDI-2HKR9aIqiqeithuMeY1mMYO2l33a6jA5Nw06VYgQh1UfUywu/s72-w640-h480-c/GPHG2026_Winner%20Rexhep%20Rexhepi%20Chronograph%20Flyback.jpg",
    "source": "Time and Watches"
   },
   {
