@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-14T22:00:42.189271+00:00",
+ "generated_at": "2026-12-15T00:00:39.709419+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-14T22:00:42.189271+00:00",
+   "last_success": "2026-12-15T00:00:39.709419+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-14T20:00:39.126893+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-15T00:00:39.709419+00:00",
+   "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-14T22:00:42.189271+00:00",
+   "last_success": "2026-12-15T00:00:39.709419+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-14T22:00:42.189271+00:00",
+   "last_success": "2026-12-15T00:00:39.709419+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-14T22:00:42.189271+00:00",
+   "last_success": "2026-12-15T00:00:39.709419+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-14T22:00:42.189271+00:00",
+   "last_success": "2026-12-15T00:00:39.709419+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-14T20:00:39.126893+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-15T00:00:39.709419+00:00",
+   "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-14T22:00:42.189271+00:00",
+   "last_success": "2026-12-15T00:00:39.709419+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-14T20:00:39.126893+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-15T00:00:39.709419+00:00",
+   "error": null
   }
  },
  "items": [
+  {
+   "title": "Panerai Sets Sights On America’s Cup 2027 With Luna Rossa GMT Experience",
+   "link": "https://www.atimelyperspective.com/panerai-sets-sights-on-americas-cup-2027-with-luna-rossa-gmt-experience/",
+   "date": "2026-12-14T23:46:02+00:00",
+   "image": "https://www.atimelyperspective.com/wp-content/uploads/1_Panerai-Luminor-GMT-Luna-Rossa-Experience-Edition-PAM01464.jpg",
+   "source": "A Timely Perspective"
+  },
   {
    "title": "Formex Introduces a New Version of the Essence Space Rock",
    "link": "http://wornandwound.com/formex-introduces-a-new-version-of-the-essence-space-rock/",
@@ -2374,13 +2381,6 @@
    "link": "https://www.atimelyperspective.com/what-anton-ruperts-new-role-means-for-richemonts-future/",
    "date": "2026-09-09T17:31:02+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/anton-rupert_-richemont-all-rights-reserved_subpage.png.jpeg",
-   "source": "A Timely Perspective"
-  },
-  {
-   "title": "Watch Lovers Vote Now For Your Favorites To Win The Temporis Awards",
-   "link": "https://www.atimelyperspective.com/watch-lovers-vote-now-for-your-favorites-to-win-the-temporis-awards/",
-   "date": "2026-09-09T14:43:12+00:00",
-   "image": "https://www.atimelyperspective.com/wp-content/uploads/FrederiqueConstantManchette-768x1024.jpeg",
    "source": "A Timely Perspective"
   },
   {
