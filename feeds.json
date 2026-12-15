@@ -1,71 +1,106 @@
 {
- "generated_at": "2026-12-15T14:00:44.977469+00:00",
+ "generated_at": "2026-12-15T16:00:40.996980+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-15T14:00:44.977469+00:00",
+   "last_success": "2026-12-15T16:00:40.996980+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-15T12:00:38.999393+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-15T16:00:40.996980+00:00",
+   "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-15T14:00:44.977469+00:00",
+   "last_success": "2026-12-15T16:00:40.996980+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-15T14:00:44.977469+00:00",
+   "last_success": "2026-12-15T16:00:40.996980+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-15T14:00:44.977469+00:00",
+   "last_success": "2026-12-15T16:00:40.996980+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-15T14:00:44.977469+00:00",
+   "last_success": "2026-12-15T16:00:40.996980+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-15T12:00:38.999393+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-15T16:00:40.996980+00:00",
+   "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-15T14:00:44.977469+00:00",
+   "last_success": "2026-12-15T16:00:40.996980+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-15T12:00:38.999393+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-15T16:00:40.996980+00:00",
+   "error": null
   }
  },
  "items": [
+  {
+   "title": "Swatch Celebrates the Year of the Goat with a New Watch Designed by Artist Jess Yu",
+   "link": "http://wornandwound.com/swatch-celebrates-the-year-of-the-goat-with-a-new-watch-designed-by-artist-jess-yu/",
+   "date": "2026-12-15T15:00:59+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/12/Swatch-YOG-banner.jpg",
+   "source": "Worn & Wound"
+  },
+  {
+   "title": "Seiko prepares for winter with two new Presage models",
+   "link": "https://timeandtidewatches.com/seiko-presage-hcb012j-hcb013j-introducing/",
+   "date": "2026-12-15T14:30:09+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Seiko-Presage-HCB012J-HCB013J-feature1.jpg",
+   "source": "Time+Tide Watches"
+  },
+  {
+   "title": "Sport and Sophistication",
+   "link": "https://revolutionwatch.com/sport-and-sophistication/",
+   "date": "2026-12-15T14:01:23+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/02-Gerald-Charles-Maestro-GC-Sport-Tennis-Turquoise.jpg",
+   "source": "Revolution"
+  },
+  {
+   "title": "Dear Santa: Daryll makes his wishlist for the year",
+   "link": "https://deployant.com/dear-santa-daryll-makes-his-wishlist-for-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=dear-santa-daryll-makes-his-wishlist-for-the-year",
+   "date": "2026-12-15T13:30:00+00:00",
+   "image": "https://deployant.com/wp-content/uploads/2025/12/beautiful-detail-santa-letter-preparations.jpg",
+   "source": "Deployant"
+  },
+  {
+   "title": "Talking Tudor with Liam Lawson",
+   "link": "https://revolutionwatch.com/talking-tudor-liam-lawson/",
+   "date": "2026-12-15T13:10:53+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/01-Liam-Lawson-F1.jpg",
+   "source": "Revolution"
+  },
   {
    "title": "News – Private Watch Collectors Can Now Track Real Sales Prices with Chrono24 Premium",
    "link": "https://monochrome-watches.com/chrono24-launches-premium-membership-collectors-can-now-see-what-watches-actually-sold-for-industry-news/",
@@ -1551,13 +1586,6 @@
    "source": "Deployant"
   },
   {
-   "title": "Seiko celebrates 145 years with three of its greatest hits in Edo Purple",
-   "link": "https://timeandtidewatches.com/seiko-edo-purple-collection-video/",
-   "date": "2026-11-28T07:00:15+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-seiko-edo-purple-collection.jpg",
-   "source": "Time+Tide Watches"
-  },
-  {
    "title": "Seiko Prospex 1965 Heritage “Lake Hallstatt”: a European limited edition",
    "link": "http://www.timeandwatches.com/2026/11/seiko-prospex-1965-heritage-lake-hallstatt-hbc010j1.html",
    "date": "2026-11-28T06:25:46.041000+00:00",
@@ -1838,13 +1866,6 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "The Time To Drive Festival Combined a Watch Fair With Car Show While Flipping the Script on Both",
-   "link": "http://wornandwound.com/the-time-to-drive-festival-combined-a-watch-fair-with-car-show-while-flipping-the-script-on-both/",
-   "date": "2026-11-20T15:00:20+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/Time-to-Drive-Miami-35.jpg",
-   "source": "Worn & Wound"
-  },
-  {
    "title": "Breva Segreto di Lario: Singapore Dinner and First Showing of Working Watches",
    "link": "https://deployant.com/breva-segreto-di-lario-singapore-dinner-and-first-showing-of-working-watches/?utm_source=rss&utm_medium=rss&utm_campaign=breva-segreto-di-lario-singapore-dinner-and-first-showing-of-working-watches",
    "date": "2026-11-20T13:30:00+00:00",
@@ -1992,20 +2013,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "IAMWATCH 2026: The Future Looks Bright",
-   "link": "https://revolutionwatch.com/iamwatch-2026-the-future-looks-bright/",
-   "date": "2026-11-15T06:25:38+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Revolution-Banner-51.png",
-   "source": "Revolution"
-  },
-  {
-   "title": "Independent Watchmakers of Our Time",
-   "link": "https://revolutionwatch.com/independent-watchmakers-of-our-time/",
-   "date": "2026-11-15T00:05:36+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2025/04/Revolution-Magazine_Rexhep-Rexhepi-banner.jpg",
-   "source": "Revolution"
-  },
-  {
    "title": "Vacheron Constantin Fiftysix: Two New Steel References With Bi-Toned Grey Sector Dials",
    "link": "https://deployant.com/vacheron-constantin-fiftysix-steel-two-tone-grey-sector-dials/?utm_source=rss&utm_medium=rss&utm_campaign=vacheron-constantin-fiftysix-steel-two-tone-grey-sector-dials",
    "date": "2026-11-14T13:30:00+00:00",
@@ -2151,13 +2158,6 @@
    "date": "2026-11-06T16:05:00+00:00",
    "image": "https://quillandpad.com/wp-content/uploads/2026/11/On-the-Wrist-Ergonomics.jpg",
    "source": "Quill & Pad"
-  },
-  {
-   "title": "October 26 Champagne Journal: Notes from our Best Experiences",
-   "link": "https://deployant.com/october-26-champagne-journal-notes-from-our-best-experiences/?utm_source=rss&utm_medium=rss&utm_campaign=october-26-champagne-journal-notes-from-our-best-experiences",
-   "date": "2026-11-06T13:30:00+00:00",
-   "image": "https://deployant.com/wp-content/uploads/2026/11/gaston-1139x1920.jpg",
-   "source": "Deployant"
   },
   {
    "title": "A  Closer Look At The Luminox Master Carbon SEAL Automatic Chronograph",
