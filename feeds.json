@@ -1,71 +1,92 @@
 {
- "generated_at": "2026-12-15T06:00:38.958682+00:00",
+ "generated_at": "2026-12-15T08:00:38.601385+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-15T06:00:38.958682+00:00",
+   "last_success": "2026-12-15T08:00:38.601385+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-15T06:00:38.958682+00:00",
+   "last_success": "2026-12-15T08:00:38.601385+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-15T06:00:38.958682+00:00",
+   "last_success": "2026-12-15T08:00:38.601385+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-15T06:00:38.958682+00:00",
+   "last_success": "2026-12-15T08:00:38.601385+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-15T06:00:38.958682+00:00",
+   "last_success": "2026-12-15T08:00:38.601385+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-15T06:00:38.958682+00:00",
+   "last_success": "2026-12-15T08:00:38.601385+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-15T06:00:38.958682+00:00",
+   "last_success": "2026-12-15T08:00:38.601385+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-15T06:00:38.958682+00:00",
+   "last_success": "2026-12-15T08:00:38.601385+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-15T06:00:38.958682+00:00",
+   "last_success": "2026-12-15T08:00:38.601385+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Fratello On Air: Great Vintage Watches Under €1,000",
+   "link": "https://www.fratellowatches.com/fratello-on-air-great-vintage-watches-under-e1000/",
+   "date": "2026-12-15T08:00:43+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2021/08/Seiko-6139-6002-00003.jpg",
+   "source": "Fratello Watches"
+  },
+  {
+   "title": "Introducing – Bell & Ross Shifts the Centre of Gravity with the New BR-03 Astro Moon",
+   "link": "https://monochrome-watches.com/bell-ross-br-03-astro-moon-introducing-price/",
+   "date": "2026-12-15T08:00:29+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/Bell-Ross-BR-03-Astro-Moon-limited-edition-Featured-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "The 5 best releases from Omega in 2026",
+   "link": "https://timeandtidewatches.com/the-5-best-releases-from-omega-in-2026-list/",
+   "date": "2026-12-15T07:00:55+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/best-omega-watches-2026.webp",
+   "source": "Time+Tide Watches"
+  },
   {
    "title": "Henry’s Best Watches Of 2026: Featuring IWC, Doxa, Caravelle, And More",
    "link": "https://www.fratellowatches.com/henrys-best-watches-of-2026-featuring-iwc-doxa-caravelle-and-more/",
@@ -1215,13 +1236,6 @@
    "source": "Monochrome Watches"
   },
   {
-   "title": "It’s Now Or Never: The David Candaux DC7 Genesis Saturno Pièce Unique Comes Up For Auction",
-   "link": "https://www.fratellowatches.com/david-candaux-dc7-genesis-saturno-auction/",
-   "date": "2026-12-03T10:00:01+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/David-Candaux-GWD-2026.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Introducing – Stone Dials for the Nivada Chronomaster & Super Antarctic 100 Years",
    "link": "https://monochrome-watches.com/stone-dials-for-the-nivada-chronomaster-super-antarctic-100-years-introducing-price/",
    "date": "2026-12-03T08:00:45+00:00",
@@ -1317,13 +1331,6 @@
    "link": "https://monochrome-watches.com/results-of-the-ch24-watch-of-the-year-2026/",
    "date": "2026-12-02T10:00:20+00:00",
    "image": "https://monochrome-watches.com/app/uploads/2026/12/261029CH24-WOTY2026-MK0053-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
-   "title": "Introducing – MeisterSinger’s Pangaea Edition 2026 Goes Burgundy",
-   "link": "https://monochrome-watches.com/meistersinger-edition-pangaea-2026-burgundy-dial-automatic-single-hand-watch-introducing-price/",
-   "date": "2026-12-02T08:00:59+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/MeisterSinger-Edition-Pangea-2026-burgundy-dial-fermate-pattern-single-hand-watch-1-600x237.jpg",
    "source": "Monochrome Watches"
   },
   {
@@ -1563,13 +1570,6 @@
    "date": "2026-11-27T15:00:13+00:00",
    "image": "https://wornandwound.com/library/uploads/2026/11/watches-in-film-banner.jpg",
    "source": "Worn & Wound"
-  },
-  {
-   "title": "16 of the best watches under $5,000, for when you’re spending serious cash",
-   "link": "https://timeandtidewatches.com/best-watches-under-5000/",
-   "date": "2026-11-27T14:30:00+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-2026-best-watches-under-5000.webp",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "Swatch Mission to Earthphase Silver Snowflake: Price and Details",
