@@ -1,71 +1,99 @@
 {
- "generated_at": "2026-12-16T10:00:48.496690+00:00",
+ "generated_at": "2026-12-16T12:01:03.055626+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-16T10:00:48.496690+00:00",
+   "last_success": "2026-12-16T12:01:03.055626+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": true,
-   "fetched": 20,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-16T10:00:48.496690+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-16T10:00:48.496690+00:00",
+   "last_success": "2026-12-16T12:01:03.055626+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-16T10:00:48.496690+00:00",
+   "last_success": "2026-12-16T12:01:03.055626+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-16T10:00:48.496690+00:00",
+   "last_success": "2026-12-16T12:01:03.055626+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-16T10:00:48.496690+00:00",
+   "last_success": "2026-12-16T12:01:03.055626+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": true,
-   "fetched": 6,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-16T10:00:48.496690+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-16T10:00:48.496690+00:00",
+   "last_success": "2026-12-16T12:01:03.055626+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": true,
-   "fetched": 30,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-16T10:00:48.496690+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  },
  "items": [
+  {
+   "title": "Rudis Sylva RS27 marks a new chapter for the Harmonious Oscillator",
+   "link": "http://www.timeandwatches.com/2026/12/rudis-sylva-rs27-harmonious-oscillator.html",
+   "date": "2026-12-16T11:44:49.093000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh36ZjTB6cNYRX4YGss1qOleOht_tmCieJX8kOgDOFahhlRlM9Yr0dnCiaAo89qyI-MYwsXWZW2-3SyRUMnbaIdL84aw32FDmM-SYVvBNSS7Wb7F-aXGJIf52lnfYSV01Nmc1lLuNuUOZX4rsYYf2Q_dvWxlk-veSf3r6h0rtrqdF4kq_sBpjDOF9f97io/s72-w640-h426-c/Rudis%20Sylva%20RS%2027_39mm_B.jpg",
+   "source": "Time and Watches"
+  },
+  {
+   "title": "Introducing – Lorige BL-Evolution JOTA #109, Made From Actual Parts of a Porsche 963 Racer",
+   "link": "https://monochrome-watches.com/lorige-bl-evolution-jota-109-made-from-actual-parts-of-a-porsche-963-racer/",
+   "date": "2026-12-16T11:00:00+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/Lorige-BL-Evolution-JOTA-109-carbon-fibre-1-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "Hands-On With The New Hamilton American Classic Cushion Mechanical Collection",
+   "link": "https://www.fratellowatches.com/hands-on-with-the-new-hamilton-american-classic-cushion-mechanical-collection/",
+   "date": "2026-12-16T10:00:53+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-01.jpg",
+   "source": "Fratello Watches"
+  },
+  {
+   "title": "The Circula Kontur Falcon’s Eye Dresses Up The Integrated-Bracelet Sports Watch",
+   "link": "https://www.fratellowatches.com/hands-on-circula-kontur-falcons-eye/",
+   "date": "2026-12-16T10:00:03+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Circula-Kontur-KR-TT-TA.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Introducing – The JDM Seiko Star Time “The Moment” HHM001J, The Commercial Edition of Shohei Ohtani’s Concept",
    "link": "https://monochrome-watches.com/seiko-star-time-the-moment-hhm001-shohei-ohtani-japanese-domestic-market-jdm-limited-edition-disc-display-introducing-price/",
@@ -1201,13 +1229,6 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "Introducing The Vostra ALT-8080: A Seriously Capable Digital Watch With A Playful Twist",
-   "link": "https://www.fratellowatches.com/introducing-the-vostra-alt-8080/",
-   "date": "2026-12-04T15:00:42+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Vostra-ALT-8080-Purple-01.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "F.P.Journe Opens First Singapore Boutique at Raffles",
    "link": "https://deployant.com/f-p-journe-opens-first-singapore-boutique-at-raffles/?utm_source=rss&utm_medium=rss&utm_campaign=f-p-journe-opens-first-singapore-boutique-at-raffles",
    "date": "2026-12-04T13:30:00+00:00",
@@ -1220,13 +1241,6 @@
    "date": "2026-12-04T12:32:31.542000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiH7mquzT4d-3yAEN3SEGhmNu7cmiE87KPuaFpehTV3C2hphxLFgKzu94ZK1-6IxI7IWYPaC3vD3_X2_h8iGy5vVomiw5RUN9CFz9cYyxvHxmCAX9VCPNHhTQ38UeYC-fkRh0id67S36C-S9hbmgTETqRE5RujCsrrgkL5hs2Vzct2Kcyq90eOd5iHPUxc/s72-w640-h426-c/Eberhard%20Tazio%20Nuvolari%20Chronograph%2031176_001.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "Scattered Clouds: Introducing The Orient Star M45 F8 Mechanical Moon Phase Hand Winding",
-   "link": "https://www.fratellowatches.com/scattered-clouds-introducing-the-orient-star-m45-f8-mechanical-moon-phase-hand-winding/",
-   "date": "2026-12-04T12:00:05+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Orient-Star-M45-F8-Mechanical-Moon-Phase-Hand-Winding-RE-BW0008B_a.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "Interview – WatchAnish on The Escapement: Bringing the World of Independent Watchmaking to Las Vegas",
@@ -1325,13 +1339,6 @@
    "date": "2026-12-03T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/12/22196.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "Introducing – A Double-Sided Masterpiece, Vacheron Constantin Unveils the Unique Acanthus Leaves",
-   "link": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/",
-   "date": "2026-12-03T12:09:00+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/Vacheron-Constantin-Les-Cabinotiers-Grand-Complication-Acanthus-Leaves-1-600x237.jpg",
-   "source": "Monochrome Watches"
   },
   {
    "title": "Alain Silberstein celebrates 40 years with its entry into haute horology",
@@ -2130,13 +2137,6 @@
    "date": "2026-11-08T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/09/xhepdep-rexhepi-workshop.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "Breguet presents the Classique Souscription in platinum",
-   "link": "http://www.timeandwatches.com/2026/11/breguet-classique-souscription-platinum.html",
-   "date": "2026-11-08T07:32:04.648000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-GZZXYnMJoxioL2Kbd7VfLKFtEMfNlQhNy5KHwfVMN_nErMqJnxFJes8vVxFoZbACE76xXSeAMJmrwbLblznmxgUsW-Yn124dy7_PAqmoVZnFTQ8QIVEVxaIQJv48tvTCUF1rqYmXZQQ-RufseaZYOPCNv49yLypZLhBZTQroHOj3-ch30-dLu9lRo-k/s72-w640-h480-c/Breguet%20Classique%20Souscription%202026PT_28_9W6_001.jpg",
-   "source": "Time and Watches"
   },
   {
    "title": "NOMOS Club Sport neomatik 34 All Silver: Compact In-House 200M Sports Automatic",
