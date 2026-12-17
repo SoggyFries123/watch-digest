@@ -1,71 +1,99 @@
 {
- "generated_at": "2026-12-17T10:00:37.326411+00:00",
+ "generated_at": "2026-12-17T12:00:39.184005+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-17T10:00:37.326411+00:00",
+   "last_success": "2026-12-17T12:00:39.184005+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-17T10:00:37.326411+00:00",
+   "last_success": "2026-12-17T12:00:39.184005+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-17T10:00:37.326411+00:00",
+   "last_success": "2026-12-17T12:00:39.184005+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-17T10:00:37.326411+00:00",
+   "last_success": "2026-12-17T12:00:39.184005+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-17T10:00:37.326411+00:00",
+   "last_success": "2026-12-17T12:00:39.184005+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-17T10:00:37.326411+00:00",
+   "last_success": "2026-12-17T12:00:39.184005+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-17T10:00:37.326411+00:00",
+   "last_success": "2026-12-17T12:00:39.184005+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-17T10:00:37.326411+00:00",
+   "last_success": "2026-12-17T12:00:39.184005+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-17T10:00:37.326411+00:00",
+   "last_success": "2026-12-17T12:00:39.184005+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "An Astronaut Calls",
+   "link": "https://revolutionwatch.com/an-astronaut-calls/",
+   "date": "2026-12-17T11:48:10+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/49-Breitling-Artemis.jpg",
+   "source": "Revolution"
+  },
+  {
+   "title": "Introducing – March LA.B Shrinks Its Dress Watch with the Dandy Mansart Small Second",
+   "link": "https://monochrome-watches.com/march-la-b-dandy-mansart-small-second-30mm-hand-wound-golden-hour-rosebud-grall-shelter-introducing-price/",
+   "date": "2026-12-17T11:00:15+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/March-LA.B-Mansart-Dandy-Small-Second-30mm-Hand-Wound-D100-1-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "Accutron Revisits Space Age With New Alpha 314, Spaceview 314 Watches",
+   "link": "https://www.atimelyperspective.com/accutron-revisits-space-age-with-new-alpha-314-spaceview-314-watches/",
+   "date": "2026-12-17T10:11:11+00:00",
+   "image": "https://www.atimelyperspective.com/wp-content/uploads/Spaceview-314-markers.jpg",
+   "source": "A Timely Perspective"
+  },
+  {
+   "title": "Hands-On With Korean Mythology: Exploring The Venezianico Redentore Baekma",
+   "link": "https://www.fratellowatches.com/exploring-the-venezianico-redentore-baekma/",
+   "date": "2026-12-17T10:00:44+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Venezianico-Redentore-Baekma-백마-2.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "The Watch And The Wearer: Dale Hildebrand’s Rolex 3525",
    "link": "https://www.fratellowatches.com/the-watch-and-the-wearer-dale-hildebrands-rolex-3525/",
@@ -86,6 +114,13 @@
    "date": "2026-12-17T09:00:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/12/RS-27_39mm_double_expo.jpg",
    "source": "Deployant"
+  },
+  {
+   "title": "Rudis Sylva RS27 marks a new chapter for the Harmonious Oscillator",
+   "link": "http://www.timeandwatches.com/2026/12/rudis-sylva-rs27-harmonious-oscillator.html",
+   "date": "2026-12-17T09:00:00+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh36ZjTB6cNYRX4YGss1qOleOht_tmCieJX8kOgDOFahhlRlM9Yr0dnCiaAo89qyI-MYwsXWZW2-3SyRUMnbaIdL84aw32FDmM-SYVvBNSS7Wb7F-aXGJIf52lnfYSV01Nmc1lLuNuUOZX4rsYYf2Q_dvWxlk-veSf3r6h0rtrqdF4kq_sBpjDOF9f97io/s72-w640-h426-c/Rudis%20Sylva%20RS%2027_39mm_B.jpg",
+   "source": "Time and Watches"
   },
   {
    "title": "The New G-Shock 2500 Series Steps Into The Future By Going Back To The Start",
@@ -156,13 +191,6 @@
    "date": "2026-12-16T13:01:26+00:00",
    "image": "https://monochrome-watches.com/app/uploads/2026/12/Hublot-Big-Bang-Original-Winter-Ceramic-Sapphire-Review-5-600x237.jpg",
    "source": "Monochrome Watches"
-  },
-  {
-   "title": "Rudis Sylva RS27 marks a new chapter for the Harmonious Oscillator",
-   "link": "http://www.timeandwatches.com/2026/12/rudis-sylva-rs27-harmonious-oscillator.html",
-   "date": "2026-12-16T11:44:49.093000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh36ZjTB6cNYRX4YGss1qOleOht_tmCieJX8kOgDOFahhlRlM9Yr0dnCiaAo89qyI-MYwsXWZW2-3SyRUMnbaIdL84aw32FDmM-SYVvBNSS7Wb7F-aXGJIf52lnfYSV01Nmc1lLuNuUOZX4rsYYf2Q_dvWxlk-veSf3r6h0rtrqdF4kq_sBpjDOF9f97io/s72-w640-h426-c/Rudis%20Sylva%20RS%2027_39mm_B.jpg",
-   "source": "Time and Watches"
   },
   {
    "title": "Introducing – Lorige BL-Evolution JOTA #109, Made From Actual Parts of a Porsche 963 Racer",
@@ -1131,13 +1159,6 @@
    "source": "Deployant"
   },
   {
-   "title": "Hands-On With The Lucent Steel Chopard Alpine Eagle 41 XP Flying Tourbillon With Diamonds",
-   "link": "https://www.fratellowatches.com/hands-on-with-the-chopard-alpine-eagle-41-xp-flying-tourbillon/",
-   "date": "2026-12-07T06:00:41+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Chopard-Alpine-Eagle-41-XP-Flying-Tourbillon-with-diamonds-298616-2001.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Tangens puts a Danish spin on the ’70s steel sports watch with its Komposition Automatic",
    "link": "https://timeandtidewatches.com/tangens-komposition-automatic-micro-mondays/",
    "date": "2026-12-06T14:30:37+00:00",
@@ -1304,13 +1325,6 @@
    "date": "2026-12-04T12:32:31.542000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiH7mquzT4d-3yAEN3SEGhmNu7cmiE87KPuaFpehTV3C2hphxLFgKzu94ZK1-6IxI7IWYPaC3vD3_X2_h8iGy5vVomiw5RUN9CFz9cYyxvHxmCAX9VCPNHhTQ38UeYC-fkRh0id67S36C-S9hbmgTETqRE5RujCsrrgkL5hs2Vzct2Kcyq90eOd5iHPUxc/s72-w640-h426-c/Eberhard%20Tazio%20Nuvolari%20Chronograph%2031176_001.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "Interview – WatchAnish on The Escapement: Bringing the World of Independent Watchmaking to Las Vegas",
-   "link": "https://monochrome-watches.com/interview-watchanish-on-the-escapement-las-vegas-new-watch-show-indie-watchmaking/",
-   "date": "2026-12-04T12:00:00+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/interview-watchanish-on-the-escapement-las-vegas-new-watch-show-indie-watchmaking-1-600x237.jpeg",
-   "source": "Monochrome Watches"
   },
   {
    "title": "The Zenith G.F.J. Calibre 135 with J.N. Shapiro: A Double-Signed Statement",
@@ -1978,13 +1992,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "IAMWATCH, We Are Awed",
-   "link": "https://revolutionwatch.com/iamwatch-2026/",
-   "date": "2026-11-18T11:00:57+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Revolution-Banner-53-1024x396.png",
-   "source": "Revolution"
-  },
-  {
    "title": "Armin Strom unveils a meteorite edition of its Dual Time GMT Resonance",
    "link": "http://www.timeandwatches.com/2026/11/armin-strom-dual-time-gmt-resonance-manufacture-edition-meteorite.html",
    "date": "2026-11-17T16:00:48.666000+00:00",
@@ -2374,13 +2381,6 @@
    "link": "https://www.atimelyperspective.com/why-i-cant-stop-thinking-about-the-new-oris-gonzo-watch/",
    "date": "2026-09-10T15:19:15+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/kUzMay7uNYXZ2mpypvAc.tif-819x1024.jpeg",
-   "source": "A Timely Perspective"
-  },
-  {
-   "title": "What Anton Rupert’s New Role Means For Richemont’s Future",
-   "link": "https://www.atimelyperspective.com/what-anton-ruperts-new-role-means-for-richemonts-future/",
-   "date": "2026-09-09T17:31:02+00:00",
-   "image": "https://www.atimelyperspective.com/wp-content/uploads/anton-rupert_-richemont-all-rights-reserved_subpage.png.jpeg",
    "source": "A Timely Perspective"
   },
   {
