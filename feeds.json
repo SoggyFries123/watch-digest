@@ -1,71 +1,92 @@
 {
- "generated_at": "2026-12-17T12:55:55.264281+00:00",
+ "generated_at": "2026-12-17T14:00:42.336414+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-17T12:55:55.264281+00:00",
+   "last_success": "2026-12-17T14:00:42.336414+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-17T12:55:55.264281+00:00",
+   "last_success": "2026-12-17T14:00:42.336414+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-17T12:55:55.264281+00:00",
+   "last_success": "2026-12-17T14:00:42.336414+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-17T12:55:55.264281+00:00",
+   "last_success": "2026-12-17T14:00:42.336414+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-17T12:55:55.264281+00:00",
+   "last_success": "2026-12-17T14:00:42.336414+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-17T12:55:55.264281+00:00",
+   "last_success": "2026-12-17T14:00:42.336414+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-17T12:55:55.264281+00:00",
+   "last_success": "2026-12-17T14:00:42.336414+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-17T12:55:55.264281+00:00",
+   "last_success": "2026-12-17T14:00:42.336414+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-17T12:55:55.264281+00:00",
+   "last_success": "2026-12-17T14:00:42.336414+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Patek Philippe Brings Geneva to Milan",
+   "link": "https://revolutionwatch.com/patek-philippe-brings-geneva-to-milan/",
+   "date": "2026-12-17T14:00:43+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/23-Patek-Milan-Musuem.jpg",
+   "source": "Revolution"
+  },
+  {
+   "title": "Hublot Big Bang Winter explores a frosty palette in ceramic and sapphire",
+   "link": "http://www.timeandwatches.com/2026/12/hublot-big-bang-winter-collection.html",
+   "date": "2026-12-17T13:48:31.002000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3u3fG61nf6bAcUynf1nDmqwJ3cVjS3S2RDbXEpMRQ3yrhnBfZ0GdrXZjfEAkNLaCZIqwrtUCzGghHw0r03yirNXGv8zfIRyvZXfY3U-EHvKFcu1giWznh54RsrthSPP-mKKh6d2bCw3UR7b5NOxA4Uz_ue4Qv67S3xW5vlOMW_sBuLvpLocZI_rR5bhU/s72-w640-h480-c/Hublot_Big%20Bang%20Original%20&%20Big%20Bang%20Winter%20Ceramic%20Sapphire.jpg",
+   "source": "Time and Watches"
+  },
+  {
+   "title": "Dear Santa: Stanley makes his wishlist for the year",
+   "link": "https://deployant.com/dear-santa-stanley-makes-his-wishlist-for-the-year/?utm_source=rss&utm_medium=rss&utm_campaign=dear-santa-stanley-makes-his-wishlist-for-the-year",
+   "date": "2026-12-17T13:30:00+00:00",
+   "image": "https://deployant.com/wp-content/uploads/2025/12/dearsanta-1.jpg",
+   "source": "Deployant"
+  },
   {
    "title": "Movado’s Efraim and Margot Grinberg on 145 years of heritage, an Einstein letter and the Museum watch’s next chapter",
    "link": "https://timeandtidewatches.com/movado-ceo-interview-video/",
@@ -1964,13 +1985,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "Roger W. Smith Series Seven: His Own Chapter",
-   "link": "https://revolutionwatch.com/roger-w-smith-series-seven-his-own-chapter/",
-   "date": "2026-11-19T12:00:14+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/11-Roger-Smith-Series-Seven.jpg",
-   "source": "Revolution"
-  },
-  {
    "title": "Alpina Startimer Pilot Solarmetre Galaga pays tribute to the arcade classic",
    "link": "http://www.timeandwatches.com/2026/11/alpina-startimer-pilot-solarmetre-galaga.html",
    "date": "2026-11-19T11:17:35.494000+00:00",
@@ -2137,20 +2151,6 @@
    "date": "2026-11-09T12:23:15+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/R21_004_BR03-GREEN-R-LOOK3-12426-683x1024.jpeg",
    "source": "A Timely Perspective"
-  },
-  {
-   "title": "Hands-on review: Omega Seamaster Diver 300M James Bond and Spectre editions",
-   "link": "http://www.timeandwatches.com/2026/11/omega-seamaster-diver-300m-bond-spectre-review.html",
-   "date": "2026-11-09T07:32:48.128000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2KN_9NljhukeO-1TUYmZSi4m0Oc9JHvAmy7M_X2Jtq3zHhyphenhyphenJwct48Z_DVv29qkTwrtKFR491Ma33fg5jqsXdTE_yzJAUZW4caV-CcFTW7dj4VvxWsqTMOe2trE1JD-plAL3ZKnm4QaefiLF3stmilGnopgc8k6EL2GNjOWONMwjO4DPZ7IQjGUEABj0E/s72-w640-h426-c/Omega%20Seamaster%20Diver%20300M%20Bond%20Spectre_001.jpg",
-   "source": "Time and Watches"
-  },
-  {
-   "title": "Happy Deepavali & Diwali 2026 from Your Team at Deployant",
-   "link": "https://deployant.com/happy-deepavali-diwali-2026-from-your-team-at-deployant/?utm_source=rss&utm_medium=rss&utm_campaign=happy-deepavali-diwali-2026-from-your-team-at-deployant",
-   "date": "2026-11-09T06:23:46+00:00",
-   "image": "https://deployant.com/wp-content/uploads/2026/11/AdobeStock_465253019-for-deployant.jpeg",
-   "source": "Deployant"
   },
   {
    "title": "Praesidus Expands Horizons With New Montar Outdoor Watch Collection",
