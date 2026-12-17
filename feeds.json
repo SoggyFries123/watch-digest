@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-17T06:00:36.123299+00:00",
+ "generated_at": "2026-12-17T08:00:45.307940+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-17T06:00:36.123299+00:00",
+   "last_success": "2026-12-17T08:00:45.307940+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": true,
-   "fetched": 20,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-17T06:00:36.123299+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-17T06:00:36.123299+00:00",
+   "last_success": "2026-12-17T08:00:45.307940+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-17T06:00:36.123299+00:00",
+   "last_success": "2026-12-17T08:00:45.307940+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-17T06:00:36.123299+00:00",
+   "last_success": "2026-12-17T08:00:45.307940+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 17,
-   "last_success": "2026-12-17T06:00:36.123299+00:00",
+   "last_success": "2026-12-17T08:00:45.307940+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": true,
-   "fetched": 6,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-17T06:00:36.123299+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-17T06:00:36.123299+00:00",
+   "last_success": "2026-12-17T08:00:45.307940+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": true,
-   "fetched": 30,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-17T06:00:36.123299+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  },
  "items": [
+  {
+   "title": "The New G-Shock 2500 Series Steps Into The Future By Going Back To The Start",
+   "link": "https://www.fratellowatches.com/new-g-shock-2500-series/",
+   "date": "2026-12-17T08:00:09+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Casio-GMC-2500-GAC-2500-01.jpg",
+   "source": "Fratello Watches"
+  },
+  {
+   "title": "Ben’s Best Watches Of 2026: Featuring Fears, Orient Star, Patek Philippe, And More",
+   "link": "https://www.fratellowatches.com/bens-best-watches-of-2026-featuring-fears-orient-star-patek-philippe-and-more/",
+   "date": "2026-12-17T06:00:46+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/08/Fears-Perpetual-Calendar-18.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Fratello Talks: Are We Entering A New Era Of Watch Design?",
    "link": "https://www.fratellowatches.com/fratello-talks-are-we-entering-a-new-era-of-watch-design/",
@@ -1145,13 +1159,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "Sunday Morning Showdown — Dutch Treat Edition: Lebois & Co Stroopwafel Vs. Holthinrichs Hagelslag",
-   "link": "https://www.fratellowatches.com/sunday-morning-showdown-dutch-treat-edition-lebois-co-stroopwafel-vs-holthinrichs-hagelslag/",
-   "date": "2026-12-06T06:00:57+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/LeBois-Co-Stroopwafel-VS-Holthinrichs-Hagelslag_HEADER_2.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Watches, Stories, & Gear: A 3-D Printed Clock, Dune-Inspired Shoes, and Dating in the Age of AI",
    "link": "http://wornandwound.com/watches-stories-gear-a-3-d-printed-clock-dune-inspired-shoes-and-dating-in-the-age-of-ai/",
    "date": "2026-12-05T15:00:51+00:00",
@@ -1185,13 +1192,6 @@
    "date": "2026-12-05T12:01:28+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Movado-Kingmatic-Green.jpg",
    "source": "Time+Tide Watches"
-  },
-  {
-   "title": "The Furlan Marri Community Design Lab Watch: How Can 15,000 People Be Wrong?",
-   "link": "https://www.fratellowatches.com/furlan-marri-community-design-lab/",
-   "date": "2026-12-05T10:00:20+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Furlan-Marri-Community-Design-Lab-5.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "The Petrolhead Corner – Your One And Only Chance To Own A Mercedes-Benz C111",
