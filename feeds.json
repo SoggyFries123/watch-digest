@@ -1,71 +1,92 @@
 {
- "generated_at": "2026-12-18T14:00:44.491248+00:00",
+ "generated_at": "2026-12-18T15:43:51.564027+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-18T14:00:44.491248+00:00",
+   "last_success": "2026-12-18T15:43:51.564027+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-18T14:00:44.491248+00:00",
+   "last_success": "2026-12-18T15:43:51.564027+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-18T14:00:44.491248+00:00",
+   "last_success": "2026-12-18T15:43:51.564027+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-18T14:00:44.491248+00:00",
+   "last_success": "2026-12-18T15:43:51.564027+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-18T14:00:44.491248+00:00",
+   "last_success": "2026-12-18T15:43:51.564027+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
-   "total": 17,
-   "last_success": "2026-12-18T14:00:44.491248+00:00",
+   "total": 18,
+   "last_success": "2026-12-18T15:43:51.564027+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-18T14:00:44.491248+00:00",
+   "last_success": "2026-12-18T15:43:51.564027+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-18T14:00:44.491248+00:00",
+   "last_success": "2026-12-18T15:43:51.564027+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-18T14:00:44.491248+00:00",
+   "last_success": "2026-12-18T15:43:51.564027+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Could the Squale 2001 Burgundy Edition Be Your Next Dive Watch?",
+   "link": "https://quillandpad.com/2026/12/18/could-the-squale-2001-burgundy-edition-be-your-next-dive-watch/",
+   "date": "2026-12-18T15:05:00+00:00",
+   "image": "https://quillandpad.com/wp-content/uploads/2026/12/Could-the-Squale-2001-Burgundy-Edition-Be-Your-Next-Dive-Watch.jpg",
+   "source": "Quill & Pad"
+  },
+  {
+   "title": "Worn & Wound’s Best of 2026 Readers’ Poll: Dress Watches",
+   "link": "http://wornandwound.com/worn-wounds-best-of-2026-readers-poll-dress-watches/",
+   "date": "2026-12-18T15:00:25+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/05/Naoya-Hida-2026-5.jpg",
+   "source": "Worn & Wound"
+  },
+  {
+   "title": "Affordable prestige courtesy of the Peacock Black Hole Curved Guilloché Central Tourbillon",
+   "link": "https://timeandtidewatches.com/peacock-black-hole-curved-guilloche-central-tourbillon-introducing/",
+   "date": "2026-12-18T14:30:46+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Peacock-Black-Hole-Curved-Guilloche-Central-Toubillon-Hero.jpg",
+   "source": "Time+Tide Watches"
+  },
   {
    "title": "Dear Santa 2026: Peter makes his wishlist for the year",
    "link": "https://deployant.com/dear-santa-2026-peter-chong-watch-wishlist/?utm_source=rss&utm_medium=rss&utm_campaign=dear-santa-2026-peter-chong-watch-wishlist",
@@ -79,6 +100,13 @@
    "date": "2026-12-18T13:00:05+00:00",
    "image": "https://monochrome-watches.com/app/uploads/2026/12/video-minerva-exotourbillon-watches-explained-600x237.jpg",
    "source": "Monochrome Watches"
+  },
+  {
+   "title": "Seiko 5 Sports SNXS adds two turquoise dial editions",
+   "link": "http://www.timeandwatches.com/2026/12/seiko-5-sports-snxs-turquoise-dial.html",
+   "date": "2026-12-18T12:53:47.356000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYEvRdZ0rbWTXoA4s1YkM-g6eLNDImAzqsMHMJ-5pv0VD6bz4hdffq40r0yvgbgwLSjNkGyM-k3QicSAn2rrDM97cP5jLTWSK4QMcz7aKetg32zVXeSkTXREQBNPL9dJKerr0sTUCIvfPXzagTPDYTs5SsE3gLBvfG7D6fNGxExHi4JYul1sfH-H3rVIo/s72-w640-h480-c/Seiko%205%20Sports%20SNXS%20HDB014K1_HDA001K1.jpg",
+   "source": "Time and Watches"
   },
   {
    "title": "Hands-On: The Mandetbrote Orbital — A Mad-Max-Like Watch Marvel",
@@ -238,7 +266,7 @@
    "title": "The Watch And The Wearer: Dale Hildebrand’s Rolex 3525",
    "link": "https://www.fratellowatches.com/the-watch-and-the-wearer-dale-hildebrands-rolex-3525/",
    "date": "2026-12-17T10:00:18+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Screenshot-2026-11-22-at-3.02.10-pm.jpg",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Dale-Hildebrands-Rolex-3525-cover-1.jpg",
    "source": "Fratello Watches"
   },
   {
@@ -1628,13 +1656,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "Longines gives the Conquest Chrono a lighter touch with the Ski Edition 2027",
-   "link": "https://timeandtidewatches.com/longines-conquest-chrono-ski-edition-2027-hands-on/",
-   "date": "2026-12-01T11:00:06+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/longines-conquest-chrono-ski-edition-2027-1.jpg",
-   "source": "Time+Tide Watches"
-  },
-  {
    "title": "Longines Conquest Chronograph Ski Edition 2027: Titanium and Carbon",
    "link": "https://deployant.com/longines-conquest-chrono-ski-edition-2027/?utm_source=rss&utm_medium=rss&utm_campaign=longines-conquest-chrono-ski-edition-2027",
    "date": "2026-12-01T10:00:00+00:00",
@@ -1828,13 +1849,6 @@
    "link": "http://wornandwound.com/review/review-the-longines-ultra-chron-classic-beats-fast-and-plays-it-safe/",
    "date": "2026-11-25T20:00:28+00:00",
    "image": "https://wornandwound.com/library/uploads/2026/11/LONGINES_ULTRACHRON_37_2.jpg",
-   "source": "Worn & Wound"
-  },
-  {
-   "title": "Introducing the Hanhart 417 C Panna Flyback",
-   "link": "http://wornandwound.com/introducing-the-hanhart-417-c-panna-flyback/",
-   "date": "2026-11-25T17:00:01+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/Hanhart-417-Panna-Flyback-15.jpg",
    "source": "Worn & Wound"
   },
   {
@@ -2137,13 +2151,6 @@
    "date": "2026-11-11T01:00:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/Krayon_Magnolia_Side_PinkB_LD.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "MB&F LM101 Gabriel Colliard: three miniature worlds in cloisonné enamel",
-   "link": "http://www.timeandwatches.com/2026/11/mbf-lm101-gabriel-colliard-cloisonne-enamel.html",
-   "date": "2026-11-10T13:00:04.501000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhPCnI0QKYdZ4R8I9MFhvKZ9vPBDLFp9hlk9RmC-IoqCEtkyuqeiV35eStz8FWWJTMa1SPD8z2bcFUqY5ofQx3OzqQ4l2ELRf04ahW9dScRnYHVIeyJFGS52KoNGtIRo25MPtm16Sbp9S-iKf1ArrfnXZYR6AjawKlVeJ1Eav2uCWSm8A434h0CYgbeJUs/s72-w640-h426-c/MBandF_LM101_Gabriel_Colliard_001.jpg",
-   "source": "Time and Watches"
   },
   {
    "title": "Vacheron Constantin Unveils Stainless Steel Fiftysix With Striking New Dials",
