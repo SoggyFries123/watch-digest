@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-19T08:00:40.260616+00:00",
+ "generated_at": "2026-12-19T10:00:39.625819+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-19T08:00:40.260616+00:00",
+   "last_success": "2026-12-19T10:00:39.625819+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-19T08:00:40.260616+00:00",
+   "last_success": "2026-12-19T10:00:39.625819+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T08:00:40.260616+00:00",
+   "last_success": "2026-12-19T10:00:39.625819+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T08:00:40.260616+00:00",
+   "last_success": "2026-12-19T10:00:39.625819+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T08:00:40.260616+00:00",
+   "last_success": "2026-12-19T10:00:39.625819+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 18,
-   "last_success": "2026-12-19T08:00:40.260616+00:00",
+   "last_success": "2026-12-19T10:00:39.625819+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-19T08:00:40.260616+00:00",
+   "last_success": "2026-12-19T10:00:39.625819+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-19T08:00:40.260616+00:00",
+   "last_success": "2026-12-19T10:00:39.625819+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-19T08:00:40.260616+00:00",
+   "last_success": "2026-12-19T10:00:39.625819+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "The Stolen Rolex That Wouldn’t Stay Lost",
+   "link": "https://www.fratellowatches.com/the-stolen-rolex-that-wouldnt-stay-lost/",
+   "date": "2026-12-19T10:00:00+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Stolen-Rolex-1-scaled.jpg",
+   "source": "Fratello Watches"
+  },
+  {
+   "title": "The Petrolhead Corner – The New Tridente Brings Back V8-Power to Maserati",
+   "link": "https://monochrome-watches.com/the-petrolhead-corner-maserati-tridente-concept-car-nettuno-v8-gt-enrico-galliera-ceo-2027/",
+   "date": "2026-12-19T09:35:41+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/Maserati-Tridente-Concept-Car-Nettuno-V8-Featured-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
   {
    "title": "Best in 2026: Dive Watches",
    "link": "http://www.timeandwatches.com/2026/12/best-in-2026-dive-watches.html",
@@ -1173,13 +1187,6 @@
    "source": "Monochrome Watches"
   },
   {
-   "title": "Introducing: The Horage Revolution 3 Superjust MicroReg",
-   "link": "https://www.fratellowatches.com/introducing-the-horage-revolution-3-superjust-microreg/",
-   "date": "2026-12-08T13:00:32+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Horage-Superjust-header.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Greubel Forsey Nano Foudroyante Titanium: Hands-on Review",
    "link": "https://deployant.com/greubel-forsey-nano-foudroyante-titanium-hands-on-review/?utm_source=rss&utm_medium=rss&utm_campaign=greubel-forsey-nano-foudroyante-titanium-hands-on-review",
    "date": "2026-12-08T13:00:00+00:00",
@@ -1303,13 +1310,6 @@
    "link": "https://monochrome-watches.com/introducing-chopard-mille-miglia-classic-chronograph-tour-auto-2027-specs-review-price/",
    "date": "2026-12-07T11:05:36+00:00",
    "image": "https://monochrome-watches.com/app/uploads/2026/12/Chopard-Classic-Chronograph-Tour-Auto-2027-Featured-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
-   "title": "First Look – The A. Lange & Söhne Odysseus now in Platinum",
-   "link": "https://monochrome-watches.com/2026-a-lange-sohne-odysseus-platinum-limited-edition-new-micro-adjustment-clasp-review-price/",
-   "date": "2026-12-07T09:01:32+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/2026-A-Lange-Sohne-Odysseus-Platinum-Silver-Dial-Rubber-Strap-363.025F-Limited-Review-8-600x237.jpg",
    "source": "Monochrome Watches"
   },
   {
