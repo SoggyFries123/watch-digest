@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-19T06:09:10.226622+00:00",
+ "generated_at": "2026-12-19T08:00:40.260616+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-19T06:09:10.226622+00:00",
+   "last_success": "2026-12-19T08:00:40.260616+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-19T06:09:10.226622+00:00",
+   "last_success": "2026-12-19T08:00:40.260616+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T06:09:10.226622+00:00",
+   "last_success": "2026-12-19T08:00:40.260616+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T06:09:10.226622+00:00",
+   "last_success": "2026-12-19T08:00:40.260616+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T06:09:10.226622+00:00",
+   "last_success": "2026-12-19T08:00:40.260616+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 18,
-   "last_success": "2026-12-19T06:09:10.226622+00:00",
+   "last_success": "2026-12-19T08:00:40.260616+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-19T06:09:10.226622+00:00",
+   "last_success": "2026-12-19T08:00:40.260616+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-19T06:09:10.226622+00:00",
+   "last_success": "2026-12-19T08:00:40.260616+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-19T06:09:10.226622+00:00",
+   "last_success": "2026-12-19T08:00:40.260616+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Best in 2026: Dive Watches",
+   "link": "http://www.timeandwatches.com/2026/12/best-in-2026-dive-watches.html",
+   "date": "2026-12-19T06:59:24.018000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgz9zq63RfUahDm3cVuspBlYKhEHBaKjikbpnSuIb3ei1YEozHXsjZ8APYZIlM2rAUVNs6TXE395u52B48GG4LDm0mP2WzzQ8dBeXzKRRUcU4S7FpEL-sINfDS8tg6VmOGE28vlck9mPPkXn9VvCzLF5wAw7d86opPAu3xhbnBly1jnE3XRUYfDopdE89Q/s72-w640-h426-c/Best-in-2026-Dive%20Watches.jpg",
+   "source": "Time and Watches"
+  },
   {
    "title": "Who Belongs In Swiss Watchmaking? The Influence Of Outside Professionals And The Search For Watchmakers",
    "link": "https://www.fratellowatches.com/who-belongs-in-swiss-watchmaking/",
@@ -2137,13 +2144,6 @@
    "date": "2026-11-12T03:56:52+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/petermannbedat-chrono-dial2.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "Panerai presents the Submersible Marina Militare GMT PAM01758 and Destro PAM01757",
-   "link": "http://www.timeandwatches.com/2026/11/panerai-submersible-marina-militare-destro-pam01757-gmt-pam01758.html",
-   "date": "2026-11-11T12:34:12.701000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqUF2YctdIwUkItiGG2dA6TF6px11MDH8tkmB14nn0aqeqmPgQktbu9E_vrwLacm46KXs_SXVS9VWgCFJtb1NkKMzheDKwXK5YfzKZYDXuAN3pYV2E_PRcUZ6lgaVLutGTjfSIogCzgutNttFTSx198X1p7itoqIzlKo1FVAwseY2wp1El93wEOrZ-MmM/s72-w640-h426-c/Panerai%20Submersible%20Marina%20Militare_Destro%20PAM01757_GMT%20PAM01758_001.jpg",
-   "source": "Time and Watches"
   },
   {
    "title": "Krayon Anywhere Magnolia – A New Métiers d’Art Edition",
