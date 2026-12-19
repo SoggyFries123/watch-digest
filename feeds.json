@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-19T11:57:10.493871+00:00",
+ "generated_at": "2026-12-19T12:00:40.380971+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-19T11:57:10.493871+00:00",
+   "last_success": "2026-12-19T12:00:40.380971+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-19T10:00:39.625819+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-19T12:00:40.380971+00:00",
+   "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T11:57:10.493871+00:00",
+   "last_success": "2026-12-19T12:00:40.380971+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T11:57:10.493871+00:00",
+   "last_success": "2026-12-19T12:00:40.380971+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T11:57:10.493871+00:00",
+   "last_success": "2026-12-19T12:00:40.380971+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 18,
-   "last_success": "2026-12-19T11:57:10.493871+00:00",
+   "last_success": "2026-12-19T12:00:40.380971+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-19T10:00:39.625819+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-19T12:00:40.380971+00:00",
+   "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-19T11:57:10.493871+00:00",
+   "last_success": "2026-12-19T12:00:40.380971+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-19T10:00:39.625819+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-19T12:00:40.380971+00:00",
+   "error": null
   }
  },
  "items": [
+  {
+   "title": "Chanel shows how it can do diamonds two ways",
+   "link": "https://timeandtidewatches.com/chanel-j12-bleu-diamond-monsieur-de-chanel-hands-on/",
+   "date": "2026-12-19T12:00:01+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-7.jpg",
+   "source": "Time+Tide Watches"
+  },
   {
    "title": "The Stolen Rolex That Wouldn’t Stay Lost",
    "link": "https://www.fratellowatches.com/the-stolen-rolex-that-wouldnt-stay-lost/",
@@ -1646,13 +1653,6 @@
    "link": "https://timeandtidewatches.com/furlan-marri-community-design-lab-introducing/",
    "date": "2026-12-01T14:01:01+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-furlan-marri-community-design-lab.webp",
-   "source": "Time+Tide Watches"
-  },
-  {
-   "title": "Hublot and Jeff Koons take the MP-14 Origin into wild high jewellery territory",
-   "link": "https://timeandtidewatches.com/hublot-mp-14-origin-jeff-koons-introducing/",
-   "date": "2026-12-01T14:00:12+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-hublot-mp-14-jeff-koons.webp",
    "source": "Time+Tide Watches"
   },
   {
