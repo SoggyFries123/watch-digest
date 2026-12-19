@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-19T14:00:40.582267+00:00",
+ "generated_at": "2026-12-19T16:00:39.821185+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-19T14:00:40.582267+00:00",
+   "last_success": "2026-12-19T16:00:39.821185+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-19T14:00:40.582267+00:00",
+   "last_success": "2026-12-19T16:00:39.821185+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T14:00:40.582267+00:00",
+   "last_success": "2026-12-19T16:00:39.821185+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T14:00:40.582267+00:00",
+   "last_success": "2026-12-19T16:00:39.821185+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T14:00:40.582267+00:00",
+   "last_success": "2026-12-19T16:00:39.821185+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 18,
-   "last_success": "2026-12-19T14:00:40.582267+00:00",
+   "last_success": "2026-12-19T16:00:39.821185+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-19T14:00:40.582267+00:00",
+   "last_success": "2026-12-19T16:00:39.821185+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-19T14:00:40.582267+00:00",
+   "last_success": "2026-12-19T16:00:39.821185+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-19T14:00:40.582267+00:00",
+   "last_success": "2026-12-19T16:00:39.821185+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Watches, Stories, & Gear: Diana’s Revenge Dress, Topo Designs’ Collab with Field Notes, and the Moser Exploration Lab",
+   "link": "http://wornandwound.com/watches-stories-gear-a-3-d-printed-clock-dune-inspired-shoes-and-dating-in-the-age-of-ai-copy/",
+   "date": "2026-12-19T15:00:25+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/12/dd598a01e30fbd55a3e80cf26b3b45.jpg",
+   "source": "Worn & Wound"
+  },
+  {
+   "title": "The ABCs of Time – Regulator Watches Explained: History, Design and Notable Models",
+   "link": "https://monochrome-watches.com/abcs-of-time-regulator-watches-history-origins-best-models/",
+   "date": "2026-12-19T15:00:15+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2019/12/Chronoswiss-Regulator-Manufacture-Review-7-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
   {
    "title": "Richard Mille RM 63-01 Automatic Dizzy Hands: Carbon TPT® B.4 Editions in Titanium and Red Gold",
    "link": "https://deployant.com/new-richard-mille-rm-63-01-automatic-dizzy-hands-carbon-tpt-b4/?utm_source=rss&utm_medium=rss&utm_campaign=new-richard-mille-rm-63-01-automatic-dizzy-hands-carbon-tpt-b4",
@@ -1327,13 +1341,6 @@
    "source": "Time+Tide Watches"
   },
   {
-   "title": "Introducing – The New Chopard Classic Tour Auto Chronograph 2027",
-   "link": "https://monochrome-watches.com/introducing-chopard-mille-miglia-classic-chronograph-tour-auto-2027-specs-review-price/",
-   "date": "2026-12-07T11:05:36+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/Chopard-Classic-Chronograph-Tour-Auto-2027-Featured-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "A Closer Look: A. Lange & Söhne Odysseus Platinum Limited Edition",
    "link": "https://revolutionwatch.com/a-closer-look-a-lange-sohne-odysseus-platinum-limited-edition/",
    "date": "2026-12-07T09:00:10+00:00",
@@ -1842,13 +1849,6 @@
    "link": "http://wornandwound.com/bangalore-watch-company-goes-back-to-its-roots-with-a-new-dress-watch-featuring-a-unique-locket-style-case/",
    "date": "2026-11-26T18:00:45+00:00",
    "image": "https://wornandwound.com/library/uploads/2026/11/Bangalore-Epoch-8.jpg",
-   "source": "Worn & Wound"
-  },
-  {
-   "title": "Review: the Anoma A2",
-   "link": "http://wornandwound.com/review/review-the-anoma-a2/",
-   "date": "2026-11-26T15:36:15+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/ANOMA_A2_1.jpg",
    "source": "Worn & Wound"
   },
   {
