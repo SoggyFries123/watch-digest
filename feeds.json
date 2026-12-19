@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-19T06:00:41.733439+00:00",
+ "generated_at": "2026-12-19T06:09:10.226622+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-19T06:00:41.733439+00:00",
+   "last_success": "2026-12-19T06:09:10.226622+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-19T06:00:41.733439+00:00",
+   "last_success": "2026-12-19T06:09:10.226622+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T06:00:41.733439+00:00",
+   "last_success": "2026-12-19T06:09:10.226622+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T06:00:41.733439+00:00",
+   "last_success": "2026-12-19T06:09:10.226622+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-19T06:00:41.733439+00:00",
+   "last_success": "2026-12-19T06:09:10.226622+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 18,
-   "last_success": "2026-12-19T06:00:41.733439+00:00",
+   "last_success": "2026-12-19T06:09:10.226622+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-19T06:00:41.733439+00:00",
+   "last_success": "2026-12-19T06:09:10.226622+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-19T06:00:41.733439+00:00",
+   "last_success": "2026-12-19T06:09:10.226622+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-19T06:00:41.733439+00:00",
+   "last_success": "2026-12-19T06:09:10.226622+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Who Belongs In Swiss Watchmaking? The Influence Of Outside Professionals And The Search For Watchmakers",
+   "link": "https://www.fratellowatches.com/who-belongs-in-swiss-watchmaking/",
+   "date": "2026-12-19T06:00:46+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/gemalde-kaiser-atelier-des-boites-1893.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "eBay Finds: An Affordable Vintage Hamilton, a Great Longines, and Three(!) Great Seikos",
    "link": "http://wornandwound.com/ebay-finds-an-affordable-vintage-hamilton-a-great-longines-and-three-great-seikos/",
@@ -1192,13 +1199,6 @@
    "date": "2026-12-08T10:36:43+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/LR_10_ARMINSTROM_TRIBUTE_GREY_RET-1024x683.jpg",
    "source": "A Timely Perspective"
-  },
-  {
-   "title": "The David Candaux DC55 Takes Movement To The Extreme",
-   "link": "https://www.fratellowatches.com/the-david-candaux-dc55-takes-movement-to-the-extreme/",
-   "date": "2026-12-08T10:24:50+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/L1180568-2.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "First Look – A New Bearing in Pink Gold and Green: Vacheron Constantin’s Overseas Perpetual Calendar Ultra-Thin Skeleton",
