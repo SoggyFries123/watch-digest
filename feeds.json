@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-20T14:28:42.614043+00:00",
+ "generated_at": "2026-12-20T16:00:40.312595+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-20T14:28:42.614043+00:00",
+   "last_success": "2026-12-20T16:00:40.312595+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-20T14:28:42.614043+00:00",
+   "last_success": "2026-12-20T16:00:40.312595+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-20T14:28:42.614043+00:00",
+   "last_success": "2026-12-20T16:00:40.312595+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-20T14:28:42.614043+00:00",
+   "last_success": "2026-12-20T16:00:40.312595+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-20T14:28:42.614043+00:00",
+   "last_success": "2026-12-20T16:00:40.312595+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 18,
-   "last_success": "2026-12-20T14:28:42.614043+00:00",
+   "last_success": "2026-12-20T16:00:40.312595+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-20T14:28:42.614043+00:00",
+   "last_success": "2026-12-20T16:00:40.312595+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-20T14:28:42.614043+00:00",
+   "last_success": "2026-12-20T16:00:40.312595+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-20T14:28:42.614043+00:00",
+   "last_success": "2026-12-20T16:00:40.312595+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Arken’s new Parabellum is ready for anything",
+   "link": "https://timeandtidewatches.com/arken-parabellum-micro-mondays/",
+   "date": "2026-12-20T14:30:03+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Arken-Parabellum-feature-2.jpg",
+   "source": "Time+Tide Watches"
+  },
   {
    "title": "Dear Santa 2026: A Camera Wishlist with Arca-Swiss and Rodenstock",
    "link": "https://deployant.com/dear-santa-2026-a-camera-wishlist-with-arca-swiss-and-rodenstock/?utm_source=rss&utm_medium=rss&utm_campaign=dear-santa-2026-a-camera-wishlist-with-arca-swiss-and-rodenstock",
@@ -1675,13 +1682,6 @@
    "date": "2026-12-01T18:00:02+00:00",
    "image": "https://wornandwound.com/library/uploads/2026/12/Furlan-Marri-Community-Design-Lab-4.jpg",
    "source": "Worn & Wound"
-  },
-  {
-   "title": "The new Baltic Stepgraph Pebbles are not stones to be skipped",
-   "link": "https://timeandtidewatches.com/baltic-stepgraph-pebble-in-the-shop/",
-   "date": "2026-12-01T15:00:28+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/featured-image-baltic-stepgraph-pebble.jpg",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "The Alba Spire-G V654-6030: A Mini Chronograph with a Mighty Look",
