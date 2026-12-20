@@ -1,71 +1,92 @@
 {
- "generated_at": "2026-12-20T06:00:40.574693+00:00",
+ "generated_at": "2026-12-20T08:00:40.994557+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-20T06:00:40.574693+00:00",
+   "last_success": "2026-12-20T08:00:40.994557+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-20T06:00:40.574693+00:00",
+   "last_success": "2026-12-20T08:00:40.994557+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-20T06:00:40.574693+00:00",
+   "last_success": "2026-12-20T08:00:40.994557+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-20T06:00:40.574693+00:00",
+   "last_success": "2026-12-20T08:00:40.994557+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-20T06:00:40.574693+00:00",
+   "last_success": "2026-12-20T08:00:40.994557+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 18,
-   "last_success": "2026-12-20T06:00:40.574693+00:00",
+   "last_success": "2026-12-20T08:00:40.994557+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-20T06:00:40.574693+00:00",
+   "last_success": "2026-12-20T08:00:40.994557+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-20T06:00:40.574693+00:00",
+   "last_success": "2026-12-20T08:00:40.994557+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-20T06:00:40.574693+00:00",
+   "last_success": "2026-12-20T08:00:40.994557+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "11 of the best field watches that are ready for your next adventure",
+   "link": "https://timeandtidewatches.com/best-field-watches/",
+   "date": "2026-12-20T07:00:00+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/TT-Field-watch-2026-list-feature.jpg",
+   "source": "Time+Tide Watches"
+  },
+  {
+   "title": "Franck Muller Curvex CX Master Jumper Skeleton with triple-jumping display",
+   "link": "http://www.timeandwatches.com/2026/12/franck-muller-curvex-cx-master-jumper-skeleton.html",
+   "date": "2026-12-20T06:56:53.418000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNDgJS6sUxz9wY7ScwB632Ph5Pdn5hk3nJnoqIvo0_PZkDZc1hIe7lod7qnvCvTt_V9vbefwTYeBEOWcCS7BAx-1hhAv0dBgZqp6WN7ehmK5UAJJ4597D5MSLbhBVXeJB823ALNdXJCv5QEL8kbg3B8Y5cZ7g85bRCkTHxPgFTtOXpcwuoz-ecbi1Q6-o/s72-w640-h426-c/Franck%20Muller%20Curvex%20CX%20Master%20Jumper%20Skeleton_004.jpg",
+   "source": "Time and Watches"
+  },
+  {
+   "title": "Sunday Morning Showdown: A. Lange & Söhne Datograph Perpetual Vs. Patek Philippe Perpetual Calendar 5270P",
+   "link": "https://www.fratellowatches.com/sunday-morning-showdown-a-lange-sohne-datograph-perpetual-vs-patek-philippe-perpetual-calendar-5270p/",
+   "date": "2026-12-20T06:00:31+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Patek-Philippe-5270P-27.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Watches, Stories, & Gear: Diana’s Revenge Dress, Topo Designs’ Collab with Field Notes, and the Moser Exploration Lab",
    "link": "http://wornandwound.com/watches-stories-gear-a-3-d-printed-clock-dune-inspired-shoes-and-dating-in-the-age-of-ai-copy/",
@@ -1187,13 +1208,6 @@
    "source": "Monochrome Watches"
   },
   {
-   "title": "Introducing The Ming × Jason Anderson 37.JA Series: Blue, Red, And Yellow Limited Editions",
-   "link": "https://www.fratellowatches.com/introducing-the-ming-x-jason-anderson-37-ja-series/",
-   "date": "2026-12-08T17:00:03+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/37.JA-Series_1.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Goldin enters the watch auction market with a little help from Fred Savage",
    "link": "https://timeandtidewatches.com/goldin-enters-the-watch-auction-market-news/",
    "date": "2026-12-08T15:30:11+00:00",
@@ -1670,13 +1684,6 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "Furlan Marri asked watch enthusiasts what they wanted, and this is the result",
-   "link": "https://timeandtidewatches.com/furlan-marri-community-design-lab-introducing/",
-   "date": "2026-12-01T14:01:01+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-furlan-marri-community-design-lab.webp",
-   "source": "Time+Tide Watches"
-  },
-  {
    "title": "Heuer’s Rare 1970s Chronographs",
    "link": "https://revolutionwatch.com/heuers-rare-1970s-chronographs/",
    "date": "2026-12-01T12:00:37+00:00",
@@ -2130,13 +2137,6 @@
    "date": "2026-11-13T00:02:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/Fears-Being-Fearless-Creative-Standing-Image.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "Nomos Glashütte introduces the Club Sport neomatik 34 all silver",
-   "link": "http://www.timeandwatches.com/2026/11/nomos-club-sport-neomatik-34-all-silver-758-758-sb.html",
-   "date": "2026-11-12T14:05:11.320000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixGSOD8od1SMuzzpAmVi5x6qaTVDsV8rLWCJXtU6CiBp1-WbOqRe0Cfl4cozIBMTO6IF5yzLK8WlPpuD9tcnouJlU9NsK-XGF0HRAnlLZ-zGVHQ5H26RjHxKD-78UpTyckHLc-PaBKCD5WHMYqg8_C28v229hnGondDFtvQcGqNDytVNkjyNvGUZIpEro/s72-w640-h480-c/Nomos%20Club%20Sport%20neomatik%2034%20silver_758_758_SB_007.jpg",
-   "source": "Time and Watches"
   },
   {
    "title": "Parmigiani Toric Petite Seconde Goes Platinum And Morning Blue",
