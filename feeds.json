@@ -1,77 +1,91 @@
 {
- "generated_at": "2026-12-21T10:00:55.884214+00:00",
+ "generated_at": "2026-12-21T12:00:43.502692+00:00",
  "sources": {
   "A Timely Perspective": {
-   "ok": true,
-   "fetched": 200,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-21T10:00:55.884214+00:00",
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-21T10:00:55.884214+00:00",
+   "last_success": "2026-12-21T12:00:43.502692+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-21T10:00:55.884214+00:00",
+   "last_success": "2026-12-21T12:00:43.502692+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-21T10:00:55.884214+00:00",
+   "last_success": "2026-12-21T12:00:43.502692+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-21T10:00:55.884214+00:00",
+   "last_success": "2026-12-21T12:00:43.502692+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-21T10:00:55.884214+00:00",
+   "last_success": "2026-12-21T12:00:43.502692+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-21T10:00:55.884214+00:00",
+   "last_success": "2026-12-21T12:00:43.502692+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-21T10:00:55.884214+00:00",
+   "last_success": "2026-12-21T12:00:43.502692+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-21T10:00:55.884214+00:00",
+   "last_success": "2026-12-21T12:00:43.502692+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Hands-On With The Farer Field Series III Pembroke Midnight",
+   "link": "https://www.fratellowatches.com/hands-on-farer-field-series-iii-pembroke-midnight/",
+   "date": "2026-12-21T12:00:09+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Farer-Field-Series-III-Pembroke-Midnight-9.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Introducing: The Pragma P1 Perseverance With Jade Or Sodalite Dials",
    "link": "https://www.fratellowatches.com/pragma-p1-perseverance-jade-or-sodalite-dial/",
    "date": "2026-12-21T10:00:38+00:00",
    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Pragma_P1-Perseverance_One-Off_Stone-dial-Edition_2026_Sodalite-close-up_16-9.jpg",
    "source": "Fratello Watches"
+  },
+  {
+   "title": "Rolex confirms cybersecurity incident involving personal data",
+   "link": "http://www.timeandwatches.com/2026/12/rolex-confirms-cybersecurity-incident-personal-data.html",
+   "date": "2026-12-21T09:56:06.514000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-s57dFmPbeO1y4ZCvbP0YYDwyl1e3mukJjWZ_21WB2EIWxuDPyQzQEyU94M2q77uavRwfohNa6pXS2rCUPhJ7GePB1GRrBvqTHCpjNC0H-8YaOCshn0X9znwDtzJ6AncAHf7r6zdxLUNlDvEw0nIxdAbyNFi85JrZn73tARcEXFY2cAHMos_5kEw_z9Q/s72-w640-h426-c/Rolex%20Headquarters%20Geneva_001.jpg",
+   "source": "Time and Watches"
   },
   {
    "title": "Introducing – Mido Injects Powerful 1970s Energy into the Multifort TV Chronograph",
@@ -1187,13 +1201,6 @@
    "source": "Revolution"
   },
   {
-   "title": "Vacheron Constantin Unveils The Unique Les Cabinotiers Grand Complication — Acanthus Leaves",
-   "link": "https://www.fratellowatches.com/vacheron-constantin-unveils-the-unique-les-cabinotiers-grand-complication-acanthus-leaves/",
-   "date": "2026-12-09T12:00:33+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VAC_LC_GrandComp_Acanthus_Beauty2_Crop-2.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Longines Conquest Chrono Ski Edition 2027: Lightweight construction, sporting heritage",
    "link": "http://www.timeandwatches.com/2026/12/longines-conquest-chrono-ski-edition-2027.html",
    "date": "2026-12-09T10:59:01.636000+00:00",
@@ -2137,13 +2144,6 @@
    "date": "2026-11-13T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/gaspar-tray.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "A new dark blue dial for the Alpina Heritage Alpiner Carrée Automatic",
-   "link": "http://www.timeandwatches.com/2026/11/alpina-heritage-alpiner-carree-automatic-al-530n3c6.html",
-   "date": "2026-11-13T13:03:34.214000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiG_L8PKG90gsnFgKgZpTCXBdnKX_ptqkdviDJh_e6e1lXVxA7ehaQP1Lis5nnM-HaS1vAE6yLwj6MqZmXl1CGZTw18gJWK1s9Dzn9TT616t2eyKuJ9i-tBNkrgFOXe4kqeG0PHUinENMDoWcVgonHMfEalv3dUVJo7jRt9geS4XiuNzx-9kusHaCn42rU/s72-w640-h480-c/Alpina%20Heritage%20Alpiner%20Carre%CC%81e%20Automatic%20AL-530N3C6_001.jpg",
-   "source": "Time and Watches"
   },
   {
    "title": "New Book: “Being Fearless: The First 10 Years of Rebuilding a Watch Company”",
