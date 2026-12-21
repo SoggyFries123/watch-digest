@@ -1,77 +1,98 @@
 {
- "generated_at": "2026-12-21T12:00:43.502692+00:00",
+ "generated_at": "2026-12-21T14:01:06.337912+00:00",
  "sources": {
   "A Timely Perspective": {
+   "ok": true,
+   "fetched": 200,
+   "total": 40,
+   "last_success": "2026-12-21T14:01:06.337912+00:00",
+   "error": null
+  },
+  "Deployant": {
    "ok": false,
    "fetched": 0,
    "total": 40,
-   "last_success": "2026-12-21T10:00:55.884214+00:00",
-   "error": "TimeoutError: The read operation timed out"
-  },
-  "Deployant": {
-   "ok": true,
-   "fetched": 20,
-   "total": 40,
    "last_success": "2026-12-21T12:00:43.502692+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-21T12:00:43.502692+00:00",
+   "last_success": "2026-12-21T14:01:06.337912+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-21T12:00:43.502692+00:00",
+   "last_success": "2026-12-21T14:01:06.337912+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-21T12:00:43.502692+00:00",
+   "last_success": "2026-12-21T14:01:06.337912+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-21T12:00:43.502692+00:00",
+   "last_success": "2026-12-21T14:01:06.337912+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": true,
-   "fetched": 6,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-21T12:00:43.502692+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-21T12:00:43.502692+00:00",
+   "last_success": "2026-12-21T14:01:06.337912+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": true,
-   "fetched": 30,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-21T12:00:43.502692+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  },
  "items": [
+  {
+   "title": "Patek Philippe Calatrava 5227G-015 with a rose-gilt dial and Officer-style caseback",
+   "link": "http://www.timeandwatches.com/2026/12/patek-philippe-calatrava-5227g-015-rose-gilt-opaline-dial.html",
+   "date": "2026-12-21T13:09:55.961000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijfUvwi2RLK9ogZ1heX1ecHzY48189WTF-1w1Sffg9bYGn7MrIfBqOKvnOuPBcole0Dhv8lszDJGkKjCx0cqxHeAMrERQ4OuUa8rLo6kBehCaBFThoujkl4Z3NWF924tC2LqID42zcCY7PYsBTGpCI38U1F9cRwq3MW0y5p2C_Kt7qErYm1zm1JUr_gyI/s72-w640-h480-c/Patek%20Philippe%20Calatrava%205227G_001_(c)timeandwatches.jpg",
+   "source": "Time and Watches"
+  },
+  {
+   "title": "Introducing – The Farer Aqua Compressor Series IV, Adding Character to the Brand’s Dive Watch",
+   "link": "https://monochrome-watches.com/farer-aqua-compressor-series-iv-dive-watch-endeavour-copper-leven-coral-hecla-midnight-introducing-price/",
+   "date": "2026-12-21T13:00:19+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/farer-aqua-compressor-series-iv-dive-watch-endeavour-copper-leven-coral-hecla-midnight-1-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
   {
    "title": "Hands-On With The Farer Field Series III Pembroke Midnight",
    "link": "https://www.fratellowatches.com/hands-on-farer-field-series-iii-pembroke-midnight/",
    "date": "2026-12-21T12:00:09+00:00",
    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Farer-Field-Series-III-Pembroke-Midnight-9.jpg",
    "source": "Fratello Watches"
+  },
+  {
+   "title": "Parmigiani Fleurier Celebrates Founder With L’Ondine  Minute Repeater Pocket Watch",
+   "link": "https://www.atimelyperspective.com/parmigiani-fleurier-celebrates-founder-with-londine-minute-repeater-pocket-watch/",
+   "date": "2026-12-21T11:18:56+00:00",
+   "image": "https://www.atimelyperspective.com/wp-content/uploads/Parmigaini-Fleurier-LOndine-01-682x1024.webp",
+   "source": "A Timely Perspective"
   },
   {
    "title": "Introducing: The Pragma P1 Perseverance With Jade Or Sodalite Dials",
@@ -1292,13 +1313,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "First Look – The Krayon Anyday, A Mechanical Calendar That Puts the Month in View, Now in Rose Gold",
-   "link": "https://monochrome-watches.com/first-look-krayon-anyday-rose-gold-independent-watchmaking-calendar-in-house-specs-price-review/",
-   "date": "2026-12-08T11:05:25+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/Krayon-Anyday-Rose-Gold-Featured-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "A Closer Look: How Armin Strom Turns Texture Into Art With Tribute² Palladium",
    "link": "https://www.atimelyperspective.com/a-closer-look-how-armin-strom-turns-texture-into-art-with-tribute%c2%b2-palladium/",
    "date": "2026-12-08T10:36:43+00:00",
@@ -2132,13 +2146,6 @@
    "source": "Deployant"
   },
   {
-   "title": "Zenith G.F.J. Calibre 135 Double Signed with J.N. Shapiro",
-   "link": "http://www.timeandwatches.com/2026/11/zenith-gfj-calibre-135-double-signed-jn-shapiro.html",
-   "date": "2026-11-14T11:08:54.372000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaj7B_t5gY_5k5V6UuRS5MzX0kN2K_THOsSAivHVAu2MwjsVKVuKrDp6dsoLtnaAewNX1NEErobs3fQ6KrTrQ8Wu2jJCyV76lgMsDQt6KmeivD6Oj2iak7PMA1IEuTR_gLdrxktYzrONhSqWNFgG2sFjdomWfyLEdk3MUcCX3kbM-4lUNnNKL_lq0qELg/s72-w640-h426-c/Zenith%20G.F.J.%20Calibre%20135%20Double%20Signed%20with%20J.N.Shapiro_008.jpg",
-   "source": "Time and Watches"
-  },
-  {
    "title": "Mickaël Gaspar Souscription: First Hands-On Impressions",
    "link": "https://deployant.com/mickael-gaspar-souscription-first-hands-on-impressions/?utm_source=rss&utm_medium=rss&utm_campaign=mickael-gaspar-souscription-first-hands-on-impressions",
    "date": "2026-11-13T13:30:00+00:00",
@@ -2381,13 +2388,6 @@
    "link": "https://www.atimelyperspective.com/iwc-celebrates-50-years-of-gentas-ingenieur-with-two-limited-editions/",
    "date": "2026-09-15T07:58:38+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/IW328910_Front_Small-1024x1024.jpg",
-   "source": "A Timely Perspective"
-  },
-  {
-   "title": "San Francisco 49ers’ Christian McCaffrey On Football’s Lessons",
-   "link": "https://www.atimelyperspective.com/san-francisco-49ers-christian-mccaffrey-on-footballs-lessons/",
-   "date": "2026-09-14T15:55:26+00:00",
-   "image": "https://www.atimelyperspective.com/wp-content/uploads/CMC_Crafted_16_9-3-1024x1024.jpg",
    "source": "A Timely Perspective"
   },
   {
