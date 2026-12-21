@@ -1,71 +1,99 @@
 {
- "generated_at": "2026-12-21T14:01:06.337912+00:00",
+ "generated_at": "2026-12-21T15:03:01.478653+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-21T14:01:06.337912+00:00",
+   "last_success": "2026-12-21T15:03:01.478653+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-21T12:00:43.502692+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-21T15:03:01.478653+00:00",
+   "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-21T14:01:06.337912+00:00",
+   "last_success": "2026-12-21T15:03:01.478653+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-21T14:01:06.337912+00:00",
+   "last_success": "2026-12-21T15:03:01.478653+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-21T14:01:06.337912+00:00",
+   "last_success": "2026-12-21T15:03:01.478653+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-21T14:01:06.337912+00:00",
+   "last_success": "2026-12-21T15:03:01.478653+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-21T12:00:43.502692+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-21T15:03:01.478653+00:00",
+   "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-21T14:01:06.337912+00:00",
+   "last_success": "2026-12-21T15:03:01.478653+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-21T12:00:43.502692+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-21T15:03:01.478653+00:00",
+   "error": null
   }
  },
  "items": [
+  {
+   "title": "Worn & Wound’s Best of 2026 Readers’ Poll: Best Independent or Microbrand Watch",
+   "link": "http://wornandwound.com/worn-wounds-best-of-2026-readers-poll-best-independent-or-microbrand-watch/",
+   "date": "2026-12-21T15:00:51+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/07/OTSUKA_LOTEC_NO8_16.jpg",
+   "source": "Worn & Wound"
+  },
+  {
+   "title": "Nezumi sharpens the Aviera Traveler GMT for its fourth generation",
+   "link": "https://timeandtidewatches.com/nezumi-aviera-gmt-introducing/",
+   "date": "2026-12-21T14:30:55+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/nezumi-aviera-gmt.jpg",
+   "source": "Time+Tide Watches"
+  },
+  {
+   "title": "Last Week in Watches: Blancpain Welcomes the Fire Goat, Seiko Counts Every Second",
+   "link": "https://revolutionwatch.com/last-week-in-watches-blancpain-welcomes-the-fire-goat-seiko-counts-every-second/",
+   "date": "2026-12-21T14:10:56+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/Revolution-Banner-4.png",
+   "source": "Revolution"
+  },
+  {
+   "title": "Piaget Altiplano Métiers d’Art Zodiac Collection: Fire Goat 2027",
+   "link": "https://deployant.com/piaget-altiplano-metiers-dart-zodiac-goat-edition-fire-goat-2027/?utm_source=rss&utm_medium=rss&utm_campaign=piaget-altiplano-metiers-dart-zodiac-goat-edition-fire-goat-2027",
+   "date": "2026-12-21T13:30:00+00:00",
+   "image": "https://deployant.com/wp-content/uploads/2026/12/G0A51545_1-1-for-deployant.jpeg",
+   "source": "Deployant"
+  },
   {
    "title": "Patek Philippe Calatrava 5227G-015 with a rose-gilt dial and Officer-style caseback",
    "link": "http://www.timeandwatches.com/2026/12/patek-philippe-calatrava-5227g-015-rose-gilt-opaline-dial.html",
@@ -79,6 +107,13 @@
    "date": "2026-12-21T13:00:19+00:00",
    "image": "https://monochrome-watches.com/app/uploads/2026/12/farer-aqua-compressor-series-iv-dive-watch-endeavour-copper-leven-coral-hecla-midnight-1-600x237.jpg",
    "source": "Monochrome Watches"
+  },
+  {
+   "title": "7 of the best watches under US$1,000 launched in 2026",
+   "link": "https://timeandtidewatches.com/7-of-the-best-2026-watches-under-1000-lists/",
+   "date": "2026-12-21T12:01:36+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/LOOKING-BACK_-THE-ZENITH-X-TIMETIDE-SURFER-TRILOGY-10.jpg",
+   "source": "Time+Tide Watches"
   },
   {
    "title": "Hands-On With The Farer Field Series III Pembroke Midnight",
@@ -1635,13 +1670,6 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "Tusenö gives its Shellback model a multi-timezone update with new Shellback GMT",
-   "link": "https://timeandtidewatches.com/tuseno-shellback-gmt-hands-on/",
-   "date": "2026-12-02T14:30:57+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/11/Tuseno-Shellback-GMT-feature.jpg",
-   "source": "Time+Tide Watches"
-  },
-  {
    "title": "Alain Silberstein 40th Anniversary Set: Three New Watches",
    "link": "https://deployant.com/alain-silberstein-40th-anniversary-set-three-new-watches/?utm_source=rss&utm_medium=rss&utm_campaign=alain-silberstein-40th-anniversary-set-three-new-watches",
    "date": "2026-12-02T13:30:00+00:00",
@@ -1682,13 +1710,6 @@
    "date": "2026-12-02T07:32:51+00:00",
    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/03-HSNY-Chronometry-Talks.jpg",
    "source": "Revolution"
-  },
-  {
-   "title": "Dan Henry’s 1943 Calculator Chronograph revisits the age of analogue ingenuity",
-   "link": "https://timeandtidewatches.com/dan-henry-1943-calculator-chronograph-hands-on/",
-   "date": "2026-12-02T07:00:30+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-dan-henry-1943-calculator-chronograph.jpg",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "Pantone’s Aqua Splash 2027 Color Of The Year Makes Waves In Watch World",
@@ -1887,13 +1908,6 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "Bangalore Watch Company Goes Back to Its Roots with a New Dress Watch Featuring a Unique Locket-Style Case",
-   "link": "http://wornandwound.com/bangalore-watch-company-goes-back-to-its-roots-with-a-new-dress-watch-featuring-a-unique-locket-style-case/",
-   "date": "2026-11-26T18:00:45+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/Bangalore-Epoch-8.jpg",
-   "source": "Worn & Wound"
-  },
-  {
    "title": "Alain Silberstein (1950 -2026): A Eulogy",
    "link": "https://deployant.com/alain-silberstein-1950-2026-a-eulogy/?utm_source=rss&utm_medium=rss&utm_campaign=alain-silberstein-1950-2026-a-eulogy",
    "date": "2026-11-26T13:30:00+00:00",
@@ -2048,13 +2062,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "How A. Lange & Söhne Became a Chronograph Powerhouse | Anthony de Haas & Wei Koh",
-   "link": "https://revolutionwatch.com/how-a-lange-sohne-became-a-chronograph-powerhouse-anthony-de-haas-wei-koh/",
-   "date": "2026-11-20T10:14:06+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/Youtube-Thumbnail-Official-28-1.png",
-   "source": "Revolution"
-  },
-  {
    "title": "Hermès Slim d’Hermès Sous le charme d’Orphée: A Métiers d’Art Creation",
    "link": "https://deployant.com/hermes-slim-dhermes-sous-le-charme-dorphee-a-metiers-dart-creation/?utm_source=rss&utm_medium=rss&utm_campaign=hermes-slim-dhermes-sous-le-charme-dorphee-a-metiers-dart-creation",
    "date": "2026-11-19T13:30:00+00:00",
@@ -2150,13 +2157,6 @@
    "link": "https://deployant.com/mickael-gaspar-souscription-first-hands-on-impressions/?utm_source=rss&utm_medium=rss&utm_campaign=mickael-gaspar-souscription-first-hands-on-impressions",
    "date": "2026-11-13T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/gaspar-tray.jpg",
-   "source": "Deployant"
-  },
-  {
-   "title": "New Book: “Being Fearless: The First 10 Years of Rebuilding a Watch Company”",
-   "link": "https://deployant.com/being-fearless-rebuilding-fears/?utm_source=rss&utm_medium=rss&utm_campaign=being-fearless-rebuilding-fears",
-   "date": "2026-11-13T00:02:00+00:00",
-   "image": "https://deployant.com/wp-content/uploads/2026/11/Fears-Being-Fearless-Creative-Standing-Image.jpg",
    "source": "Deployant"
   },
   {
