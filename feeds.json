@@ -1,71 +1,99 @@
 {
- "generated_at": "2026-12-22T14:00:44.368744+00:00",
+ "generated_at": "2026-12-22T16:00:44.742791+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-22T14:00:44.368744+00:00",
+   "last_success": "2026-12-22T16:00:44.742791+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-22T14:00:44.368744+00:00",
+   "last_success": "2026-12-22T16:00:44.742791+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-22T14:00:44.368744+00:00",
+   "last_success": "2026-12-22T16:00:44.742791+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-22T14:00:44.368744+00:00",
+   "last_success": "2026-12-22T16:00:44.742791+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-22T14:00:44.368744+00:00",
+   "last_success": "2026-12-22T16:00:44.742791+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-22T14:00:44.368744+00:00",
+   "last_success": "2026-12-22T16:00:44.742791+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-22T14:00:44.368744+00:00",
+   "last_success": "2026-12-22T16:00:44.742791+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-22T14:00:44.368744+00:00",
+   "last_success": "2026-12-22T16:00:44.742791+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-22T14:00:44.368744+00:00",
+   "last_success": "2026-12-22T16:00:44.742791+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "My Year in Watches: Heralding in the Heritage Models for Both Modern and Vintage Collectors",
+   "link": "http://wornandwound.com/my-year-in-watches-heralding-in-the-heritage-models-for-both-modern-and-vintage-collectors/",
+   "date": "2026-12-22T15:00:16+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/03/WOLBROOK_JETFLYER_15.jpg",
+   "source": "Worn & Wound"
+  },
+  {
+   "title": "The 3 watches Tom wore most in 2026 are…",
+   "link": "https://timeandtidewatches.com/toms-most-worn-watches-2026/",
+   "date": "2026-12-22T14:30:53+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-toms-top-wears-2026.webp",
+   "source": "Time+Tide Watches"
+  },
+  {
+   "title": "Photo Report: Watch Spotting At The Recent Fratello × Omega Event",
+   "link": "https://www.fratellowatches.com/photo-report-recent-fratello-x-omega-event/",
+   "date": "2026-12-22T14:00:47+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/OMEGA-×-Fratello-Off-catalog-62.jpg",
+   "source": "Fratello Watches"
+  },
+  {
+   "title": "Introducing – The Haute-Rive Honoris Monaco with 1,000 Hours of Power, in Burgundy Enamel",
+   "link": "https://monochrome-watches.com/the-haute-rive-honoris-monaco-with-1000-hours-of-power-in-burgundy-enamel/",
+   "date": "2026-12-22T14:00:46+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/Haute-Rive-Honoris-Monaco-1000-hour-power-reserve-watch-1-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
   {
    "title": "Review: DOXA SUB 300 Ti5 Red Coral",
    "link": "http://www.timeandwatches.com/2026/12/doxa-sub-300-ti5-review.html",
@@ -1257,13 +1285,6 @@
    "source": "Monochrome Watches"
   },
   {
-   "title": "The Vacheron Constantin Overseas Perpetual Calendar Ultra-Thin Skeleton Goes Pink Gold And Green",
-   "link": "https://www.fratellowatches.com/pink-gold-and-green-vacheron-constantin-overseas-perpetual-calendar-ultra-thin-skeleton/",
-   "date": "2026-12-10T08:00:13+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Cover.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Introducing the Arken Parabellum",
    "link": "http://wornandwound.com/introducing-the-arken-parabellum/",
    "date": "2026-12-09T19:00:22+00:00",
@@ -1338,13 +1359,6 @@
    "link": "https://monochrome-watches.com/introducing-breguet-classique-7155-chinese-new-year-2027-year-of-the-goat-limited-edition-specs-price/",
    "date": "2026-12-09T09:00:53+00:00",
    "image": "https://monochrome-watches.com/app/uploads/2026/12/Breguet-Classique-7155-Chinese-New-Year-Year-of-the-Goat-Featured-1-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
-   "title": "First Look – Seiko Expands the Presage Japanese Garden Series with Two New Dress Watches",
-   "link": "https://monochrome-watches.com/first-look-review-seiko-presage-japanese-garden-hcb012j1-hcb013j1-calibre-4r35-zen-garden-ivory-black-specs-price/",
-   "date": "2026-12-09T03:05:51+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/Presage-Japanese-Garden-HBC012-HBC013-1-600x237.jpg",
    "source": "Monochrome Watches"
   },
   {
@@ -1677,13 +1691,6 @@
    "source": "Time+Tide Watches"
   },
   {
-   "title": "A Stony Centennial: Nivada Grenchen Adds More Dials To The Celebration",
-   "link": "https://timeandtidewatches.com/nivada-grenchen-100-years-stone-dials-introducing/",
-   "date": "2026-12-03T15:00:08+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-nivada-grenchen-super-antarctic-chronomaster-100-years.webp",
-   "source": "Time+Tide Watches"
-  },
-  {
    "title": "Tendence K9 Tourbillion Lake Lugano Blue: Price and Details",
    "link": "https://deployant.com/tendence-k9-tourbillion-lake-lugano-blue-price-and-details/?utm_source=rss&utm_medium=rss&utm_campaign=tendence-k9-tourbillion-lake-lugano-blue-price-and-details",
    "date": "2026-12-03T13:30:00+00:00",
@@ -1891,13 +1898,6 @@
    "link": "http://wornandwound.com/review/hands-on-the-ace-x-elka-n-series-essence-36/",
    "date": "2026-11-27T20:00:02+00:00",
    "image": "https://wornandwound.com/library/uploads/2026/11/ELKAXACEJEWELERS_03_WR.jpg",
-   "source": "Worn & Wound"
-  },
-  {
-   "title": "Watch Spotting in 10 of This Year’s Top Films",
-   "link": "http://wornandwound.com/watch-spotting-in-10-of-this-years-top-films/",
-   "date": "2026-11-27T15:00:13+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/watches-in-film-banner.jpg",
    "source": "Worn & Wound"
   },
   {
