@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-22T18:00:43.226924+00:00",
+ "generated_at": "2026-12-22T19:15:19.516811+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-22T18:00:43.226924+00:00",
+   "last_success": "2026-12-22T19:15:19.516811+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-22T18:00:43.226924+00:00",
+   "last_success": "2026-12-22T19:15:19.516811+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-22T18:00:43.226924+00:00",
+   "last_success": "2026-12-22T19:15:19.516811+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-22T18:00:43.226924+00:00",
+   "last_success": "2026-12-22T19:15:19.516811+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-22T18:00:43.226924+00:00",
+   "last_success": "2026-12-22T19:15:19.516811+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-22T18:00:43.226924+00:00",
+   "last_success": "2026-12-22T19:15:19.516811+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-22T18:00:43.226924+00:00",
+   "last_success": "2026-12-22T19:15:19.516811+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-22T18:00:43.226924+00:00",
+   "last_success": "2026-12-22T19:15:19.516811+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-22T18:00:43.226924+00:00",
+   "last_success": "2026-12-22T19:15:19.516811+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Review: the Santurce Pitirre True GMT Automatic",
+   "link": "http://wornandwound.com/review/review-the-santurce-pitirre-true-gmt-automatic/",
+   "date": "2026-12-22T19:00:39+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/12/2026_11_Santurce_Pitirre_GMT_002_WR.jpg",
+   "source": "Worn & Wound"
+  },
   {
    "title": "First Look – ArtyA Drops Tiny Purity Pieces in 200-Million-Year-Old Fossilised Cases",
    "link": "https://monochrome-watches.com/artya-drops-tiny-purity-pieces-in-200-million-year-old-fossilised-wood-fossilised-coral-cases-review-price/",
@@ -1892,13 +1899,6 @@
    "date": "2026-11-28T06:25:46.041000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftA9Om46KU1JcV0OO53nkp3DHWL5bCEyZLVhfdSLi90Hn7Vnc5T38JWc686fW6XTvP3Nxh0FH19zGUrIn-2bLMBNBpZHKmZpYLdUy1iLkpt9mr_GrRGDLaNbJ_fI4AJGnf_LIORx8Hn39sXTOJw0CfQbWF1P6qBBhQ0kBYJlUUxxrK7UTBJ8BqgE8hCs/s72-w640-h480-c/Seiko%20Prospex%201965%20Heritage%20Automatic%20Diver%E2%80%99%20Lake%20Hallstatt%20HBC010J1_002.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "Hands On: the Ace x Elka N-Series Essence 36",
-   "link": "http://wornandwound.com/review/hands-on-the-ace-x-elka-n-series-essence-36/",
-   "date": "2026-11-27T20:00:02+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/ELKAXACEJEWELERS_03_WR.jpg",
-   "source": "Worn & Wound"
   },
   {
    "title": "Swatch Mission to Earthphase Silver Snowflake: Price and Details",
