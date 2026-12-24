@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-24T18:00:42.581078+00:00",
+ "generated_at": "2026-12-24T19:57:33.025618+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-24T18:00:42.581078+00:00",
+   "last_success": "2026-12-24T19:57:33.025618+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-24T18:00:42.581078+00:00",
+   "last_success": "2026-12-24T19:57:33.025618+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-24T18:00:42.581078+00:00",
+   "last_success": "2026-12-24T19:57:33.025618+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-24T18:00:42.581078+00:00",
+   "last_success": "2026-12-24T19:57:33.025618+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-24T18:00:42.581078+00:00",
+   "last_success": "2026-12-24T19:57:33.025618+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-24T18:00:42.581078+00:00",
+   "last_success": "2026-12-24T19:57:33.025618+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-24T18:00:42.581078+00:00",
+   "last_success": "2026-12-24T19:57:33.025618+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-24T18:00:42.581078+00:00",
+   "last_success": "2026-12-24T19:57:33.025618+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-24T18:00:42.581078+00:00",
+   "last_success": "2026-12-24T19:57:33.025618+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "The Night Before Christmas",
+   "link": "https://www.atimelyperspective.com/the-night-before-christmas/",
+   "date": "2026-12-24T19:00:00+00:00",
+   "image": "https://www.atimelyperspective.com/wp-content/uploads/image-hand-painted-by-R.-Naas-768x1024-1.jpg",
+   "source": "A Timely Perspective"
+  },
   {
    "title": "Recap – The Best Chronograph Watches of 2026",
    "link": "https://monochrome-watches.com/recap-the-best-chronograph-watches-of-2026-omega-rexhep-rexhepi-tag-heuer-parmigiani-fleurier-tudor-a-lange-sohne-petermann-bedat/",
@@ -2381,13 +2388,6 @@
    "link": "https://www.atimelyperspective.com/mbf-and-caran-dache-go-ape-with-the-new-gorillasharpener-price/",
    "date": "2026-09-24T12:02:39+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/MBandF_GorillaSharpener_Lifestyle_2_Lres-819x1024.jpg",
-   "source": "A Timely Perspective"
-  },
-  {
-   "title": "Inside Chopard’s 50th Anniversary Happy Diamonds Celebration",
-   "link": "https://www.atimelyperspective.com/inside-chopards-50th-anniversary-happy-diamonds-celebration/",
-   "date": "2026-09-21T16:39:42+00:00",
-   "image": "https://www.atimelyperspective.com/wp-content/uploads/Bella-Hadid-and-Caroline-Scheufele-wearing-Chopard-2-683x1024.jpeg",
    "source": "A Timely Perspective"
   },
   {
