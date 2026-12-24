@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-24T12:01:02.690843+00:00",
+ "generated_at": "2026-12-24T13:45:19.446150+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-24T12:01:02.690843+00:00",
+   "last_success": "2026-12-24T13:45:19.446150+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-24T10:00:40.141465+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-24T13:45:19.446150+00:00",
+   "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-24T12:01:02.690843+00:00",
+   "last_success": "2026-12-24T13:45:19.446150+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-24T12:01:02.690843+00:00",
+   "last_success": "2026-12-24T13:45:19.446150+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-24T12:01:02.690843+00:00",
+   "last_success": "2026-12-24T13:45:19.446150+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-24T12:01:02.690843+00:00",
+   "last_success": "2026-12-24T13:45:19.446150+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-24T10:00:40.141465+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-24T13:45:19.446150+00:00",
+   "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-24T12:01:02.690843+00:00",
+   "last_success": "2026-12-24T13:45:19.446150+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-24T10:00:40.141465+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-24T13:45:19.446150+00:00",
+   "error": null
   }
  },
  "items": [
+  {
+   "title": "Arnold & Son Perpetual Moon Year of the Goat: 2027",
+   "link": "https://deployant.com/arnold-son-perpetual-moon-year-of-the-goat-2027/?utm_source=rss&utm_medium=rss&utm_campaign=arnold-son-perpetual-moon-year-of-the-goat-2027",
+   "date": "2026-12-24T13:30:00+00:00",
+   "image": "https://deployant.com/wp-content/uploads/2026/12/AS-PM-41.5-RG-Year-of-the-Goat_3-4-for-deployant.jpeg",
+   "source": "Deployant"
+  },
+  {
+   "title": "Seiko unveils the King Seiko VANAC “Cosmic Tokyo” with a glittering black dial",
+   "link": "http://www.timeandwatches.com/2026/12/king-seiko-vanac-cosmic-tokyo-hkf005j1.html",
+   "date": "2026-12-24T12:34:51.810000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4LO8EraIYliSytCaBh8DJDjzxivRpkWuM5xMs2PDlwpHkUKBoQDEyeSuQRipvf3ZS7CGHXapfeDhYDGHPZcTSfvP4qPYrjkc7ZzvQsSWfyY2r7ZvhUy7HdvibGP8cgkN5ZqGGxsxQqlteGq9SYPkpDJjCHZ_JCtNyHCH5gN0E6JjY3bALErndLlmow8I/s72-w640-h426-c/King%20Seiko%20VANAC%20%20Cosmic%20Tokyo%20HKF005J1_001.jpg",
+   "source": "Time and Watches"
+  },
   {
    "title": "Dennison And Worn & Wound Team Up For The Experimental Series",
    "link": "https://www.fratellowatches.com/dennison-and-worn-wound-team-up-for-the-experimental-series/",
@@ -214,7 +228,7 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "The 3 watches Tom wore most in 2026 are…",
+   "title": "I gave my Rolex Daytona a break – these are the 3 watches I wore most in 2026",
    "link": "https://timeandtidewatches.com/toms-most-worn-watches-2026/",
    "date": "2026-12-22T14:30:53+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-toms-top-wears-2026.webp",
@@ -2139,13 +2153,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "Citizen Series 8 GMT 5th Anniversary Limited Edition with Damascus steel and forged carbon",
-   "link": "http://www.timeandwatches.com/2026/11/citizen-series-8-gmt-5th-anniversary-limited-edition-nb6092-01e.html",
-   "date": "2026-11-17T12:18:46.296000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnISGbMUdRXH_9Y2_Ctl6s86wJ8vVlWRObaw5q4lxSGUNdUilm7LGGway-8ZTuyN0f52kuVmatKYbzgedrmzqDsan7wSEY91JQMJM44ShCQsObrlYTeWtTJbJVaJK9STMORU36TTR_-piSg-N0K07INclWxgHmRJFX9S-XcP0sdvczbCrqR8qQfUBZB9U/s72-w640-h480-c/Citizen%20Series%208%20GMT%205th%20Anniversary%20Limited%20Edition_002.jpg",
-   "source": "Time and Watches"
-  },
-  {
    "title": "Orient Star Skeleton 75th Anniversary: Hands-on Review",
    "link": "https://deployant.com/orient-star-skeleton-75th-anniversary-review/?utm_source=rss&utm_medium=rss&utm_campaign=orient-star-skeleton-75th-anniversary-review",
    "date": "2026-11-17T07:30:00+00:00",
@@ -2157,13 +2164,6 @@
    "link": "https://deployant.com/urwerk-ur-101-green-mamba/?utm_source=rss&utm_medium=rss&utm_campaign=urwerk-ur-101-green-mamba",
    "date": "2026-11-16T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/2026_10_21-urwerk-green-mamba6232.jpg",
-   "source": "Deployant"
-  },
-  {
-   "title": "Independence day: Six watches to kickstart your independent watchmaking collection",
-   "link": "https://deployant.com/independence-day-six-watches-to-kickstart-your-independent-watchmaking-collection/?utm_source=rss&utm_medium=rss&utm_campaign=independence-day-six-watches-to-kickstart-your-independent-watchmaking-collection",
-   "date": "2026-11-15T13:30:00+00:00",
-   "image": "https://deployant.com/wp-content/uploads/2023/07/ressence-type8-side.jpg",
    "source": "Deployant"
   },
   {
