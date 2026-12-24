@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-24T10:00:40.141465+00:00",
+ "generated_at": "2026-12-24T12:01:02.690843+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-24T10:00:40.141465+00:00",
+   "last_success": "2026-12-24T12:01:02.690843+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": true,
-   "fetched": 20,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-24T10:00:40.141465+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-24T10:00:40.141465+00:00",
+   "last_success": "2026-12-24T12:01:02.690843+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-24T10:00:40.141465+00:00",
+   "last_success": "2026-12-24T12:01:02.690843+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-24T10:00:40.141465+00:00",
+   "last_success": "2026-12-24T12:01:02.690843+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-24T10:00:40.141465+00:00",
+   "last_success": "2026-12-24T12:01:02.690843+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": true,
-   "fetched": 6,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-24T10:00:40.141465+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-24T10:00:40.141465+00:00",
+   "last_success": "2026-12-24T12:01:02.690843+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": true,
-   "fetched": 30,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-24T10:00:40.141465+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  },
  "items": [
+  {
+   "title": "Dennison And Worn & Wound Team Up For The Experimental Series",
+   "link": "https://www.fratellowatches.com/dennison-and-worn-wound-team-up-for-the-experimental-series/",
+   "date": "2026-12-24T12:00:34+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/DENNISON_X_WW__TRIO_1.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Barrington Watch Winders: A Quiet Way To Keep Your Automatic Watches Running",
    "link": "https://www.fratellowatches.com/barrington-watch-winders-a-quiet-way-to-keep-your-automatic-watches-running/",
@@ -1178,13 +1185,6 @@
    "date": "2026-12-12T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2025/12/dearsanta-1.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "In Conversation With Van Cleef & Arpels’ Rainer Bernard: The Art Of Hiding Complexity",
-   "link": "https://www.fratellowatches.com/interview-van-cleef-arpels-rainer-bernard/",
-   "date": "2026-12-12T10:00:48+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/VCA-cover.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "The Petrolhead Corner – Aston Martin And Fernando Alonso Take To… the Dakar?!?",
