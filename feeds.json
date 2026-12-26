@@ -1,71 +1,106 @@
 {
- "generated_at": "2026-12-26T14:00:40.590817+00:00",
+ "generated_at": "2026-12-26T16:00:42.026304+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-26T14:00:40.590817+00:00",
+   "last_success": "2026-12-26T16:00:42.026304+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-26T14:00:40.590817+00:00",
+   "last_success": "2026-12-26T16:00:42.026304+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-26T14:00:40.590817+00:00",
+   "last_success": "2026-12-26T16:00:42.026304+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-26T14:00:40.590817+00:00",
+   "last_success": "2026-12-26T16:00:42.026304+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-26T14:00:40.590817+00:00",
+   "last_success": "2026-12-26T16:00:42.026304+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-26T14:00:40.590817+00:00",
+   "last_success": "2026-12-26T16:00:42.026304+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-26T14:00:40.590817+00:00",
+   "last_success": "2026-12-26T16:00:42.026304+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-26T14:00:40.590817+00:00",
+   "last_success": "2026-12-26T16:00:42.026304+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-26T14:00:40.590817+00:00",
+   "last_success": "2026-12-26T16:00:42.026304+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Our Horological Wishes for 2027, Part 2",
+   "link": "https://revolutionwatch.com/our-horological-wishes-for-2027-part-2/",
+   "date": "2026-12-26T15:59:12+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/23-Horological-Wishes-2027.jpg",
+   "source": "Revolution"
+  },
+  {
+   "title": "Our Horological Wishes for 2027, Part 1",
+   "link": "https://revolutionwatch.com/our-horological-wishes-for-2027-part-1/",
+   "date": "2026-12-26T15:00:55+00:00",
+   "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/23-Horological-Wishes-2027.jpg",
+   "source": "Revolution"
+  },
+  {
+   "title": "Watches, Stories, & Gear: Timex’s AI Snafu, Dunesday Numbers, and One Wearable to Rule Them All",
+   "link": "http://wornandwound.com/watches-stories-gear-timexs-ai-snafu-dunesday-numbers-and-one-wearable-to-rule-them-all/",
+   "date": "2026-12-26T15:00:25+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/12/LOTR-wearable-banner.jpg",
+   "source": "Worn & Wound"
+  },
+  {
+   "title": "Recap – The Stories from the ABCs of Time Series in 2026 That You Don’t Want to Miss",
+   "link": "https://monochrome-watches.com/the-stories-from-the-abcs-of-time-series-in-2026-that-you-dont-want-to-miss/",
+   "date": "2026-12-26T15:00:19+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/03/ABCs-of-Time-Why-Are-Some-Watch-Cases-Filled-with-Oil-600x237.jpeg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "New releases from Seiko, Pragma, Laurent Ferrier and more",
+   "link": "https://timeandtidewatches.com/seiko-pragma-laurent-ferrier-last-week-in-watches/",
+   "date": "2026-12-26T14:30:35+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/laurent-ferrrier-web.jpg",
+   "source": "Time+Tide Watches"
+  },
   {
    "title": "New: Blancpain Villeret Traditional Chinese Calendar 2027, Year of the Fire Goat",
    "link": "https://deployant.com/blancpain-villeret-traditional-chinese-calendar-2027-fire-goat/?utm_source=rss&utm_medium=rss&utm_campaign=blancpain-villeret-traditional-chinese-calendar-2027-fire-goat",
@@ -1355,13 +1390,6 @@
    "source": "Deployant"
   },
   {
-   "title": "Introducing – ‘Tis the Season to Be Jolly with the New Konstantin Chaykin Santa 2027 Wristmon",
-   "link": "https://monochrome-watches.com/introducing-konstantin-chaykin-santa-2027-wristmon-limited-edition-christmas-independent-watchmaking-specs/",
-   "date": "2026-12-11T13:00:06+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/Konstantin-Chaykin-Santa-2027-Wristmon-Collection-Featured-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "Richard Mille RM 63-01 Automatic Dizzy Hands: A different take on time display",
    "link": "http://www.timeandwatches.com/2026/12/richard-mille-rm-63-01-automatic-dizzy-hands.html",
    "date": "2026-12-11T12:07:12.904000+00:00",
@@ -1621,13 +1649,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "A look inside Armin Strom, a truly integrated watchmaker",
-   "link": "https://timeandtidewatches.com/armin-strom-manufacture-tour-video/",
-   "date": "2026-12-07T12:00:53+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/armin-strom-maunfacture-1.jpg",
-   "source": "Time+Tide Watches"
-  },
-  {
    "title": "A Closer Look: A. Lange & Söhne Odysseus Platinum Limited Edition",
    "link": "https://revolutionwatch.com/a-closer-look-a-lange-sohne-odysseus-platinum-limited-edition/",
    "date": "2026-12-07T09:00:10+00:00",
@@ -1866,13 +1887,6 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "The Alba Spire-G V654-6030: A Mini Chronograph with a Mighty Look",
-   "link": "http://wornandwound.com/the-alba-spire-g-v654-6030-a-mini-chronograph-with-a-mighty-look/",
-   "date": "2026-12-01T15:00:04+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/11/ALba-Spire-1.jpg",
-   "source": "Worn & Wound"
-  },
-  {
    "title": "Heuer’s Rare 1970s Chronographs",
    "link": "https://revolutionwatch.com/heuers-rare-1970s-chronographs/",
    "date": "2026-12-01T12:00:37+00:00",
@@ -2034,25 +2048,11 @@
    "source": "Deployant"
   },
   {
-   "title": "Baume & Mercier, Festive Style",
-   "link": "https://revolutionwatch.com/baume-mercier-festive-style/",
-   "date": "2026-11-25T13:01:24+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/10/13-Baume-and-Merceir-2026-Oct.jpg",
-   "source": "Revolution"
-  },
-  {
    "title": "Blancpain advances chronometry with the new sapphire-cased Villeret Carrousel Incliné",
    "link": "http://www.timeandwatches.com/2026/11/blancpain-villeret-carrousel-incline.html",
    "date": "2026-11-25T12:26:39.950000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtMWSqyQ2LdnkbPVEJXWhdcG0B_JdfPuF-2OK-TFtynj62iztdGOiDCk_wukzTbngLbONF5YjI7vDHOBsXy_bEJvIO7xu9o8jUfrs3W6zCdtgcpv3I1Km0JiU9I910cqRdz7QcYdGvaobGrvhCwEXkM16lNPMANthp69_adrb4Oaj_xMU-E9vm8qZhVwY/s72-w640-h426-c/Blancpain%20Villeret%20Carrousel%20Incline_001.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "A Closer Look: Krayon Anywhere Magnolia",
-   "link": "https://revolutionwatch.com/krayon-anywhere-magnolia/",
-   "date": "2026-11-25T10:01:43+00:00",
-   "image": "https://revolutionwatch.com/wp-content/uploads/2026/11/01-Krayon-Anywhere-Magnolia.jpg",
-   "source": "Revolution"
   },
   {
    "title": "Armin Strom Turns To Meteorite For Its Dual Time GMT Resonance",
