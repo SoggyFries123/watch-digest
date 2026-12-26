@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-26T05:46:22.771937+00:00",
+ "generated_at": "2026-12-26T06:00:48.801552+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-26T05:46:22.771937+00:00",
+   "last_success": "2026-12-26T06:00:48.801552+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": true,
-   "fetched": 20,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-26T05:46:22.771937+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-26T05:46:22.771937+00:00",
+   "last_success": "2026-12-26T06:00:48.801552+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-26T05:46:22.771937+00:00",
+   "last_success": "2026-12-26T06:00:48.801552+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-26T05:46:22.771937+00:00",
+   "last_success": "2026-12-26T06:00:48.801552+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-26T05:46:22.771937+00:00",
+   "last_success": "2026-12-26T06:00:48.801552+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": true,
-   "fetched": 6,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-26T05:46:22.771937+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-26T05:46:22.771937+00:00",
+   "last_success": "2026-12-26T06:00:48.801552+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": true,
-   "fetched": 30,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-26T05:46:22.771937+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  },
  "items": [
+  {
+   "title": "The Watch And The Wearer: The GI’s Cigarette-Ration Patek",
+   "link": "https://www.fratellowatches.com/the-watch-and-the-wearer-the-gis-cigarette-ration-patek/",
+   "date": "2026-12-26T06:00:26+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/11/Screenshot-2026-11-22-at-12.57.38-pm.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Worn & Wound’s Best of 2026 Readers’ Poll: Best Debut Watch From a New Brand",
    "link": "http://wornandwound.com/worn-wounds-best-of-2026-readers-poll-best-debut-watch-from-a-new-brand/",
@@ -1192,13 +1199,6 @@
    "date": "2026-12-14T07:00:07+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-baltic-wins-2026-2.jpg",
    "source": "Time+Tide Watches"
-  },
-  {
-   "title": "The Escapement: A Weekend In Las Vegas For Watch Lovers",
-   "link": "https://www.fratellowatches.com/the-escapement-a-weekend-in-las-vegas-for-watch-lovers/",
-   "date": "2026-12-14T06:00:48+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/1T-MobileArenaMainStageTheEscapement.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "Angelier Brings Breguet Numerals to Its Automatic BRG collection",
