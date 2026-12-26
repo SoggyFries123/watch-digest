@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-26T12:55:20.670493+00:00",
+ "generated_at": "2026-12-26T14:00:40.590817+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-26T12:55:20.670493+00:00",
+   "last_success": "2026-12-26T14:00:40.590817+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-26T12:55:20.670493+00:00",
+   "last_success": "2026-12-26T14:00:40.590817+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-26T12:55:20.670493+00:00",
+   "last_success": "2026-12-26T14:00:40.590817+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-26T12:55:20.670493+00:00",
+   "last_success": "2026-12-26T14:00:40.590817+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-26T12:55:20.670493+00:00",
+   "last_success": "2026-12-26T14:00:40.590817+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-26T12:55:20.670493+00:00",
+   "last_success": "2026-12-26T14:00:40.590817+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-26T12:55:20.670493+00:00",
+   "last_success": "2026-12-26T14:00:40.590817+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-26T12:55:20.670493+00:00",
+   "last_success": "2026-12-26T14:00:40.590817+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-26T12:55:20.670493+00:00",
+   "last_success": "2026-12-26T14:00:40.590817+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "New: Blancpain Villeret Traditional Chinese Calendar 2027, Year of the Fire Goat",
+   "link": "https://deployant.com/blancpain-villeret-traditional-chinese-calendar-2027-fire-goat/?utm_source=rss&utm_medium=rss&utm_campaign=blancpain-villeret-traditional-chinese-calendar-2027-fire-goat",
+   "date": "2026-12-26T13:30:00+00:00",
+   "image": "https://deployant.com/wp-content/uploads/2026/12/blancpain-villeret-traditional-chinese-calendar-2027-fire-goat-hero-front-deployant.jpg",
+   "source": "Deployant"
+  },
   {
    "title": "Scratching The Design Itch — The New Paulin × OT: The Podcast Scratch Modul",
    "link": "https://www.fratellowatches.com/scratching-the-design-itch-the-new-paulin-x-ot-the-podcast-scratch-modul/",
@@ -2165,13 +2172,6 @@
    "date": "2026-11-18T13:00:06.610000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpQXqjvyGvfxGCkdq244rMGM3r8v-0cQWWgSkLPEMrx73Z4u4vEk-TkwdZyeL-jqhP8qxCawA_6L7M6hZx4WN10pcVwIx3OpZt9xl0ygB98XfbSVmhHLMYCGKaqzNaEACfWTibxYmZDAjcOHmM5rTPPbxZH4OEoIYZtHFjVZuYyBxsqii2CH9AuEMd3vE/s72-w640-h426-c/Omega%20Seamaster%20Diver%20300M%2043.5%20mm%20ceramic%20210.62.44.20.13.001_001.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "Orient Star Skeleton 75th Anniversary: Hands-on Review",
-   "link": "https://deployant.com/orient-star-skeleton-75th-anniversary-review/?utm_source=rss&utm_medium=rss&utm_campaign=orient-star-skeleton-75th-anniversary-review",
-   "date": "2026-11-17T07:30:00+00:00",
-   "image": "https://deployant.com/wp-content/uploads/2026/11/OrientStar-skeleton-mirror.jpg",
-   "source": "Deployant"
   },
   {
    "title": "Parmigiani Toric Petite Seconde Goes Platinum And Morning Blue",
