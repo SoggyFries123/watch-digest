@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-27T06:00:44.308870+00:00",
+ "generated_at": "2026-12-27T08:00:56.707692+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-27T06:00:44.308870+00:00",
+   "last_success": "2026-12-27T08:00:56.707692+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": true,
-   "fetched": 20,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-27T06:00:44.308870+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-27T06:00:44.308870+00:00",
+   "last_success": "2026-12-27T08:00:56.707692+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-27T06:00:44.308870+00:00",
+   "last_success": "2026-12-27T08:00:56.707692+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-27T06:00:44.308870+00:00",
+   "last_success": "2026-12-27T08:00:56.707692+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-27T06:00:44.308870+00:00",
+   "last_success": "2026-12-27T08:00:56.707692+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": true,
-   "fetched": 6,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-27T06:00:44.308870+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-27T06:00:44.308870+00:00",
+   "last_success": "2026-12-27T08:00:56.707692+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": true,
-   "fetched": 30,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-27T06:00:44.308870+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  },
  "items": [
+  {
+   "title": "Greubel Forsey announces a titanium version of the Nano Foudroyante",
+   "link": "http://www.timeandwatches.com/2026/12/greubel-forsey-nano-foudroyante-titanium.html",
+   "date": "2026-12-27T07:10:33.098000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEBRBeFKdWNUP7LN0u8V2-O9-pRUqXlJFNzRqS0EvkESO-BL5YziYmd3M7aw5GtdMc-9Ky4k-FB4HHockIvqHfYRxEftHBDcnAucR9s-J6-SrCAcMuB44Lp9Y4yuyWeUNlbi2LkjFP8cAFdwWBRZ2A5qUF3Oepa5DCDGx7sOfLyoyFW9devv8W_9_k308/s72-w640-h480-c/Greubel%20Forsey%20Nano%20Foudroyante%20GF14%20in%20titanium_001.jpg",
+   "source": "Time and Watches"
+  },
   {
    "title": "Sunday Morning Showdown: A Look Back At Our Favorite Battles Of 2026",
    "link": "https://www.fratellowatches.com/sunday-morning-showdown-a-look-back-at-our-favorite-battles-of-2026/",
@@ -2165,13 +2172,6 @@
    "date": "2026-11-18T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/11/PAM01758_STILLLIFE_02-for-deployant.jpeg",
    "source": "Deployant"
-  },
-  {
-   "title": "Omega adds brown and blue ceramic models to the Seamaster Diver 300M collection",
-   "link": "http://www.timeandwatches.com/2026/11/omega-seamaster-diver-300m-brown-blue-ceramic.html",
-   "date": "2026-11-18T13:00:06.610000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpQXqjvyGvfxGCkdq244rMGM3r8v-0cQWWgSkLPEMrx73Z4u4vEk-TkwdZyeL-jqhP8qxCawA_6L7M6hZx4WN10pcVwIx3OpZt9xl0ygB98XfbSVmhHLMYCGKaqzNaEACfWTibxYmZDAjcOHmM5rTPPbxZH4OEoIYZtHFjVZuYyBxsqii2CH9AuEMd3vE/s72-w640-h426-c/Omega%20Seamaster%20Diver%20300M%2043.5%20mm%20ceramic%20210.62.44.20.13.001_001.jpg",
-   "source": "Time and Watches"
   },
   {
    "title": "Parmigiani Toric Petite Seconde Goes Platinum And Morning Blue",
