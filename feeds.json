@@ -1,71 +1,78 @@
 {
- "generated_at": "2026-12-28T14:00:43.308560+00:00",
+ "generated_at": "2026-12-28T16:00:58.250290+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-28T14:00:43.308560+00:00",
+   "last_success": "2026-12-28T16:00:58.250290+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": true,
-   "fetched": 20,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-28T14:00:43.308560+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-28T14:00:43.308560+00:00",
+   "last_success": "2026-12-28T16:00:58.250290+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-28T14:00:43.308560+00:00",
+   "last_success": "2026-12-28T16:00:58.250290+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-28T14:00:43.308560+00:00",
+   "last_success": "2026-12-28T16:00:58.250290+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-28T14:00:43.308560+00:00",
+   "last_success": "2026-12-28T16:00:58.250290+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": true,
-   "fetched": 6,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-28T14:00:43.308560+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-28T14:00:43.308560+00:00",
+   "last_success": "2026-12-28T16:00:58.250290+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": true,
-   "fetched": 30,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2026-12-28T14:00:43.308560+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  },
  "items": [
+  {
+   "title": "Recap – The Best Integrated-Bracelet Sports Watches of 2026",
+   "link": "https://monochrome-watches.com/the-best-integrated-bracelet-sports-watches-of-2026/",
+   "date": "2026-12-28T16:00:32+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/patek-philippe-nautilus-38mm-platinum-5610P-50th-anniversary-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
   {
    "title": "Seiko Astron GPS Solar “Starry Sky” 2027 Limited Editions",
    "link": "https://deployant.com/seiko-astron-starry-sky-2027-limited-editions/?utm_source=rss&utm_medium=rss&utm_campaign=seiko-astron-starry-sky-2027-limited-editions",
@@ -1353,13 +1360,6 @@
    "date": "2026-12-13T12:00:43+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/what-made-in-france-really-means-1.jpg",
    "source": "Time+Tide Watches"
-  },
-  {
-   "title": "Buying Guide – Less Is MUCH More with these Seven Skeletonised Watches",
-   "link": "https://monochrome-watches.com/buying-guide-skeleton-watches-minerva-christiaan-van-der-klaauw-bell-and-ross-cartier-hermes-blancpain-frederique-constant-specs-price/",
-   "date": "2026-12-13T10:35:41+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/11/blancpain-carrousel-incline-inclined-carrousel-regulating-organ-sapphire-case-video-review-14-600x237.jpg",
-   "source": "Monochrome Watches"
   },
   {
    "title": "Journeys through time: The evolution of the IWC Portugieser",
