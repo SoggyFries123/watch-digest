@@ -1,71 +1,92 @@
 {
- "generated_at": "2026-12-28T10:00:47.734682+00:00",
+ "generated_at": "2026-12-28T12:00:45.163359+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-28T10:00:47.734682+00:00",
+   "last_success": "2026-12-28T12:00:45.163359+00:00",
    "error": null
   },
   "Deployant": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-28T08:01:57.216351+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-28T12:00:45.163359+00:00",
+   "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-28T10:00:47.734682+00:00",
+   "last_success": "2026-12-28T12:00:45.163359+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-28T10:00:47.734682+00:00",
+   "last_success": "2026-12-28T12:00:45.163359+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-28T10:00:47.734682+00:00",
+   "last_success": "2026-12-28T12:00:45.163359+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-28T10:00:47.734682+00:00",
+   "last_success": "2026-12-28T12:00:45.163359+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-28T08:01:57.216351+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-28T12:00:45.163359+00:00",
+   "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-28T10:00:47.734682+00:00",
+   "last_success": "2026-12-28T12:00:45.163359+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-28T08:01:57.216351+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2026-12-28T12:00:45.163359+00:00",
+   "error": null
   }
  },
  "items": [
+  {
+   "title": "IWC: Engineering Dreams From Earth To Outer Space",
+   "link": "https://www.atimelyperspective.com/iwc-engineering-dreams-from-earth-to-outer-space/",
+   "date": "2026-12-28T11:24:57+00:00",
+   "image": "https://www.atimelyperspective.com/wp-content/uploads/tuoswDEC.jpeg",
+   "source": "A Timely Perspective"
+  },
+  {
+   "title": "Moritz Grossmann Corner Stone Jade marks the watchmaker’s 200th anniversary",
+   "link": "http://www.timeandwatches.com/2026/12/moritz-grossmann-corner-stone-jade.html",
+   "date": "2026-12-28T11:09:21.851000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVXdogLnK9fNF7GCTT55nS3BUaFyU55LWBHvpicvZqCr13Kn0GEveKrn1p2iL9bhy0jVf_uDWk6rbi9eq5RCiBGmmVBVTEB76N2mRKgVDmF6REiwDx0QuWOoWF6rXC0cP1TktBZsIfN6P54bbmPAeNPZpltgFoz2ae2nSjjtBFCDFYH62PIswveNyGiCU/s72-w640-h480-c/Moritz%20Grossmann%20Corner%20Stone%20Jade_001.jpg",
+   "source": "Time and Watches"
+  },
+  {
+   "title": "Why I Bought The Blancpain × Swatch Scuba Fifty Fathoms Green Abyss",
+   "link": "https://www.fratellowatches.com/why-i-bought-the-blancpain-x-swatch-scuba-fifty-fathoms-green-abyss/",
+   "date": "2026-12-28T10:00:36+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Blancpain-x-Swatch-Fifty-Fathoms-Green-Abyss.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Recap – The Best Pilot and Military Watches of 2026",
    "link": "https://monochrome-watches.com/the-best-pilot-and-military-watches-of-2026/",
@@ -1215,13 +1236,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "The New Titanium Greubel Forsey Nano Foudroyante — Less Mass, More Flash",
-   "link": "https://www.fratellowatches.com/the-new-titanium-greubel-forsey-nano-foudroyante-less-mass-more-flash/",
-   "date": "2026-12-15T10:00:19+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Nano-Foudroyante_5780_Ultra-HD-format-300dpi.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Introducing – The Elemantra Harmonisation Instrument No. 1 Nova Lotus Noir, a Flower of Life in Motion",
    "link": "https://monochrome-watches.com/elemantra-harmonisation-instrument-no-1-nova-lotus-noir-flower-of-life-discs-time-display-introducing-price/",
    "date": "2026-12-15T10:00:05+00:00",
@@ -2167,13 +2181,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "Alpina Startimer Pilot Solarmetre Galaga pays tribute to the arcade classic",
-   "link": "http://www.timeandwatches.com/2026/11/alpina-startimer-pilot-solarmetre-galaga.html",
-   "date": "2026-11-19T11:17:35.494000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_XPmiF1NbQi9IYyNCYJrOzw6uLAEKt8vSwAJnms2sVlNJ2zj4iQxnV6mV4sP2MXfQQ-OYFkcBot9hQg-8v3d_HwcUgXprABKAjf4a3FDTIzdRhO6VqFekUnIBSSMP5UhWq31cWIN_V35DdCXpHllUWBAboz_Dl-hAWkG_PLrcTajuddoK0T1U2DkbRuY/s72-w640-h426-c/Alpina%20Startimer%20Pilot%20Solarmetre%20Galaga_002.jpg",
-   "source": "Time and Watches"
-  },
-  {
    "title": "Parmigiani Toric Petite Seconde Goes Platinum And Morning Blue",
    "link": "https://www.atimelyperspective.com/parmigiani-toric-petite-seconde-goes-platinum-and-morning-blue-price/",
    "date": "2026-11-12T12:46:38+00:00",
@@ -2381,13 +2388,6 @@
    "link": "https://www.atimelyperspective.com/hands-on-with-the-artistic-two-new-ulysse-nardin-freak-one-watches-price/",
    "date": "2026-09-24T20:41:43+00:00",
    "image": "https://www.atimelyperspective.com/wp-content/uploads/IMG_0679-768x1024.jpeg",
-   "source": "A Timely Perspective"
-  },
-  {
-   "title": "MB&F And Caran d’Ache Go Ape With The New GorillaSharpener",
-   "link": "https://www.atimelyperspective.com/mbf-and-caran-dache-go-ape-with-the-new-gorillasharpener-price/",
-   "date": "2026-09-24T12:02:39+00:00",
-   "image": "https://www.atimelyperspective.com/wp-content/uploads/MBandF_GorillaSharpener_Lifestyle_2_Lres-819x1024.jpg",
    "source": "A Timely Perspective"
   },
   {
