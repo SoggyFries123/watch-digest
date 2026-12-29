@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-29T10:51:37.087132+00:00",
+ "generated_at": "2026-12-29T12:00:45.381830+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-29T10:51:37.087132+00:00",
+   "last_success": "2026-12-29T12:00:45.381830+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-29T10:51:37.087132+00:00",
+   "last_success": "2026-12-29T12:00:45.381830+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-29T10:51:37.087132+00:00",
+   "last_success": "2026-12-29T12:00:45.381830+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-29T10:51:37.087132+00:00",
+   "last_success": "2026-12-29T12:00:45.381830+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-29T10:51:37.087132+00:00",
+   "last_success": "2026-12-29T12:00:45.381830+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-29T10:51:37.087132+00:00",
+   "last_success": "2026-12-29T12:00:45.381830+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-29T10:51:37.087132+00:00",
+   "last_success": "2026-12-29T12:00:45.381830+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-29T10:51:37.087132+00:00",
+   "last_success": "2026-12-29T12:00:45.381830+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-29T10:51:37.087132+00:00",
+   "last_success": "2026-12-29T12:00:45.381830+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Hands-On: The Rolex Ref. 5100 “Texano” In 18K Yellow Gold",
+   "link": "https://www.fratellowatches.com/hands-on-rolex-ref-5100-texano/",
+   "date": "2026-12-29T12:00:28+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Rolex-5100-Texano-19.jpg",
+   "source": "Fratello Watches"
+  },
+  {
+   "title": "DKSH agrees to sell Maurice Lacroix to Turkish Group Saat&Saat",
+   "link": "http://www.timeandwatches.com/2026/12/dksh-sells-maurice-lacroix-saat-saat.html",
+   "date": "2026-12-29T11:48:35.843000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqwVM4WInH2tAaFzJmqG4_NVgXncZtmw0umFGGkQe4bewlLxE2r9SAmJt9uVLCv3-x8AdizqChXK2oH6CCeIM3NQO0T0iM3wqb9xAk_9EMvjg8QStuLhVCLRLhU8HLZaAoQ2Juj1Yd7idjSCUTk2h3OKqQwzpZTSDHywh6717Z_DJb3_9rGDQKjNtFg3k/s72-w640-h480-c/DKSH%20agrees%20to%20sell%20Maurice%20Lacroix_002.jpg",
+   "source": "Time and Watches"
+  },
   {
    "title": "Recap – The Best Videos of 2026",
    "link": "https://monochrome-watches.com/best-videos-2026-tag-heuer-iwc-swatch-audemars-piguet-rolex-omega-recap-monochrome-watches/",
@@ -1173,13 +1187,6 @@
    "source": "Monochrome Watches"
   },
   {
-   "title": "Hands-On With The New Hamilton American Classic Cushion Mechanical Collection",
-   "link": "https://www.fratellowatches.com/hands-on-with-the-new-hamilton-american-classic-cushion-mechanical-collection/",
-   "date": "2026-12-16T10:00:53+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Hamilton-American-Classic-Cushion-01.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Introducing – The JDM Seiko Star Time “The Moment” HHM001J, The Commercial Edition of Shohei Ohtani’s Concept",
    "link": "https://monochrome-watches.com/seiko-star-time-the-moment-hhm001-shohei-ohtani-japanese-domestic-market-jdm-limited-edition-disc-display-introducing-price/",
    "date": "2026-12-16T09:00:07+00:00",
@@ -2171,13 +2178,6 @@
    "link": "http://www.timeandwatches.com/2026/11/hublot-big-bang-denim-collection.html",
    "date": "2026-11-20T11:26:08.002000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgClK2St3vjuCIHA_srbtVPfac4Qvia-2WQwiA-8tnNplVVbT9MDDyHLXTri6SS6WTOyfWWMgbEhw9q5n23mT84UbeJHY91GlA-bHIPuH3jcVab3TsK85CF_1e9Gm7EfcKTQBARbk5h8pFkiVoS-Hli5MEhp77e1XruGQqoKDxadtM76bnunJ_zuqIay28/s72-w640-h426-c/Hublot%20Big-Bang-Original-Unico-Titanium-Denim-43-mm-001.jpg",
-   "source": "Time and Watches"
-  },
-  {
-   "title": "Frederique Constant Classic Tourbillon Perpetual Calendar Manufacture with sapphire marquetry dial",
-   "link": "http://www.timeandwatches.com/2026/11/frederique-constant-classic-tourbillon-perpetual-calendar-sapphire-marquetry.html",
-   "date": "2026-11-19T13:07:37.193000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxY0UVjonh_3BbyePcQVq2v4P_YoHuOnU-Hy8s11D8T6o2tZHR1QJSGMiGrEuWkCRPObsQ45mFr1f0YCGJ67geK3KuGCXgGRYq5C2cG0seCyvqEyhXDuj6nsG88GdzWdCPAD-gYLnLp2aBjUg4vE_zTtLskHI1unkroQT6-dU5jZnyuzOsz7jadOnRkcs/s72-w640-h480-c/Frederique%20Constant%20Classic%20Tourbillon%20Perpetual%20Calendar%20Manufacture%20FC-975N3H6_001.jpg",
    "source": "Time and Watches"
   },
   {
