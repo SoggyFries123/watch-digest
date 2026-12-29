@@ -1,71 +1,85 @@
 {
- "generated_at": "2026-12-29T16:00:44.859328+00:00",
+ "generated_at": "2026-12-29T18:00:39.867879+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-29T16:00:44.859328+00:00",
+   "last_success": "2026-12-29T18:00:39.867879+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-29T16:00:44.859328+00:00",
+   "last_success": "2026-12-29T18:00:39.867879+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-29T16:00:44.859328+00:00",
+   "last_success": "2026-12-29T18:00:39.867879+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-29T16:00:44.859328+00:00",
+   "last_success": "2026-12-29T18:00:39.867879+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-29T16:00:44.859328+00:00",
+   "last_success": "2026-12-29T18:00:39.867879+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-29T16:00:44.859328+00:00",
+   "last_success": "2026-12-29T18:00:39.867879+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-29T16:00:44.859328+00:00",
+   "last_success": "2026-12-29T18:00:39.867879+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-29T16:00:44.859328+00:00",
+   "last_success": "2026-12-29T18:00:39.867879+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-29T16:00:44.859328+00:00",
+   "last_success": "2026-12-29T18:00:39.867879+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Ahead of Their Time: 7 Watches That Already Embrace the Pantone Color of 2027, Aqua Splash",
+   "link": "http://wornandwound.com/ahead-of-their-time-7-watches-that-already-embrace-the-pantone-color-of-2027-aqua-splash/",
+   "date": "2026-12-29T17:00:49+00:00",
+   "image": "https://wornandwound.com/library/uploads/2025/06/TUDOR_NP25_BlackBay54_LagoonBlue_Lifestyle_6.jpg",
+   "source": "Worn & Wound"
+  },
+  {
+   "title": "Recap – The Best Watches from Independent Watchmakers in 2026",
+   "link": "https://monochrome-watches.com/the-best-watches-from-independent-watchmakers-in-2026/",
+   "date": "2026-12-29T16:00:47+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/04/otsuka-lotec-no-8-jumping-hour-and-retrograde-minute-indie-japan-review-7-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
   {
    "title": "The 9 best watches of 2026, according to the Time+Tide team",
    "link": "https://timeandtidewatches.com/best-watches-of-2026-list/",
@@ -1369,13 +1383,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "Introducing – New and Noble, the C by Romain Gauthier Red Gold Edition",
-   "link": "https://monochrome-watches.com/c-by-romain-gauthier-red-gold-edition-luxury-sports-watch-independent-watchmaking-introducing-price/",
-   "date": "2026-12-14T12:00:27+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "Baltic won 2026, and here’s why.",
    "link": "https://timeandtidewatches.com/baltic-won-2026-and-heres-why-opinion/",
    "date": "2026-12-14T07:00:07+00:00",
@@ -1933,13 +1940,6 @@
    "link": "http://wornandwound.com/recap-a-sneak-peek-showroom-event-with-baltic-and-their-new-stepgraph-pebble/",
    "date": "2026-12-01T21:00:42+00:00",
    "image": "https://wornandwound.com/library/uploads/2026/11/2026_11_WUWS_Baltic_Showroom_Event_024_WR.jpg",
-   "source": "Worn & Wound"
-  },
-  {
-   "title": "Furlan Marri Introduces the Community Design Lab, a Launch Designed by the Enthusiast Community",
-   "link": "http://wornandwound.com/furlan-marri-introduces-the-community-design-lab-a-launch-designed-by-the-enthusiast-community/",
-   "date": "2026-12-01T18:00:02+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/12/Furlan-Marri-Community-Design-Lab-4.jpg",
    "source": "Worn & Wound"
   },
   {
