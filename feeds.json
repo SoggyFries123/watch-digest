@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:00:38.256409+00:00",
+ "generated_at": "2026-12-31T16:00:39.928312+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": false,
@@ -12,60 +12,67 @@
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2026-12-31T14:00:38.256409+00:00",
+   "last_success": "2026-12-31T16:00:39.928312+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-31T14:00:38.256409+00:00",
+   "last_success": "2026-12-31T16:00:39.928312+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-31T14:00:38.256409+00:00",
+   "last_success": "2026-12-31T16:00:39.928312+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2026-12-31T14:00:38.256409+00:00",
+   "last_success": "2026-12-31T16:00:39.928312+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2026-12-31T14:00:38.256409+00:00",
+   "last_success": "2026-12-31T16:00:39.928312+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2026-12-31T14:00:38.256409+00:00",
+   "last_success": "2026-12-31T16:00:39.928312+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2026-12-31T14:00:38.256409+00:00",
+   "last_success": "2026-12-31T16:00:39.928312+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2026-12-31T14:00:38.256409+00:00",
+   "last_success": "2026-12-31T16:00:39.928312+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "The top 5 Grand Seiko watches of 2026 we went hands-on with",
+   "link": "https://timeandtidewatches.com/the-top-5-grand-seiko-watches-of-2026-lists/",
+   "date": "2026-12-31T14:30:44+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/08/Grand-Seiko-Evolution-9-2026-Core-Lineup-Refresh-23.jpg",
+   "source": "Time+Tide Watches"
+  },
   {
    "title": "Countdown: Top 10 Most Popular Posts for 2026",
    "link": "https://deployant.com/top-10-most-popular-posts-2026/?utm_source=rss&utm_medium=rss&utm_campaign=top-10-most-popular-posts-2026",
@@ -1549,13 +1556,6 @@
    "date": "2026-12-11T12:07:12.904000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjaTaejgyoNNpf6OarwNXB5__4TvAhbsghKSK6JY14ZJyKlU_dTEmZGwxya3QSLj_q3jnQ4WBnLb6iQr55qZUr2xoDA3XrmqPjzbw1rhV1ohJjptOH3TPG5NuWFOmON0eF6-eHZ-AutHkJkCXoTCQrOrmDK-VB8yDbKKrILYZLN-syCj0vw22jPFIeFOk/s72-w640-h480-c/Richard%20Mille%20RM%2063-01%20Automatic%20Dizzy%20Hands_002.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "Formex launches new Space Rock versions of its popular Essence and Leggera watches",
-   "link": "https://timeandtidewatches.com/formex-space-essence-and-leggera-introducing/",
-   "date": "2026-12-11T08:00:28+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Formex-Essence-41-Space-Rock-and-Leggera-41-Space-Rock_Hero.jpg",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "Hands-On: the Circula Kontur",
