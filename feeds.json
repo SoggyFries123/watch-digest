@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:00:36.707518+00:00",
+ "generated_at": "2027-01-01T08:00:36.733747+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": false,
@@ -12,60 +12,74 @@
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2027-01-01T06:00:36.707518+00:00",
+   "last_success": "2027-01-01T08:00:36.733747+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T06:00:36.707518+00:00",
+   "last_success": "2027-01-01T08:00:36.733747+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T06:00:36.707518+00:00",
+   "last_success": "2027-01-01T08:00:36.733747+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T06:00:36.707518+00:00",
+   "last_success": "2027-01-01T08:00:36.733747+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2027-01-01T06:00:36.707518+00:00",
+   "last_success": "2027-01-01T08:00:36.733747+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2027-01-01T06:00:36.707518+00:00",
+   "last_success": "2027-01-01T08:00:36.733747+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2027-01-01T06:00:36.707518+00:00",
+   "last_success": "2027-01-01T08:00:36.733747+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2027-01-01T06:00:36.707518+00:00",
+   "last_success": "2027-01-01T08:00:36.733747+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "The 3 watches Meighan wore most in 2026 are…",
+   "link": "https://timeandtidewatches.com/meighans-most-worn-watches-2026/",
+   "date": "2027-01-01T07:00:34+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Untitled-Project-14.jpg",
+   "source": "Time+Tide Watches"
+  },
+  {
+   "title": "The Watch And The Wearer: Graham Blyth’s Antarctic Rolex Explorer 1016",
+   "link": "https://www.fratellowatches.com/graham-blyths-rolex-explorer-1016-in-antarctica/",
+   "date": "2027-01-01T06:00:37+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2027/01/Graham-Blyths-Rolex-Explorer-1016-Sothebys-1-scaled-e1798717015831.jpeg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Happy New Year! May 2027 Bring Blessings and Peace to All",
    "link": "https://deployant.com/happy-new-year-may-2027-bring-blessings-and-peace-to-all/?utm_source=rss&utm_medium=rss&utm_campaign=happy-new-year-may-2027-bring-blessings-and-peace-to-all",
@@ -1117,13 +1131,6 @@
    "source": "A Timely Perspective"
   },
   {
-   "title": "Fratello’s Top 5 GMT Watches Of 2026",
-   "link": "https://www.fratellowatches.com/fratellos-top-5-gmt-watches-of-2026/",
-   "date": "2026-12-18T10:00:49+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/04/Vacheron-Constantin-Overseas-Dual-Time-Cardinal-Points-cover-image.jpg.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Hands-on – MeisterSinger Panthero Jumping Hour, Revisiting the Original Black Lacquered Dial Edition",
    "link": "https://monochrome-watches.com/meistersinger-panthero-jumping-hour-black-lacquered-dial-review-price/",
    "date": "2026-12-18T08:00:19+00:00",
@@ -1549,13 +1556,6 @@
    "date": "2026-12-11T15:00:04+00:00",
    "image": "https://wornandwound.com/library/uploads/2026/12/Autodromo-Barchetta-40.jpg",
    "source": "Worn & Wound"
-  },
-  {
-   "title": "From red-eye flights to frozen landscapes: Beaucroft expands its Contour GMT collection",
-   "link": "https://timeandtidewatches.com/beaucroft-contour-gmt-introducing-2/",
-   "date": "2026-12-11T14:30:30+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/featured-image-beaucroft-redeye-arctic-ice.jpg",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "Three Evenings of Fine Wine: Jacques Selosse, DRC and Bordeaux",
