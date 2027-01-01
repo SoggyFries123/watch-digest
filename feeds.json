@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T14:00:36.715283+00:00",
+ "generated_at": "2027-01-01T16:00:38.073863+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": false,
@@ -12,60 +12,81 @@
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2027-01-01T14:00:36.715283+00:00",
+   "last_success": "2027-01-01T16:00:38.073863+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T14:00:36.715283+00:00",
+   "last_success": "2027-01-01T16:00:38.073863+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T14:00:36.715283+00:00",
+   "last_success": "2027-01-01T16:00:38.073863+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T14:00:36.715283+00:00",
+   "last_success": "2027-01-01T16:00:38.073863+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2027-01-01T14:00:36.715283+00:00",
+   "last_success": "2027-01-01T16:00:38.073863+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2027-01-01T14:00:36.715283+00:00",
+   "last_success": "2027-01-01T16:00:38.073863+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2027-01-01T14:00:36.715283+00:00",
+   "last_success": "2027-01-01T16:00:38.073863+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2027-01-01T14:00:36.715283+00:00",
+   "last_success": "2027-01-01T16:00:38.073863+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Just Because – The Watches We’d Actually Buy: MONOCHROME Team’s Favourite Releases of 2026",
+   "link": "https://monochrome-watches.com/just-because-the-watches-wed-actually-buy-monochrome-teams-favourite-releases-of-2026/",
+   "date": "2027-01-01T15:00:01+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/just-because-the-watches-wed-actually-buy-monochrome-teams-favourite-releases-of-2026-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
+  {
+   "title": "The 5 best releases from Tudor in 2026",
+   "link": "https://timeandtidewatches.com/the-5-best-tudor-releases-from-2026-lists/",
+   "date": "2027-01-01T14:30:48+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/best-tudor-releases-2026.webp",
+   "source": "Time+Tide Watches"
+  },
+  {
+   "title": "Hands-On With The New Kuoe Funade 90-014 Collection",
+   "link": "https://www.fratellowatches.com/hands-on-new-kuoe-funade-90-014-collection/",
+   "date": "2027-01-01T14:30:13+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2027/01/Kuoe-90-014-01.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "Our 12 Most Popular Posts in 2026",
    "link": "http://www.timeandwatches.com/2026/12/our-12-most-popular-posts-in-2026.html",
@@ -1068,13 +1089,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "Who Belongs In Swiss Watchmaking? The Influence Of Outside Professionals And The Search For Watchmakers",
-   "link": "https://www.fratellowatches.com/who-belongs-in-swiss-watchmaking/",
-   "date": "2026-12-19T06:00:46+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/gemalde-kaiser-atelier-des-boites-1893.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "eBay Finds: An Affordable Vintage Hamilton, a Great Longines, and Three(!) Great Seikos",
    "link": "http://wornandwound.com/ebay-finds-an-affordable-vintage-hamilton-a-great-longines-and-three-great-seikos/",
    "date": "2026-12-18T20:00:17+00:00",
@@ -1369,13 +1383,6 @@
    "source": "Worn & Wound"
   },
   {
-   "title": "Hands-on – The A. Lange & Söhne Datograph Perpetual with Black Diamond Dial, and the Return of the Platinum Bracelet",
-   "link": "https://monochrome-watches.com/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review/",
-   "date": "2026-12-15T17:05:58+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/a-lange-sohne-datograph-perpetual-black-diamond-dial-platinum-bracelet-review-1-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "Swatch Celebrates the Year of the Goat with a New Watch Designed by Artist Jess Yu",
    "link": "http://wornandwound.com/swatch-celebrates-the-year-of-the-goat-with-a-new-watch-designed-by-artist-jess-yu/",
    "date": "2026-12-15T15:00:59+00:00",
@@ -1528,13 +1535,6 @@
    "date": "2026-12-12T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2025/12/dearsanta-1.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "Is the Grand Seiko SLGH031 White Birch the new king of the catalogue?",
-   "link": "https://timeandtidewatches.com/grand-seiko-slgh031-white-birch-hands-on/",
-   "date": "2026-12-12T07:01:38+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/Grand-Seiko-SLGH031-White-Birch-2.jpg",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "Best in 2026: Sport Watches",
