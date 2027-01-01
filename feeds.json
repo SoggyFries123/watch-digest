@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:00:35.499503+00:00",
+ "generated_at": "2027-01-01T12:00:57.321880+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": false,
@@ -9,63 +9,70 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "Deployant": {
-   "ok": true,
-   "fetched": 20,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2027-01-01T10:00:35.499503+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T10:00:35.499503+00:00",
+   "last_success": "2027-01-01T12:00:57.321880+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T10:00:35.499503+00:00",
+   "last_success": "2027-01-01T12:00:57.321880+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T10:00:35.499503+00:00",
+   "last_success": "2027-01-01T12:00:57.321880+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2027-01-01T10:00:35.499503+00:00",
+   "last_success": "2027-01-01T12:00:57.321880+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": true,
-   "fetched": 6,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2027-01-01T10:00:35.499503+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2027-01-01T10:00:35.499503+00:00",
+   "last_success": "2027-01-01T12:00:57.321880+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": true,
-   "fetched": 30,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2027-01-01T10:00:35.499503+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  },
  "items": [
+  {
+   "title": "Our 12 Most Popular Posts in 2026",
+   "link": "http://www.timeandwatches.com/2026/12/our-12-most-popular-posts-in-2026.html",
+   "date": "2027-01-01T10:15:25.127000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAeA-bzXrOWgiEtN_aS2SpCyF4doWZWi5X8bPkUciDbPvast2SUvp6uq5SbBrDr5mVVdbtlL5r_P5wTD9bT8ImqkcwwbhbIQAoZVStMpsxpWahDIPMW83LNkDsgf8CFXL8Yt_CkGIckQpoX11VhFk2fbDfXXMHLp8f6Sw2XP16c3SavYoWHEIa0FOHyNc/s72-w640-h332-c/Top-12-posts-2026.jpg",
+   "source": "Time and Watches"
+  },
   {
    "title": "The Top 5 Fratello Top 5 Articles Of 2026",
    "link": "https://www.fratellowatches.com/the-top-5-fratello-top-5-articles-of-2026/",
@@ -2171,13 +2178,6 @@
    "link": "http://www.timeandwatches.com/2026/11/atelier-wen-ancestra-baishi-timeforart-2026.html",
    "date": "2026-11-22T07:17:53.347000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnzwsaFph_zHh8-jBNtKqyGZZ_uIvBNTbxlC8JRRQkhB824w4dVuAR-5vH1dpz8I6W9uYhZgLZ1QwCf6jOiw8lCmOHgSuAM2EOyU3RdYfe-4FJKRSawcue2zSMK8nv6oPvkbNpNfWSYnreBwnDiNHHGxItXB_8dnY6qWCOTsbGkBWRUV53MaNSYthGWzU/s72-w640-h426-c/Atelier%20Wen%20Ancestra%20Baishi%20piece%20unique_005.jpg",
-   "source": "Time and Watches"
-  },
-  {
-   "title": "MB&F Catalogue Raisonné: The First Twenty Years (2005–2025)",
-   "link": "http://www.timeandwatches.com/2026/11/mbf-catalogue-raisonne-first-twenty-years.html",
-   "date": "2026-11-21T07:07:51.445000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwsCyvbkQ57OKVAt7WiA7DlC90NlUyXak-HGA077lfsb3L1_gLPfTZR7fQDVG0J_G2LX6wPbiPa1xkqHajf7PFzUU-725pb9N_5ZySVZ0xkHL1wvr01WkSXPXS4ue90OOP1ZmNMMkaPfCJ43UsvN52HmOQXjI_Dca1witkaqXE2FLjTkluXchq5F3_1Wc/s72-w640-h426-c/MBandF_Catalogue_Raisonne_2026_001.jpg",
    "source": "Time and Watches"
   },
   {
