@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:00:34.261288+00:00",
+ "generated_at": "2027-01-01T22:00:36.502208+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": false,
@@ -12,60 +12,67 @@
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2027-01-01T20:00:34.261288+00:00",
+   "last_success": "2027-01-01T22:00:36.502208+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T20:00:34.261288+00:00",
+   "last_success": "2027-01-01T22:00:36.502208+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T20:00:34.261288+00:00",
+   "last_success": "2027-01-01T22:00:36.502208+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T20:00:34.261288+00:00",
+   "last_success": "2027-01-01T22:00:36.502208+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2027-01-01T20:00:34.261288+00:00",
+   "last_success": "2027-01-01T22:00:36.502208+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2027-01-01T20:00:34.261288+00:00",
+   "last_success": "2027-01-01T22:00:36.502208+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2027-01-01T20:00:34.261288+00:00",
+   "last_success": "2027-01-01T22:00:36.502208+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2027-01-01T20:00:34.261288+00:00",
+   "last_success": "2027-01-01T22:00:36.502208+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "eBay Finds: Vintage Watches from Seiko, Benrus, Omega, and More!",
+   "link": "http://wornandwound.com/ebay-finds-vintage-watches-from-seiko-benrus-omega-and-more/",
+   "date": "2027-01-01T20:00:41+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/12/EBay-Finds-Jan-1-27-40.jpg",
+   "source": "Worn & Wound"
+  },
   {
    "title": "This Parmigiani Fleurier Toric Petite Seconde is a morning you don’t want to sleep in on",
    "link": "https://timeandtidewatches.com/parmigiani-fleurier-toric-petite-seconde-morning-blue-platinum-hands-on/",
@@ -1920,13 +1927,6 @@
    "date": "2026-12-03T13:30:00+00:00",
    "image": "https://deployant.com/wp-content/uploads/2026/12/22196.jpg",
    "source": "Deployant"
-  },
-  {
-   "title": "The Movado Heritage Gift Guide to Surprise the Horological History Buff in Your Life",
-   "link": "http://wornandwound.com/the-movado-heritage-gift-guide-to-surprise-the-horological-history-buff-in-your-life/",
-   "date": "2026-12-02T21:00:23+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/12/WW-Movado-Holiday-Guide-16b.jpg",
-   "source": "Worn & Wound"
   },
   {
    "title": "Alain Silberstein 40th Anniversary Set: Three New Watches",
