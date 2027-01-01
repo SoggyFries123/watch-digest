@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:11:17.019783+00:00",
+ "generated_at": "2027-01-01T10:00:35.499503+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": false,
@@ -9,63 +9,77 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "Deployant": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 20,
    "total": 40,
-   "last_success": "2027-01-01T08:00:36.733747+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2027-01-01T10:00:35.499503+00:00",
+   "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T08:11:17.019783+00:00",
+   "last_success": "2027-01-01T10:00:35.499503+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T08:11:17.019783+00:00",
+   "last_success": "2027-01-01T10:00:35.499503+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T08:11:17.019783+00:00",
+   "last_success": "2027-01-01T10:00:35.499503+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2027-01-01T08:11:17.019783+00:00",
+   "last_success": "2027-01-01T10:00:35.499503+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 6,
    "total": 40,
-   "last_success": "2027-01-01T08:00:36.733747+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2027-01-01T10:00:35.499503+00:00",
+   "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2027-01-01T08:11:17.019783+00:00",
+   "last_success": "2027-01-01T10:00:35.499503+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 30,
    "total": 40,
-   "last_success": "2027-01-01T08:00:36.733747+00:00",
-   "error": "ParseError: mismatched tag: line 93, column 2"
+   "last_success": "2027-01-01T10:00:35.499503+00:00",
+   "error": null
   }
  },
  "items": [
+  {
+   "title": "The Top 5 Fratello Top 5 Articles Of 2026",
+   "link": "https://www.fratellowatches.com/the-top-5-fratello-top-5-articles-of-2026/",
+   "date": "2027-01-01T10:00:00+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2024/07/Rolex-Submariner-126610LN-1.jpg",
+   "source": "Fratello Watches"
+  },
+  {
+   "title": "Recap – The Best High-End Horology Timepieces of 2026",
+   "link": "https://monochrome-watches.com/the-best-high-end-horology-timepieces-of-2026/",
+   "date": "2027-01-01T09:00:49+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/03/Ferdinand-Berthoud-Mesure-du-Temps-1787-Chronometre-FB-2TV-Flying-Tourbillon-review-3-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
   {
    "title": "The 3 watches Meighan wore most in 2026 are…",
    "link": "https://timeandtidewatches.com/meighans-most-worn-watches-2026/",
@@ -1110,13 +1124,6 @@
    "source": "Time and Watches"
   },
   {
-   "title": "Hands-On: The Mandetbrote Orbital — A Mad-Max-Like Watch Marvel",
-   "link": "https://www.fratellowatches.com/hands-on-mandetbrote-orbital/",
-   "date": "2026-12-18T12:00:47+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Mandetbrote-Orbital-1-3.jpg",
-   "source": "Fratello Watches"
-  },
-  {
    "title": "Maximilian Büsser",
    "link": "https://revolutionwatch.com/max-busser-mbf/",
    "date": "2026-12-18T12:00:02+00:00",
@@ -1395,13 +1402,6 @@
    "date": "2026-12-15T13:10:53+00:00",
    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/01-Liam-Lawson-F1.jpg",
    "source": "Revolution"
-  },
-  {
-   "title": "News – Private Watch Collectors Can Now Track Real Sales Prices with Chrono24 Premium",
-   "link": "https://monochrome-watches.com/chrono24-launches-premium-membership-collectors-can-now-see-what-watches-actually-sold-for-industry-news/",
-   "date": "2026-12-15T13:00:36+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/News-Chrono24-Premium-membership-private-Collectors-can-now-see-what-watches-actually-sold-for-1-600x237.jpg",
-   "source": "Monochrome Watches"
   },
   {
    "title": "Bell & Ross BR-03 Astro Moon turns timekeeping into a planetary ballet",
