@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:38:44.387386+00:00",
+ "generated_at": "2027-01-01T18:00:36.263135+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": false,
@@ -12,60 +12,67 @@
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2027-01-01T16:38:44.387386+00:00",
+   "last_success": "2027-01-01T18:00:36.263135+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T16:38:44.387386+00:00",
+   "last_success": "2027-01-01T18:00:36.263135+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T16:38:44.387386+00:00",
+   "last_success": "2027-01-01T18:00:36.263135+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-01T16:38:44.387386+00:00",
+   "last_success": "2027-01-01T18:00:36.263135+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2027-01-01T16:38:44.387386+00:00",
+   "last_success": "2027-01-01T18:00:36.263135+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2027-01-01T16:38:44.387386+00:00",
+   "last_success": "2027-01-01T18:00:36.263135+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2027-01-01T16:38:44.387386+00:00",
+   "last_success": "2027-01-01T18:00:36.263135+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2027-01-01T16:38:44.387386+00:00",
+   "last_success": "2027-01-01T18:00:36.263135+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "This Parmigiani Fleurier Toric Petite Seconde is a morning you don’t want to sleep in on",
+   "link": "https://timeandtidewatches.com/parmigiani-fleurier-toric-petite-seconde-morning-blue-platinum-hands-on/",
+   "date": "2027-01-01T17:30:39+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/PARMIGIANI-FLEURIER-TORIC-PETITE-SECONDE-PLATINUM-MORNING-BLUE-FEATURE.jpg",
+   "source": "Time+Tide Watches"
+  },
   {
    "title": "Just Because – The Watches We’d Actually Buy: MONOCHROME Team’s Favourite Releases of 2026",
    "link": "https://monochrome-watches.com/just-because-the-watches-wed-actually-buy-monochrome-teams-favourite-releases-of-2026/",
@@ -1521,13 +1528,6 @@
    "date": "2026-12-12T15:04:12+00:00",
    "image": "https://revolutionwatch.com/wp-content/uploads/2026/12/Revolution-Banner-2.png",
    "source": "Revolution"
-  },
-  {
-   "title": "New releases from Vacheron Constantin, Czapek, Ming and more",
-   "link": "https://timeandtidewatches.com/vacheron-constantin-czapek-ming-last-week-in-watches/",
-   "date": "2026-12-12T14:30:26+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/ming-web.jpg",
-   "source": "Time+Tide Watches"
   },
   {
    "title": "Dear Santa 2026: Chester makes his wishlist for the year",
