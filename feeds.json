@@ -1,71 +1,85 @@
 {
- "generated_at": "2027-01-02T14:00:37.808925+00:00",
+ "generated_at": "2027-01-02T16:00:37.206857+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": true,
    "fetched": 200,
    "total": 40,
-   "last_success": "2027-01-02T14:00:37.808925+00:00",
+   "last_success": "2027-01-02T16:00:37.206857+00:00",
    "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2027-01-02T14:00:37.808925+00:00",
+   "last_success": "2027-01-02T16:00:37.206857+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-02T14:00:37.808925+00:00",
+   "last_success": "2027-01-02T16:00:37.206857+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-02T14:00:37.808925+00:00",
+   "last_success": "2027-01-02T16:00:37.206857+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-02T14:00:37.808925+00:00",
+   "last_success": "2027-01-02T16:00:37.206857+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 20,
-   "last_success": "2027-01-02T14:00:37.808925+00:00",
+   "last_success": "2027-01-02T16:00:37.206857+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2027-01-02T14:00:37.808925+00:00",
+   "last_success": "2027-01-02T16:00:37.206857+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2027-01-02T14:00:37.808925+00:00",
+   "last_success": "2027-01-02T16:00:37.206857+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2027-01-02T14:00:37.808925+00:00",
+   "last_success": "2027-01-02T16:00:37.206857+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "Watches, Stories, & Gear: The Legend of Zelda Trailer, Movado Heritage Gift Guide, and a New Life For Your Game Boy",
+   "link": "http://wornandwound.com/watches-stories-gear-the-legend-of-zelda-trailer-movado-heritage-gift-guide-and-a-new-life-for-your-game-boy/",
+   "date": "2027-01-02T15:00:02+00:00",
+   "image": "https://wornandwound.com/library/uploads/2026/11/WW-Movado-Holiday-Guide-12-V2.jpg",
+   "source": "Worn & Wound"
+  },
+  {
+   "title": "The Padellone will become the new face of Rolex",
+   "link": "https://timeandtidewatches.com/the-padellone-will-become-the-new-face-of-rolex-opinion/",
+   "date": "2027-01-02T14:30:46+00:00",
+   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/rolex-padellone-1.jpg",
+   "source": "Time+Tide Watches"
+  },
   {
    "title": "Luminox Leatherback Green Sea Turtle 0320 Series",
    "link": "https://deployant.com/luminox-leatherback-green-sea-turtle-0320-series/?utm_source=rss&utm_medium=rss&utm_campaign=luminox-leatherback-green-sea-turtle-0320-series",
@@ -1544,13 +1558,6 @@
    "source": "Deployant"
   },
   {
-   "title": "What does “Made in France” really mean in watchmaking?",
-   "link": "https://timeandtidewatches.com/what-does-made-in-france-really-mean-in-watchmaking-video/",
-   "date": "2026-12-13T12:00:43+00:00",
-   "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/what-made-in-france-really-means-1.jpg",
-   "source": "Time+Tide Watches"
-  },
-  {
    "title": "Journeys through time: The evolution of the IWC Portugieser",
    "link": "http://www.timeandwatches.com/2026/12/journeys-through-time-evolution-iwc-portugieser.html",
    "date": "2026-12-13T07:09:34.033000+00:00",
@@ -1948,13 +1955,6 @@
    "date": "2026-12-03T16:03:28.217000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4AdUI3h4TnmEsDTv4T_55DLQauq3ogQXCop6BS00-jk5hIvcTKsqJW649W_hcD9eoODAQhqFtSemdq8M70cwQXV5EGTmXG_Ns4xJpprgEQULpn1ClwZHHegx_72IO7grULEOkAdACZaOQXA_IcN7JyVzAhxxblxxPyZEEnc6-aZB6KVq2IgsPMEh_MFM/s72-w640-h426-c/Armin%20Strom_Tribute2_Palladium_004.jpg",
    "source": "Time and Watches"
-  },
-  {
-   "title": "Review: the Mount West Watch Co Summit",
-   "link": "http://wornandwound.com/review/review-the-mount-west-watch-co-summit/",
-   "date": "2026-12-03T15:00:47+00:00",
-   "image": "https://wornandwound.com/library/uploads/2026/12/2026_10_MWWC_Summit_019_WR.jpg",
-   "source": "Worn & Wound"
   },
   {
    "title": "Tendence K9 Tourbillion Lake Lugano Blue: Price and Details",
