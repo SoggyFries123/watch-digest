@@ -1,77 +1,91 @@
 {
- "generated_at": "2027-01-02T10:00:35.666145+00:00",
+ "generated_at": "2027-01-02T11:24:46.638676+00:00",
  "sources": {
   "A Timely Perspective": {
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 200,
    "total": 40,
-   "last_success": "2026-12-30T10:00:43.263218+00:00",
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "last_success": "2027-01-02T11:24:46.638676+00:00",
+   "error": null
   },
   "Deployant": {
    "ok": true,
    "fetched": 20,
    "total": 40,
-   "last_success": "2027-01-02T10:00:35.666145+00:00",
+   "last_success": "2027-01-02T11:24:46.638676+00:00",
    "error": null
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-02T10:00:35.666145+00:00",
+   "last_success": "2027-01-02T11:24:46.638676+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-02T10:00:35.666145+00:00",
+   "last_success": "2027-01-02T11:24:46.638676+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-02T10:00:35.666145+00:00",
+   "last_success": "2027-01-02T11:24:46.638676+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 20,
-   "last_success": "2027-01-02T10:00:35.666145+00:00",
+   "last_success": "2027-01-02T11:24:46.638676+00:00",
    "error": null
   },
   "Revolution": {
    "ok": true,
    "fetched": 6,
    "total": 40,
-   "last_success": "2027-01-02T10:00:35.666145+00:00",
+   "last_success": "2027-01-02T11:24:46.638676+00:00",
    "error": null
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2027-01-02T10:00:35.666145+00:00",
+   "last_success": "2027-01-02T11:24:46.638676+00:00",
    "error": null
   },
   "Time+Tide Watches": {
    "ok": true,
    "fetched": 30,
    "total": 40,
-   "last_success": "2027-01-02T10:00:35.666145+00:00",
+   "last_success": "2027-01-02T11:24:46.638676+00:00",
    "error": null
   }
  },
  "items": [
+  {
+   "title": "The Petrolhead Corner – The Most Anticipated New Cars For 2027",
+   "link": "https://monochrome-watches.com/the-petrolhead-corner-new-cars-2027-nissan-bmw-porsche-toyota-genesis/",
+   "date": "2027-01-02T11:05:00+00:00",
+   "image": "https://monochrome-watches.com/app/uploads/2026/12/2027-Nissan-Skyline-Featured-600x237.jpg",
+   "source": "Monochrome Watches"
+  },
   {
    "title": "The Ninth Edition: Pietra Dura, Pillars, and Triple Solarization",
    "link": "https://quillandpad.com/2027/01/02/the-ninth-edition-pietra-dura-pillars-and-triple-solarization/",
    "date": "2027-01-02T09:49:25+00:00",
    "image": "https://quillandpad.com/wp-content/uploads/2027/01/Moritz-Grossmann-Corner-Stone-Jade-MG20261124-Mood_4_2.jpg",
    "source": "Quill & Pad"
+  },
+  {
+   "title": "From the racetrack to the wrist: Heuer and TAG Heuer in Formula 1",
+   "link": "http://www.timeandwatches.com/2027/01/heuer-tag-heuer-formula-1.html",
+   "date": "2027-01-02T09:49:03.562000+00:00",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgI2-WUWjBUuGBLznYTysZBJPkxsjaSpXtcolBOLCFf1quaHnxT8lZtpT_NoAckhms2WRBSrf3ZppxVjM6ofSXxnoCCqcjHRLKD1ZqYRTdM-Q_VYZCYw91hUIK50PzCQ_W_o8yYo5HiQlb3_Rri6M3NJd27JtbcFqAysiB94H18otjqRSs0pxbztDg45Bk/s72-w640-h426-c/Heuer%20and%20TAG%20Heuer%20in%20Formula%201_001.jpg",
+   "source": "Time and Watches"
   },
   {
    "title": "The Watch And The Wearer: André Laban’s Tudor Submariner",
@@ -1383,13 +1397,6 @@
    "source": "Monochrome Watches"
   },
   {
-   "title": "Introducing – The Moritz Grossmann Corner Stone now with a Jade Stone Dial",
-   "link": "https://monochrome-watches.com/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-introducing-price/",
-   "date": "2026-12-16T08:00:51+00:00",
-   "image": "https://monochrome-watches.com/app/uploads/2026/12/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-1-600x237.jpg",
-   "source": "Monochrome Watches"
-  },
-  {
    "title": "Think women don’t know watches? Meet the female leaders running the industry’s best brands",
    "link": "https://timeandtidewatches.com/best-female-led-watch-brands/",
    "date": "2026-12-16T07:00:00+00:00",
@@ -2178,13 +2185,6 @@
    "link": "http://www.timeandwatches.com/2026/11/louis-vuitton-tambour-convergence-mirror-steel-w9st11.html",
    "date": "2026-11-23T11:41:54.510000+00:00",
    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUUJ-0cReTXKBWA_PxuEKWxfZhAhvEcniD8LPppnfp6uKcIx1o1sbndH1y5vDETJ-CjpRIbZPPVufy2JKsLUtlp8sZIvTvr9u7LdPeV0aIyYs8i2_2a9x5kQE3VS4nLLdnq7C0edVLOp-C3taiqrKSzM7QPNE74uMexo8IIW3gvQtY1bvYlGOEL38Ma1w/s72-w640-h426-c/Louis%20Vuitton%20Tambour%20Convergence%20Mirror%20Steel_002.jpg",
-   "source": "Time and Watches"
-  },
-  {
-   "title": "Atelier Wen Ancestra Baishi: a one-of-one creation for TimeForArt 2026",
-   "link": "http://www.timeandwatches.com/2026/11/atelier-wen-ancestra-baishi-timeforart-2026.html",
-   "date": "2026-11-22T07:17:53.347000+00:00",
-   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnzwsaFph_zHh8-jBNtKqyGZZ_uIvBNTbxlC8JRRQkhB824w4dVuAR-5vH1dpz8I6W9uYhZgLZ1QwCf6jOiw8lCmOHgSuAM2EOyU3RdYfe-4FJKRSawcue2zSMK8nv6oPvkbNpNfWSYnreBwnDiNHHGxItXB_8dnY6qWCOTsbGkBWRUV53MaNSYthGWzU/s72-w640-h426-c/Atelier%20Wen%20Ancestra%20Baishi%20piece%20unique_005.jpg",
    "source": "Time and Watches"
   },
   {
