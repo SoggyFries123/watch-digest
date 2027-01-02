@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:00:35.614257+00:00",
+ "generated_at": "2027-01-02T06:00:54.644189+00:00",
  "sources": {
   "A Timely Perspective": {
    "ok": false,
@@ -9,63 +9,70 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "Deployant": {
-   "ok": true,
-   "fetched": 20,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2027-01-02T04:00:35.614257+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Fratello Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-02T04:00:35.614257+00:00",
+   "last_success": "2027-01-02T06:00:54.644189+00:00",
    "error": null
   },
   "Monochrome Watches": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-02T04:00:35.614257+00:00",
+   "last_success": "2027-01-02T06:00:54.644189+00:00",
    "error": null
   },
   "Worn & Wound": {
    "ok": true,
    "fetched": 10,
    "total": 40,
-   "last_success": "2027-01-02T04:00:35.614257+00:00",
+   "last_success": "2027-01-02T06:00:54.644189+00:00",
    "error": null
   },
   "Quill & Pad": {
    "ok": true,
    "fetched": 10,
    "total": 19,
-   "last_success": "2027-01-02T04:00:35.614257+00:00",
+   "last_success": "2027-01-02T06:00:54.644189+00:00",
    "error": null
   },
   "Revolution": {
-   "ok": true,
-   "fetched": 6,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2027-01-02T04:00:35.614257+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Time and Watches": {
    "ok": true,
    "fetched": 25,
    "total": 40,
-   "last_success": "2027-01-02T04:00:35.614257+00:00",
+   "last_success": "2027-01-02T06:00:54.644189+00:00",
    "error": null
   },
   "Time+Tide Watches": {
-   "ok": true,
-   "fetched": 30,
+   "ok": false,
+   "fetched": 0,
    "total": 40,
    "last_success": "2027-01-02T04:00:35.614257+00:00",
-   "error": null
+   "error": "ParseError: mismatched tag: line 93, column 2"
   }
  },
  "items": [
+  {
+   "title": "The Watch And The Wearer: André Laban’s Tudor Submariner",
+   "link": "https://www.fratellowatches.com/the-watch-and-the-wearer-andre-labans-tudor-submariner/",
+   "date": "2027-01-02T06:00:29+00:00",
+   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Laban-Tudor-sub-cover.jpg",
+   "source": "Fratello Watches"
+  },
   {
    "title": "The Escapement: A New Blueprint for Watch Shows?",
    "link": "https://revolutionwatch.com/the-escapement-a-new-blueprint-for-watch-shows/",
@@ -1087,13 +1094,6 @@
    "date": "2026-12-19T12:00:01+00:00",
    "image": "https://timeandtidewatches.com/wp-content/uploads/2026/12/chanel-j12-bleu-diamond-7.jpg",
    "source": "Time+Tide Watches"
-  },
-  {
-   "title": "The Stolen Rolex That Wouldn’t Stay Lost",
-   "link": "https://www.fratellowatches.com/the-stolen-rolex-that-wouldnt-stay-lost/",
-   "date": "2026-12-19T10:00:00+00:00",
-   "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Stolen-Rolex-1-scaled.jpg",
-   "source": "Fratello Watches"
   },
   {
    "title": "The Petrolhead Corner – The New Tridente Brings Back V8-Power to Maserati",
